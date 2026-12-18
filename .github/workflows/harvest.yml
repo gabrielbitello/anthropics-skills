@@ -1,0 +1,63 @@
+name: Harvest
+
+# Runs scripts/harvest.mjs: prose-only plugins are committed to main directly; every
+# plugin that carries code becomes a pull request that waits for the GLM security
+# review (security-review.yml).
+on:
+  schedule:
+    - cron: "0 3 * * *" # three hours before "Sync upstream"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write # labels and the review comment
+
+concurrency:
+  group: harvest
+  cancel-in-progress: false
+
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: 22
+      - name: Test
+        run: node --test 'test/*.test.mjs'
+      - name: Harvest
+        run: node scripts/harvest.mjs
+      - name: Prose-only plugins to main
+        run: |
+          node scripts/generate-marketplace.mjs
+          git add plugins catalog sources.json .claude-plugin/marketplace.json
+          if git diff --cached --quiet; then
+            echo "nothing new for main"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "harvest: prose-only plugins and discovered sources"
+          git pull --rebase --quiet origin main
+          git push
+      - name: Pull requests for everything that carries code
+        env:
+          ZAI_API_KEY: ${{ secrets.ZAI_API_KEY }}
+          GLM_MODEL: ${{ vars.GLM_MODEL }}
+          GLM_API_URL: ${{ vars.GLM_API_URL }}
+          HARVEST_AUTO_MERGE: ${{ vars.HARVEST_AUTO_MERGE }}
+        run: node scripts/gate-pr.mjs --scan --max "${{ vars.HARVEST_MAX_PRS_PER_RUN || '10' }}"
+      - name: Report
+        if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: harvest-report
+          path: |
+            .harvest/report.json
+            .harvest/gate-results.json
+          if-no-files-found: ignore

@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "about": "Claude Code -> ZCode. `rules` rewrite the text of the files matching `files` (globs). `detectors` only report what is left over and has no ZCode equivalent yet: a detector hit in the harvest report is a candidate for a new rule. Differences a regex cannot see (hook events, frontmatter keys, command namespacing) live in scripts/lib/compat.mjs. Every `examples`, `keep` and `example` entry is executed by test/compat.test.mjs.",
+  "rules": [
+    {
+      "id": "user-instruction-file",
+      "what": "ZCode reads AGENTS.md as the instruction file and never reads CLAUDE.md.",
+      "files": [
+        "**/SKILL.md",
+        "SKILL.md",
+        "commands/**",
+        "agents/**"
+      ],
+      "find": "~/\\.claude/CLAUDE\\.md",
+      "replace": "~/.zcode/AGENTS.md",
+      "examples": [
+        {
+          "file": "SKILL.md",
+          "from": "Keep your personal rules in ~/.claude/CLAUDE.md.",
+          "to": "Keep your personal rules in ~/.zcode/AGENTS.md."
+        }
+      ]
+    },
+    {
+      "id": "instruction-file",
+      "what": "Same, for project files. Paths inside URLs or paths are left alone: they point at the upstream file.",
+      "files": [
+        "**/SKILL.md",
+        "SKILL.md",
+        "commands/**",
+        "agents/**"
+      ],
+      "find": "(?<![\\w./-])CLAUDE\\.md\\b",
+      "replace": "AGENTS.md",
+      "examples": [
+        {
+          "file": "skills/a/SKILL.md",
+          "from": "Add these conventions to your project's CLAUDE.md.",
+          "to": "Add these conventions to your project's AGENTS.md."
+        }
+      ],
+      "keep": [
+        {
+          "file": "skills/a/SKILL.md",
+          "text": "See https://github.com/owner/repo/blob/main/CLAUDE.md."
+        },
+        {
+          "file": "skills/a/SKILL.md",
+          "text": "CLAUDE.local.md is never committed."
+        },
+        {
+          "file": "README.md",
+          "text": "Update CLAUDE.md."
+        }
+      ]
+    },
+    {
+      "id": "user-component-dirs",
+      "what": "User-level skills and agents live under ~/.zcode in ZCode.",
+      "files": [
+        "**/SKILL.md",
+        "SKILL.md",
+        "commands/**",
+        "agents/**"
+      ],
+      "find": "~/\\.claude/(skills|agents)\\b",
+      "replace": "~/.zcode/$1",
+      "examples": [
+        {
+          "file": "SKILL.md",
+          "from": "Install it under ~/.claude/skills/foo or ~/.claude/agents/bar.md.",
+          "to": "Install it under ~/.zcode/skills/foo or ~/.zcode/agents/bar.md."
+        }
+      ],
+      "keep": [
+        {
+          "file": "SKILL.md",
+          "text": "Your settings are in ~/.claude/settings.json."
+        }
+      ]
+    },
+    {
+      "id": "project-component-dirs",
+      "what": "Project-level skills and agents live under .zcode/ in ZCode.",
+      "files": [
+        "**/SKILL.md",
+        "SKILL.md",
+        "commands/**",
+        "agents/**"
+      ],
+      "find": "(?<![\\w.-])\\.claude/(skills|agents)(?![\\w-])",
+      "replace": ".zcode/$1",
+      "examples": [
+        {
+          "file": "SKILL.md",
+          "from": "Create .claude/agents/reviewer.md and .claude/skills/review/SKILL.md.",
+          "to": "Create .zcode/agents/reviewer.md and .zcode/skills/review/SKILL.md."
+        }
+      ],
+      "keep": [
+        {
+          "file": "SKILL.md",
+          "text": "The manifest lives in .claude-plugin/plugin.json."
+        }
+      ]
+    },
+    {
+      "id": "hook-on-failure-block",
+      "what": "Hook failure policy: ZCode spells it onError (allow | deny).",
+      "files": [
+        "**/hooks.json",
+        "**/plugin.json"
+      ],
+      "find": "\"onFailure\"\\s*:\\s*\"block\"",
+      "replace": "\"onError\": \"deny\"",
+      "examples": [
+        {
+          "file": "hooks/hooks.json",
+          "from": "{\"type\": \"command\", \"command\": \"check.sh\", \"onFailure\": \"block\"}",
+          "to": "{\"type\": \"command\", \"command\": \"check.sh\", \"onError\": \"deny\"}"
+        }
+      ]
+    },
+    {
+      "id": "hook-on-failure-continue",
+      "what": "Hook failure policy: ZCode spells it onError (allow | deny).",
+      "files": [
+        "**/hooks.json",
+        "**/plugin.json"
+      ],
+      "find": "\"onFailure\"\\s*:\\s*\"continue\"",
+      "replace": "\"onError\": \"allow\"",
+      "examples": [
+        {
+          "file": "hooks/hooks.json",
+          "from": "{\"onFailure\": \"continue\", \"command\": \"x\"}",
+          "to": "{\"onError\": \"allow\", \"command\": \"x\"}"
+        }
+      ]
+    },
+    {
+      "id": "agent-omit-instruction-file-true",
+      "what": "Claude Code's omitClaudeMd is ZCode's injectAgentsMd with the meaning inverted.",
+      "files": [
+        "agents/**/*.md"
+      ],
+      "flags": "m",
+      "find": "^omitClaudeMd:[ \\t]*true[ \\t]*\\r?$",
+      "replace": "injectAgentsMd: false",
+      "examples": [
+        {
+          "file": "agents/reviewer.md",
+          "from": "---\nname: reviewer\nomitClaudeMd: true\n---\nReview the diff.",
+          "to": "---\nname: reviewer\ninjectAgentsMd: false\n---\nReview the diff."
+        }
+      ]
+    },
+    {
+      "id": "agent-omit-instruction-file-false",
+      "what": "Claude Code's omitClaudeMd is ZCode's injectAgentsMd with the meaning inverted.",
+      "files": [
+        "agents/**/*.md"
+      ],
+      "flags": "m",
+      "find": "^omitClaudeMd:[ \\t]*false[ \\t]*\\r?$",
+      "replace": "injectAgentsMd: true",
+      "examples": [
+        {
+          "file": "agents/reviewer.md",
+          "from": "---\nname: reviewer\nomitClaudeMd: false\n---\nReview the diff.",
+          "to": "---\nname: reviewer\ninjectAgentsMd: true\n---\nReview the diff."
+        }
+      ],
+      "keep": [
+        {
+          "file": "SKILL.md",
+          "text": "---\nomitClaudeMd: true\n---"
+        }
+      ]
+    }
+  ],
+  "detectors": [
+    {
+      "id": "claude-path-unmapped",
+      "what": "A Claude Code path with no ZCode equivalent mapped yet (settings.json, commands, rules...).",
+      "files": [
+        "**/SKILL.md",
+        "SKILL.md",
+        "commands/**",
+        "agents/**"
+      ],
+      "find": "~/\\.claude/[\\w.-]+|(?<![\\w.-])\\.claude/[\\w.-]+",
+      "example": {
+        "file": "SKILL.md",
+        "text": "Your permissions live in .claude/settings.json."
+      }
+    },
+    {
+      "id": "claude-local-instructions",
+      "what": "ZCode has no per-user project instruction file.",
+      "files": [
+        "**/SKILL.md",
+        "SKILL.md",
+        "commands/**",
+        "agents/**"
+      ],
+      "find": "CLAUDE\\.local\\.md",
+      "example": {
+        "file": "SKILL.md",
+        "text": "Never commit CLAUDE.local.md."
+      }
+    },
+    {
+      "id": "claude-code-env",
+      "what": "Environment variable Claude Code sets that ZCode does not.",
+      "find": "\\bCLAUDE_CODE_(?!SESSION_ID)[A-Z_]+\\b|\\bCLAUDECODE\\b",
+      "example": {
+        "file": "hooks/check.sh",
+        "text": "if [ -n \"$CLAUDECODE\" ]; then exit 0; fi"
+      }
+    },
+    {
+      "id": "plugin-option-env",
+      "what": "userConfig values do not reach hook commands in ZCode.",
+      "find": "\\bCLAUDE_PLUGIN_OPTION_\\w*",
+      "example": {
+        "file": "hooks/check.sh",
+        "text": "echo \"$CLAUDE_PLUGIN_OPTION_TOKEN\""
+      }
+    },
+    {
+      "id": "user-config-outside-mcp",
+      "what": "${user_config.*} is only expanded in MCP definitions.",
+      "find": "\\$\\{user_config\\.[\\w.-]+\\}",
+      "skipFiles": [
+        "**/.mcp.json",
+        "**/plugin.json"
+      ],
+      "example": {
+        "file": "hooks/hooks.json",
+        "text": "{\"command\": \"run.sh --token ${user_config.token}\"}"
+      }
+    },
+    {
+      "id": "transcript-path",
+      "what": "ZCode hands hooks a one-line stand-in, not the real transcript.",
+      "files": [
+        "hooks/**"
+      ],
+      "find": "\\btranscript_path\\b",
+      "example": {
+        "file": "hooks/audit.py",
+        "text": "with open(input['transcript_path']) as fh:"
+      }
+    },
+    {
+      "id": "mcp-bundle",
+      "what": "MCPB and DXT bundles are recognized but not loaded.",
+      "files": [
+        "**/.mcp.json",
+        "**/plugin.json"
+      ],
+      "find": "\\.(mcpb|dxt)\\b",
+      "example": {
+        "file": ".mcp.json",
+        "text": "{\"mcpServers\": {\"x\": \"server.mcpb\"}}"
+      }
+    },
+    {
+      "id": "plugin-cli-command",
+      "what": "Claude Code's /plugin subcommands; ZCode manages plugins in /plugins and the app.",
+      "files": [
+        "**/SKILL.md",
+        "SKILL.md",
+        "commands/**",
+        "agents/**"
+      ],
+      "find": "(?<![\\w:/])/plugin\\s+(install|uninstall|update|browse|marketplace\\s+(add|remove|update))\\b",
+      "example": {
+        "file": "SKILL.md",
+        "text": "Run /plugin install foo@bar to get it."
+      }
+    },
+    {
+      "id": "claude-slash-command",
+      "what": "A Claude Code built-in command with no ZCode counterpart.",
+      "files": [
+        "**/SKILL.md",
+        "SKILL.md",
+        "commands/**",
+        "agents/**"
+      ],
+      "find": "(?<![\\w:/])/(security-review|terminal-setup|release-notes|upgrade|privacy-settings|add-dir|doctor|insights|btw)(?![\\w-])",
+      "example": {
+        "file": "SKILL.md",
+        "text": "Then call /security-review."
+      }
+    }
+  ]
+}
