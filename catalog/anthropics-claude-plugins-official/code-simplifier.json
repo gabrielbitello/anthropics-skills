@@ -1,0 +1,47 @@
+{
+  "id": "anthropics-claude-plugins-official/code-simplifier",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "code-simplifier",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "productivity",
+  "description": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preserving functionality. Focuses on recently modified code.",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "03ee161f621d745fa84a4b88e935cebdbf446fd3",
+    "path": "plugins/code-simplifier",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/code-simplifier",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a3af44bcf581524f5a0633b6d62cfa5798286cecc95a42c7ce4c603fcd11f8fd",
+  "omittedFiles": 0,
+  "outputHash": "a8cfbbbbce239162d735e80545ac8a22ea032be9d9ff55ccfe1272a058bf534f",
+  "generator": "a3afffd92793:1",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "agents/code-simplifier.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-18T07:23:27.502Z"
+}

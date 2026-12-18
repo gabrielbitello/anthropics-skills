@@ -1,0 +1,41 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/voltagent-lang",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "voltagent-lang",
+  "version": "1.0.4",
+  "upstreamVersion": "1.0.4",
+  "category": "developer-tools",
+  "description": "Language-specific expert agents with deep framework knowledge - Python, TypeScript, Go, Rust, Java, and more",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/02-language-specialists",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/02-language-specialists",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f51eec9a334a30b080a24d15d73df729e6deeb55accaa19df20e68434e38cab5",
+  "omittedFiles": 0,
+  "outputHash": "03f16d8d338b6e8424a9a5a3d08004a521fc13a84e7a390a7a306a4d6d813d2f",
+  "generator": "a3afffd92793:1",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-18T07:23:31.228Z"
+}

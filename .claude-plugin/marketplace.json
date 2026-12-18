@@ -1,8 +1,8 @@
 {
   "name": "anthropics-skills",
   "metadata": {
-    "description": "One ZCode plugin per skill from anthropics/skills, auto-synced from upstream",
-    "version": "0.2.0"
+    "description": "ZCode plugins aggregated from anthropics/skills and other open-source marketplaces, split by category",
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -10,14 +10,14 @@
       "source": "./skills/academy-guide",
       "version": "0.1.6",
       "description": "> Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "algorithmic-art",
       "source": "./skills/algorithmic-art",
       "version": "0.1.6",
       "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or",
-      "category": "other"
+      "category": "developer-tools"
     },
     {
       "name": "brand-guidelines",
@@ -31,7 +31,7 @@
       "source": "./skills/canvas-design",
       "version": "0.1.6",
       "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "claude-api",
@@ -45,14 +45,14 @@
       "source": "./skills/discernment-nudge",
       "version": "0.1.6",
       "description": "> After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, an",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "doc-coauthoring",
       "source": "./skills/doc-coauthoring",
       "version": "0.1.6",
       "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This wor",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "docx",
@@ -66,14 +66,14 @@
       "source": "./skills/frontend-design",
       "version": "0.1.6",
       "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defau",
-      "category": "other"
+      "category": "developer-tools"
     },
     {
       "name": "internal-comms",
       "source": "./skills/internal-comms",
       "version": "0.1.6",
       "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal com",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "mcp-builder",
@@ -115,7 +115,7 @@
       "source": "./skills/theme-factory",
       "version": "0.1.6",
       "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact t",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "web-artifacts-builder",
@@ -137,6 +137,198 @@
       "version": "0.1.6",
       "description": "\"Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e",
       "category": "productivity"
+    },
+    {
+      "name": "code-simplifier",
+      "source": "./plugins/anthropics-claude-plugins-official/code-simplifier",
+      "version": "1.0.0",
+      "description": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preserving functionality. Focuses on recently modified code.",
+      "category": "productivity",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/code-simplifier",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "pm-data-analytics",
+      "source": "./plugins/phuryn-pm-skills/pm-data-analytics",
+      "version": "2.3.0",
+      "description": "Data analytics skills for PMs: SQL query generation and cohort analysis. Analyze user data, generate queries, and identify retention patterns.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-data-analytics",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-go-to-market",
+      "source": "./plugins/phuryn-pm-skills/pm-go-to-market",
+      "version": "2.3.0",
+      "description": "Go-to-market skills for PMs: GTM strategy, growth loops, GTM motions, beachhead segments, and ideal customer profiles.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-market-research",
+      "source": "./plugins/phuryn-pm-skills/pm-market-research",
+      "version": "2.3.0",
+      "description": "Market research skills for PMs: user personas, market segmentation, sentiment analysis, competitive analysis, and survey design.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-marketing-growth",
+      "source": "./plugins/phuryn-pm-skills/pm-marketing-growth",
+      "version": "2.3.0",
+      "description": "Product marketing and growth skills: marketing ideas, value proposition statements, North Star metrics, product naming, and positioning.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-marketing-growth",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-product-discovery",
+      "source": "./plugins/phuryn-pm-skills/pm-product-discovery",
+      "version": "2.3.0",
+      "description": "Product discovery skills for PMs: ideation, experiments, assumption testing, feature prioritization, and customer interview synthesis.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-product-strategy",
+      "source": "./plugins/phuryn-pm-skills/pm-product-strategy",
+      "version": "2.3.0",
+      "description": "Product strategy skills for PMs: vision, strategy canvas, value propositions, lean canvas, business model canvas, SWOT, PESTLE, Ansoff Matrix, Porter's Five Forces, and monetization.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-toolkit",
+      "source": "./plugins/phuryn-pm-skills/pm-toolkit",
+      "version": "2.3.0",
+      "description": "PM utility skills: resume review, NDA drafting, privacy policy generation, and grammar/flow checking. Essential tools for product managers beyond core product work.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-toolkit",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "voltagent-core-dev",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/voltagent-core-dev",
+      "version": "1.0.4",
+      "description": "Essential development subagents for everyday coding tasks - backend, frontend, fullstack, mobile, and API design",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "voltagent-data-ai",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/voltagent-data-ai",
+      "version": "1.0.2",
+      "description": "Data engineering, ML, and AI specialists - data pipelines, machine learning, LLM architecture",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "voltagent-domains",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/voltagent-domains",
+      "version": "1.0.6",
+      "description": "Domain-specific technology experts - blockchain, fintech, gaming, IoT, payments, X/Twitter APIs",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/07-specialized-domains",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "voltagent-infra",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/voltagent-infra",
+      "version": "1.0.2",
+      "description": "DevOps, cloud, and deployment specialists - Kubernetes, Terraform, AWS, Azure, GCP, and SRE",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/03-infrastructure",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "voltagent-lang",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/voltagent-lang",
+      "version": "1.0.4",
+      "description": "Language-specific expert agents with deep framework knowledge - Python, TypeScript, Go, Rust, Java, and more",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/02-language-specialists",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "voltagent-meta",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/voltagent-meta",
+      "version": "1.0.5",
+      "description": "Agent coordination and meta-programming - multi-agent orchestration, workflow automation, and safe refactor governance. Works best with other voltagent plugins installed.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/09-meta-orchestration",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "voltagent-qa-sec",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/voltagent-qa-sec",
+      "version": "1.1.5",
+      "description": "Testing, security, and code quality experts - code review, penetration testing, QA automation",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/04-quality-security",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "voltagent-research",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/voltagent-research",
+      "version": "1.0.5",
+      "description": "Research, search, and analysis specialists - market research, competitive analysis, trend forecasting, and idea validation",
+      "category": "productivity",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/10-research-analysis",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
     }
   ]
 }

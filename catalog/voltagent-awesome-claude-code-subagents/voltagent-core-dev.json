@@ -1,0 +1,41 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/voltagent-core-dev",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "voltagent-core-dev",
+  "version": "1.0.4",
+  "upstreamVersion": "1.0.4",
+  "category": "developer-tools",
+  "description": "Essential development subagents for everyday coding tasks - backend, frontend, fullstack, mobile, and API design",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/01-core-development",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "87c12d82f2f7a75a96ea1f55aade7a8442391d34026d390d9098ff1cf69b4408",
+  "omittedFiles": 0,
+  "outputHash": "39c66f45e0a427467a471d63d531aca6e2fa213b9a48139d9678a050bed81706",
+  "generator": "a3afffd92793:1",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-18T07:23:31.180Z"
+}
