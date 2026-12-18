@@ -40,6 +40,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         if: steps.gate.outputs.scan == 'true'
         with:
+          fetch-depth: 0 # the diff needs the merge base with the base branch
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         if: steps.gate.outputs.scan == 'true'
@@ -49,9 +50,11 @@ jobs:
         if: steps.gate.outputs.scan == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
           PR: ${{ github.event.pull_request.number || inputs.pr }}
         run: |
-          echo "BASE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          # HEAD is GitHub's trial merge of the pull request, not the base branch.
+          echo "BASE=origin/$(gh pr view "$PR" --json baseRefName --jq .baseRefName)" >> "$GITHUB_ENV"
           git -c credential.helper= -c credential.helper='!gh auth git-credential' fetch --quiet origin "refs/pull/$PR/head"
           git worktree add --detach ../pr-head FETCH_HEAD
       - name: Scan
