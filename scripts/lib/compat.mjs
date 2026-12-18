@@ -6,6 +6,11 @@ const SPECIAL = /[.*+?^${}()|[\]\\]/;
 // Hook events and handler types the ZCode runtime implements.
 const HOOK_EVENTS = new Set(['SessionStart', 'UserPromptSubmit', 'PreToolUse', 'PermissionRequest', 'PostToolUse', 'PostToolUseFailure', 'Stop']);
 const HOOK_TYPES = new Set(['command', 'process']);
+// Events whose output can add context, and a hook that prints it as plain text: ZCode only
+// injects what a hook prints when it is JSON (additionalContext); anything else is dropped.
+const CONTEXT_EVENTS = new Set(['SessionStart', 'UserPromptSubmit', 'PostToolUse', 'PostToolUseFailure', 'Stop']);
+const PRINTS = /\b(echo|cat|printf|print|puts|write-output)\b/i;
+const JSON_OUTPUT = /additionalContext|additional_context|systemMessage|hookSpecificOutput/;
 // Frontmatter keys ZCode acts on; the others are silently ignored.
 const SKILL_KEYS = new Set(['name', 'description', 'when_to_use', 'license', 'metadata']);
 const AGENT_KEYS = new Set(['name', 'description', 'model', 'thoughtLevel', 'color', 'permissionMode', 'maxTurns', 'memory', 'tools', 'disallowedTools', 'skills', 'background', 'injectAgentsMd', 'mcpServers']);
@@ -95,6 +100,10 @@ export function structuralWarnings(files) {
         for (const group of [].concat(groups ?? [])) {
           for (const handler of [].concat(group?.hooks ?? group ?? [])) {
             if (handler?.type && !HOOK_TYPES.has(handler.type)) warnings.push({ detector: 'hook-type-unsupported', file: path, detail: handler.type });
+            const command = String(handler?.command ?? '');
+            if (CONTEXT_EVENTS.has(event) && (!handler?.type || handler.type === 'command') && PRINTS.test(command) && !JSON_OUTPUT.test(command)) {
+              warnings.push({ detector: 'hook-context-needs-json', file: path, detail: `${event}: ${command.slice(0, 80)}` });
+            }
           }
         }
       }

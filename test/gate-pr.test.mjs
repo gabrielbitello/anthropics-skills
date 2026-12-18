@@ -43,7 +43,7 @@ test('the PR body explains origin, gate reasons, adaptations and warnings withou
   assert.match(body, new RegExp(`\\[\`aaaaaaa\`\\]\\(https://github\\.com/acme/mkt/tree/${'a'.repeat(40)}/plugins/runner\\)`));
   assert.match(body, /- Licença: MIT/);
   assert.match(body, /- Versão: 2\.0\.1 \(upstream 2\.0\.0\) — atualização de um plugin já publicado/);
-  assert.match(body, /\*\*contém código que será executado\*\*/);
+  assert.match(body, /\*\*contém código que será executado ou texto suspeito\*\*/);
   assert.match(body, /- \*\*Arquivo de script\*\* \(1\): `scripts\/run\.sh`/);
   assert.match(body, /- \*\*Hook\*\* \(1\): `hooks\/hooks\.json`/);
   assert.match(body, /- \*\*Código dentro das instruções\*\* \(1\): `skills\/runner\/SKILL\.md \(3 blocos: bash, python\)`/);
@@ -60,5 +60,5 @@ test('a discovered prose plugin and a runtime fetcher are called out', () => {
   assert.match(body, /- Nenhuma necessária\./);
 
   const fetched = prBody({ ...entry, gate: { ...entry.gate, runtimeFetchers: [{ file: '.mcp.json', server: 'ctx', command: 'npx' }] } });
-  assert.match(fetched, /⚠️ Baixa código em tempo de execução: `npx` \(ctx\)\. A varredura não cobre esse código\./);
+  assert.match(fetched, /⚠️ Baixa código em tempo de execução: `npx` \(ctx\)\. A revisão não cobre esse código\./);
 });

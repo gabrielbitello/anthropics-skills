@@ -282,6 +282,19 @@
       }
     },
     {
+      "id": "agent-model-alias",
+      "what": "ZCode reads Claude Code's model names (sonnet, opus, haiku, main) as 'inherit': the agent runs on the session model and reasoning level, and its thoughtLevel is ignored. A ZCode model name plus thoughtLevel pins one.",
+      "files": [
+        "agents/**/*.md"
+      ],
+      "flags": "m",
+      "find": "^model:[ \\t]*(sonnet|opus|haiku|main)[ \\t]*\\r?$",
+      "example": {
+        "file": "agents/reviewer.md",
+        "text": "---\nname: reviewer\nmodel: opus\n---\nReview."
+      }
+    },
+    {
       "id": "claude-slash-command",
       "what": "A Claude Code built-in command with no ZCode counterpart.",
       "files": [

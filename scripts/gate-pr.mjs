@@ -1,25 +1,27 @@
 // Turns the plugins that scripts/harvest.mjs staged under .harvest/review into pull
 // requests: one per plugin, on gate/<source>--<plugin>, with the files already in their
-// final place, so a merge needs nothing else.
+// final place, so a merge needs nothing else. The review itself is done with the
+// aggregator-security-review skill and scripts/review.mjs.
 //
-//   node scripts/gate-pr.mjs [--max 10] [--scan] [--dry-run]
+//   node scripts/gate-pr.mjs [--max 10] [--dry-run]
 //
-// --max caps how many PRs one run may open or update; the rest waits for the next run.
-// --scan runs the security review right after each PR, since GitHub does not trigger
-// workflows for pull requests opened with the workflow token.
+// --max caps how many pull requests one run may open or update; the rest waits for the next.
 import { execFileSync } from 'node:child_process';
 import { cpSync, existsSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { generateMarketplace } from './generate-marketplace.mjs';
-import { LABELS, ensureLabels, gh, mergeIfApproved, prLabels, setLabels } from './lib/pr.mjs';
+import { LABELS, ensureLabels, gh, prLabels, setLabels } from './lib/pr.mjs';
 import { NAME_RE, readJson, writeJson } from './lib/util.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url)).replace(/\/$/, '');
 const STAGED = join(root, '.harvest', 'review');
 const BOT = ['-c', 'user.name=github-actions[bot]', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com'];
 const SOURCE_ID = /^[a-z0-9][a-z0-9._-]*$/;
-const REASON = { script: 'Arquivo de script', 'inline-code': 'Código dentro das instruções', mcp: 'Servidor MCP', hook: 'Hook' };
+const REASON = {
+  script: 'Arquivo de script', 'inline-code': 'Código dentro das instruções', mcp: 'Servidor MCP', hook: 'Hook',
+  binary: 'Executável binário', 'binary-build': 'Código que cria ou obtém um executável', 'remote-code': 'Baixa e executa código remoto',
+  'prompt-injection': 'Possível prompt injection', 'hidden-text': 'Texto invisível',
+};
 
 const git = (args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
 
@@ -41,22 +43,28 @@ export function plan(items, max, remoteHashOf) {
 
 // Upstream text is untrusted markdown: no HTML, no @mentions, no table or code escapes.
 const md = (text) => String(text ?? '').replace(/<[^>]*>/g, '').replace(/[`|@]/g, (c) => (c === '|' ? '\\|' : c === '`' ? "'" : '`@`')).slice(0, 300);
+const short = (text, max = 120) => (String(text).length > max ? `${String(text).slice(0, max)}…` : String(text));
+
+const where = (reason) => {
+  if (reason.kind === 'binary') return `${reason.path} (${reason.format})`;
+  if (reason.hits) return `${reason.path} (linhas ${reason.hits.map((h) => h.line).join(', ')}${reason.total > reason.hits.length ? ` e mais ${reason.total - reason.hits.length}` : ''})`;
+  if (reason.kind === 'inline-code') return `${reason.path} (${reason.blocks} blocos: ${reason.langs.join(', ')})`;
+  return reason.path;
+};
 
 export function prBody(entry, { update = false } = {}) {
   const byKind = new Map();
-  for (const reason of entry.gate.reasons) {
-    const where = reason.kind === 'inline-code' ? `${reason.path} (${reason.blocks} blocos: ${reason.langs.join(', ')})` : reason.path;
-    byKind.set(reason.kind, [...(byKind.get(reason.kind) ?? []), where]);
-  }
+  for (const reason of entry.gate.reasons) byKind.set(reason.kind, [...(byKind.get(reason.kind) ?? []), where(reason)]);
   const list = (things) => (things.length > 6 ? [...things.slice(0, 6), `e mais ${things.length - 6}`] : things);
   const warnings = new Map();
   for (const warning of entry.compatWarnings ?? []) {
     warnings.set(warning.detector, [...(warnings.get(warning.detector) ?? []), `${warning.file}${warning.line ? `:${warning.line}` : ''}: ${warning.detail}`]);
   }
+  const triggered = entry.gate.reasons.filter((r) => r.hits).slice(0, 8);
   return [
     md(entry.description),
     '',
-    `Este plugin foi colhido automaticamente e ${entry.gate.forced ? 'vem de uma fonte descoberta pelo próprio harvester' : '**contém código que será executado**'}, então ele só chega à \`main\` depois da varredura de segurança.`,
+    `Este plugin foi colhido automaticamente e ${entry.gate.forced ? 'vem de uma fonte descoberta pelo próprio harvester' : '**contém código que será executado ou texto suspeito**'}, então ele só chega à \`main\` depois da revisão de segurança.`,
     '',
     '### Origem',
     `- Repo: \`${entry.source.repo}\` @ [\`${entry.source.commit.slice(0, 7)}\`](https://github.com/${entry.source.repo}/tree/${entry.source.commit}/${entry.source.path === '.' ? '' : entry.source.path}) — \`${entry.source.path}\``,
@@ -66,7 +74,10 @@ export function prBody(entry, { update = false } = {}) {
     '### Por que este PR',
     ...(entry.gate.forced && !entry.gate.reasons.length
       ? ['Tudo o que vem de uma fonte descoberta passa por PR, mesmo sem código executável.']
-      : [...byKind].map(([kind, where]) => `- **${REASON[kind] ?? kind}** (${where.length}): ${list(where).map((w) => `\`${md(w)}\``).join(', ')}`)),
+      : [...byKind].map(([kind, places]) => `- **${REASON[kind] ?? kind}** (${places.length}): ${list(places).map((w) => `\`${md(w)}\``).join(', ')}`)),
+    ...(triggered.length
+      ? ['', '### O que acionou os detectores', ...triggered.map((r) => `- \`${r.path}\`: ${r.hits.map((h) => md(short(h.detail))).join(' · ')}${r.total > r.hits.length ? ` (+${r.total - r.hits.length})` : ''}`)]
+      : []),
     '',
     '### Componentes',
     Object.entries(entry.components).map(([kind, count]) => `${kind} ${count}`).join(' · '),
@@ -76,16 +87,16 @@ export function prBody(entry, { update = false } = {}) {
     '',
     '### Avisos de compatibilidade',
     warnings.size
-      ? [...warnings].map(([detector, where]) => `- \`${detector}\`: ${list(where).slice(0, 3).map((w) => md(w)).join('; ')}${where.length > 3 ? ` (+${where.length - 3})` : ''}`)
+      ? [...warnings].map(([detector, places]) => `- \`${detector}\`: ${list(places).slice(0, 3).map((w) => md(w)).join('; ')}${places.length > 3 ? ` (+${places.length - 3})` : ''}`)
       : '- Nenhum.',
     ...(entry.gate.runtimeFetchers.length
-      ? ['', '⚠️ Baixa código em tempo de execução: ' + entry.gate.runtimeFetchers.map((r) => `\`${r.command}\` (${r.server})`).join(', ') + '. A varredura não cobre esse código.']
+      ? ['', '⚠️ Baixa código em tempo de execução: ' + entry.gate.runtimeFetchers.map((r) => `\`${r.command}\` (${r.server})`).join(', ') + '. A revisão não cobre esse código.']
       : []),
     '',
     '### Fluxo',
-    '1. O workflow **Security review** envia ao GLM os trechos listados acima e registra o veredito em um comentário deste PR.',
-    "2. `security-approved` → pronto para o merge. `security-rejected` → não fazer o merge sem revisar os achados.",
-    '3. Os arquivos já estão no lugar final: o merge não precisa de mais nada. O `marketplace.json` é regenerado em seguida pelo workflow **Catalog**.',
+    '1. Na skill **aggregator-security-review**, `node scripts/review.mjs material --pr <número>` prepara exatamente o que revisar.',
+    '2. O veredito vira um comentário deste PR e um label: `security-approved` ou `security-rejected`.',
+    '3. Os arquivos já estão no lugar final: `node scripts/review.mjs merge --pr <número>` faz o merge do que foi revisado, e o workflow **Catalog** regenera o `marketplace.json`.',
     '',
   ].join('\n');
 }
@@ -107,38 +118,12 @@ function remoteState(branch, catalogRel) {
   }
 }
 
-function scanPullRequest(pr) {
-  try {
-    execFileSync(process.execPath, [join(root, 'scripts', 'security-review.mjs'), '--pr', pr, '--dir', root, '--base', 'origin/main'], {
-      cwd: root, stdio: 'inherit', env: { ...process.env, HARVEST_SKIP_CHECKS: 'true' },
-    });
-  } catch (err) {
-    return { state: 'OPEN', error: String(err.stderr ?? err.message).slice(0, 200) };
-  }
-  const state = gh(['pr', 'view', pr, '--json', 'state', '--jq', '.state']);
-  return { state, merged: state === 'MERGED' };
-}
-
-async function handle(item, { scan, dryRun, autoMerge, remoteStateOf }) {
+function handle(item, { dryRun, remoteStateOf }) {
   const entry = readJson(join(STAGED, item.sourceId, `${item.name}.json`));
   if (!NAME_RE.test(item.name) || !SOURCE_ID.test(item.sourceId) || entry.name !== item.name) throw new Error('unexpected id, refusing to continue');
   const branch = branchFor(item.sourceId, item.name);
   let pr = openPr(branch);
-
-  if (item.status === 'up-to-date') {
-    if (!pr) return { id: item.id, status: 'up-to-date' };
-    const labels = prLabels(pr);
-    // An approval earned while auto-merge was still off is honoured on a later run.
-    if (labels.includes(LABELS.approved)) {
-      return { id: item.id, status: 'up-to-date', pr: Number(pr), scan: { merged: mergeIfApproved(pr, { autoMerge, skipChecks: true }) === 'merged' } };
-    }
-    // A scan that failed before (no key, quota) gets another chance on a later run.
-    if (scan && labels.includes(LABELS.error)) {
-      git(['checkout', '-q', '--detach', 'FETCH_HEAD']);
-      return { id: item.id, status: 'up-to-date', pr: Number(pr), scan: scanPullRequest(pr) };
-    }
-    return { id: item.id, status: 'up-to-date', pr: Number(pr) };
-  }
+  if (item.status === 'up-to-date') return { id: item.id, status: 'up-to-date', ...(pr ? { pr: Number(pr) } : {}) };
   if (dryRun) return { id: item.id, status: item.status, branch, pr: pr ? Number(pr) : null };
 
   const pluginRel = `plugins/${item.sourceId}/${item.name}`;
@@ -158,33 +143,25 @@ async function handle(item, { scan, dryRun, autoMerge, remoteStateOf }) {
   writeFileSync(bodyFile, prBody(entry, { update: item.prior }));
   if (pr) {
     gh(['pr', 'edit', pr, '--title', prTitle(entry), '--body-file', bodyFile]);
-    setLabels(pr, { add: [LABELS.pending], remove: [LABELS.approved] });
+    // New content: an approval earned before no longer counts.
+    setLabels(pr, { add: [LABELS.pending], remove: [LABELS.approved, LABELS.rejected, LABELS.error] });
   } else {
     pr = gh(['pr', 'create', '--base', 'main', '--head', branch, '--title', prTitle(entry), '--body-file', bodyFile, '--label', LABELS.harvest, '--label', LABELS.pending]).split('/').pop();
   }
-  const result = { id: item.id, status: item.status, pr: Number(pr), branch };
-  if (scan) result.scan = scanPullRequest(pr);
-  return result;
-}
-
-// A merge done with the workflow token triggers no workflow, so the catalog is rebuilt here.
-function regenerateCatalog() {
-  git(['fetch', '--quiet', 'origin', 'main']);
-  git(['checkout', '-q', '-B', 'main', 'origin/main']);
-  generateMarketplace(root);
-  if (!git(['status', '--porcelain', '--', '.claude-plugin/marketplace.json'])) return;
-  git([...BOT, 'commit', '-q', '-m', 'chore: regenerate marketplace catalog', '--', '.claude-plugin/marketplace.json']);
-  git(['pull', '--rebase', '--quiet', 'origin', 'main']);
-  git(['push', '--quiet', 'origin', 'main']);
+  return { id: item.id, status: item.status, pr: Number(pr), branch };
 }
 
 async function main() {
   const args = process.argv.slice(2);
   const max = Number(args.includes('--max') ? args[args.indexOf('--max') + 1] : 10);
-  const scan = args.includes('--scan');
   const dryRun = args.includes('--dry-run');
   const report = readJson(join(root, '.harvest', 'report.json'));
-  if (!dryRun) ensureLabels();
+  const startedOn = git(['branch', '--show-current']) || git(['rev-parse', 'HEAD']);
+  if (!dryRun) {
+    ensureLabels();
+    // The run switches branches and resets the tree: nothing uncommitted may be in the way.
+    if (git(['status', '--porcelain'])) throw new Error('the working tree is not clean: commit or stash before opening pull requests');
+  }
   git(['fetch', '--quiet', 'origin', 'main']);
 
   const states = new Map();
@@ -200,20 +177,14 @@ async function main() {
       continue;
     }
     try {
-      const result = await handle(item, { scan, dryRun, autoMerge: process.env.HARVEST_AUTO_MERGE === 'true', remoteStateOf });
-      results.push(result);
-      // A merge moves main: the next branch must start from where main is now.
-      if (result.scan?.merged) git(['fetch', '--quiet', 'origin', 'main']);
+      results.push(handle(item, { dryRun, remoteStateOf }));
     } catch (err) {
       results.push({ id: item.id, status: 'failed', detail: String(err.stderr ?? err.message).slice(0, 300) });
     }
   }
-  if (!dryRun) {
-    if (results.some((r) => r.scan?.merged)) regenerateCatalog();
-    git(['checkout', '-q', '--detach', 'origin/main']);
-  }
+  if (!dryRun) git(['checkout', '-q', startedOn]);
   writeFileSync(join(root, '.harvest', 'gate-results.json'), JSON.stringify({ results, deferred }, null, 2) + '\n');
-  for (const r of results) console.log(`${r.status.padEnd(11)} ${r.id}${r.pr ? ` → #${r.pr}` : ''}${r.detail ? ` — ${r.detail}` : ''}${r.scan?.merged ? ' (merged)' : ''}${r.scan?.error ? ` — ${r.scan.error}` : ''}`);
+  for (const r of results) console.log(`${r.status.padEnd(11)} ${r.id}${r.pr ? ` → #${r.pr}` : ''}${r.detail ? ` — ${r.detail}` : ''}`);
   if (deferred.length) console.log(`deferred    ${deferred.length} plugins wait for a later run (--max ${max})`);
 }
 

@@ -1,6 +1,6 @@
-// Thin wrappers over the gh CLI for the harvest workflows. Text that comes from
-// upstream repositories or from the model (titles, bodies, verdicts) only ever travels
-// through files; it never reaches a command line.
+// Thin wrappers over the gh CLI for the aggregator scripts. Text that comes from upstream
+// repositories (titles, bodies, verdicts) only ever travels through files; it never reaches
+// a command line.
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -53,6 +53,10 @@ export function checkPr(pr) {
   return String(pr);
 }
 
+export function prView(pr, fields) {
+  return JSON.parse(gh(['pr', 'view', checkPr(pr), '--json', fields.join(',')]));
+}
+
 // Idempotent; fails quietly where the token cannot manage labels (fork pull requests).
 export function ensureLabels(labels = Object.values(LABELS)) {
   for (const label of labels) {
@@ -65,7 +69,7 @@ export function ensureLabels(labels = Object.values(LABELS)) {
 }
 
 export function prLabels(pr) {
-  return JSON.parse(gh(['pr', 'view', checkPr(pr), '--json', 'labels', '--jq', '[.labels[].name]']));
+  return prView(pr, ['labels']).labels.map((label) => label.name);
 }
 
 export function setLabels(pr, { add = [], remove = [] }) {
@@ -76,12 +80,17 @@ export function setLabels(pr, { add = [], remove = [] }) {
   if (args.length > 4) gh(args);
 }
 
-// One review comment per PR, replaced on every new scan. The repository comes from
-// checkoutRepository(): `gh repo view` ignores GH_REPO.
-export function upsertComment(pr, body) {
+// The review comment of a pull request: { id, body }, or null when it has none.
+export function reviewComment(pr) {
   const repo = checkoutRepository();
   const comments = JSON.parse(gh(['api', `repos/${repo}/issues/${checkPr(pr)}/comments?per_page=100`, '--jq', '[.[] | {id, body}]']));
-  const existing = comments.find((comment) => comment.body.startsWith(MARKER));
+  return comments.find((comment) => comment.body.startsWith(MARKER)) ?? null;
+}
+
+// One review comment per PR, replaced on every new review.
+export function upsertComment(pr, body) {
+  const repo = checkoutRepository();
+  const existing = reviewComment(pr);
   const dir = mkdtempSync(join(tmpdir(), 'review-comment-'));
   const file = join(dir, 'comment.json');
   writeFileSync(file, JSON.stringify({ body: `${MARKER}\n${body}` }));
@@ -92,15 +101,4 @@ export function upsertComment(pr, body) {
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
-}
-
-// Pull requests opened with the workflow token get no CI run of their own (GitHub does
-// not trigger workflows for that token), so for those pass skipChecks after having run
-// the tests in the same job.
-export function mergeIfApproved(pr, { autoMerge, skipChecks = false } = {}) {
-  if (!autoMerge) return 'auto-merge is off';
-  if (!prLabels(pr).includes(LABELS.approved)) return 'not approved';
-  if (!skipChecks) gh(['pr', 'checks', checkPr(pr), '--watch', '--interval', '15']);
-  gh(['pr', 'merge', checkPr(pr), '--squash', '--delete-branch']);
-  return 'merged';
 }

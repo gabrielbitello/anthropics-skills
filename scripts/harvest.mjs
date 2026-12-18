@@ -1,6 +1,5 @@
 // Harvests plugins from the sources listed in sources.json.
 //   node scripts/harvest.mjs [--dry-run] [--only owner/repo] [--no-discovery]
-import { appendFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { harvest, summarize } from './lib/harvest.mjs';
 import { resolveToken } from './lib/github.mjs';
@@ -17,6 +16,4 @@ const report = await harvest({
   token: resolveToken(),
 });
 
-const text = summarize(report);
-console.log(text);
-if (process.env.GITHUB_STEP_SUMMARY) appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\`\`\`\n${text}\n\`\`\`\n`);
+console.log(summarize(report));

@@ -12,7 +12,7 @@ import { join } from 'node:path';
 import { categorize } from './category.mjs';
 import { applyDictionary, compileDictionary, globToRegExp, namespaceCommands, structuralWarnings } from './compat.mjs';
 import { addToIndex, contentKey, createIndex, decide, normalizeName } from './dedup.mjs';
-import { classifyGate, normalizePath, runtimeFetchers } from './gate.mjs';
+import { classifyGate, compilePatterns, normalizePath, runtimeFetchers } from './gate.mjs';
 import { download, github, mapLimit, parseRepo, repoSlug, setToken } from './github.mjs';
 import {
   MAX_FILE_BYTES, baseName, decodeText, isSafeRelPath, isTextPath, parseFrontmatter, readJson, sha256, slugify,
@@ -20,7 +20,7 @@ import {
 } from './util.mjs';
 
 // Bump when the harvester changes what it writes, so every plugin is rebuilt once.
-export const PIPELINE_VERSION = 1;
+export const PIPELINE_VERSION = 2;
 export const STAGING_DIR = '.harvest';
 const DEFAULT_MAX_PLUGINS = 20;
 const UNSUPPORTED_MANIFEST_KEYS = ['channels', 'lspServers', 'outputStyles', 'settings'];
@@ -110,8 +110,11 @@ function parseJson(buffer) {
   }
 }
 
+// The dictionary and the gate patterns decide what a plugin becomes and where it goes:
+// a change in either rebuilds and re-judges every plugin once.
 function generatorId(root) {
-  return `${sha256(readFileSync(join(root, 'compat', 'dictionary.json'))).slice(0, 12)}:${PIPELINE_VERSION}`;
+  const data = ['compat/dictionary.json', 'gate/patterns.json'].map((p) => readFileSync(join(root, p)));
+  return `${sha256(Buffer.concat(data)).slice(0, 12)}:${PIPELINE_VERSION}`;
 }
 
 function normalizeVersion(value) {
@@ -391,13 +394,15 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
   }
   const warnings = [...unmapped, ...structuralWarnings(output)];
 
-  const gate = classifyGate(output);
+  const gate = classifyGate(output, ctx.patterns);
   const forced = source.discovered && gate.decision === 'direct';
   const upstreamChanged = !prior || prior.rawHash !== read.rawHash;
-  // Already accepted upstream code only comes back to a PR when that code changes.
-  const lane = !upstreamChanged || (gate.decision === 'direct' && !forced) ? 'direct' : 'review';
+  // A plugin that already went through a review only comes back when its upstream code
+  // changes. One that never did goes now, even if the only new thing is a stricter rule.
+  const reviewed = prior?.gate?.decision === 'review' || Boolean(prior?.gate?.forced);
+  const lane = gate.decision === 'direct' && !forced ? 'direct' : reviewed && !upstreamChanged ? 'direct' : 'review';
   const outputHash = hashOutput(output);
-  if (prior && prior.outputHash === outputHash) return { kind: 'unchanged' };
+  if (lane === 'direct' && prior && prior.outputHash === outputHash) return { kind: 'unchanged' };
 
   const version = prior ? nextVersion(prior, upstreamVersion) : normalizeVersion(upstreamVersion) ?? '0.1.0';
   const entry = {
@@ -427,9 +432,14 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
 }
 
 // Prose-only plugins go to plugins/ and catalog/ (under .harvest/dry-run in a dry run);
-// gated ones wait under .harvest/review for scripts/gate-pr.mjs.
+// gated ones wait under .harvest/review for scripts/gate-pr.mjs. A plugin that used to land
+// directly and is now gated leaves the tree until it has been reviewed.
 function writeItem(ctx, item) {
   if (item.kind === 'review') {
+    if (item.prior && !ctx.dryRun) {
+      rmSync(join(ctx.root, 'plugins', item.sourceId, item.name), { recursive: true, force: true });
+      rmSync(join(ctx.root, 'catalog', item.sourceId, `${item.name}.json`), { force: true });
+    }
     writeFiles(join(ctx.reviewDir, item.sourceId, item.name), item.output);
     writeJson(join(ctx.reviewDir, item.sourceId, `${item.name}.json`), item.entry);
     return;
@@ -563,6 +573,7 @@ export async function harvest({
   const ctx = {
     root, dryRun, only, discover: discoverSources, remote: cachedRemote(remote), sources, leads: [],
     compiled: compileDictionary(readJson(join(root, 'compat', 'dictionary.json'))),
+    patterns: compilePatterns(readJson(join(root, 'gate', 'patterns.json')).detectors),
     generator: generatorId(root),
     now,
     existing: loadExisting(root),
@@ -598,7 +609,7 @@ export async function harvest({
   return ctx.report;
 }
 
-// Human-readable digest of a run, also appended to the job summary in Actions.
+// Human-readable digest of a run, the same text for a dry run and for the real one.
 export function summarize(report) {
   const list = (title, items, format) => [
     `${title} (${items.length})`,

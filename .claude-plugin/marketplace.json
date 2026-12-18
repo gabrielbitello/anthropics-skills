@@ -13,6 +13,20 @@
       "category": "productivity"
     },
     {
+      "name": "aggregator-harvest",
+      "source": "./skills/aggregator-harvest",
+      "version": "0.1.0",
+      "description": "Update the plugins this ZCode marketplace aggregates, look for new plugins and marketplaces to add, and open a pull request for every plugin that carries code. Use whenever the user asks to harvest, u",
+      "category": "developer-tools"
+    },
+    {
+      "name": "aggregator-security-review",
+      "source": "./skills/aggregator-security-review",
+      "version": "0.1.0",
+      "description": "Review the pull requests that wait in this marketplace's security gate — harvested plugins that carry scripts, hooks, MCP servers, binaries or suspicious text — and record a verdict on each. Use whene",
+      "category": "developer-tools"
+    },
+    {
       "name": "algorithmic-art",
       "source": "./skills/algorithmic-art",
       "version": "0.1.6",
@@ -253,18 +267,6 @@
       "description": "Data engineering, ML, and AI specialists - data pipelines, machine learning, LLM architecture",
       "category": "developer-tools",
       "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai",
-      "author": {
-        "name": "VoltAgent",
-        "url": "https://github.com/VoltAgent"
-      }
-    },
-    {
-      "name": "voltagent-domains",
-      "source": "./plugins/voltagent-awesome-claude-code-subagents/voltagent-domains",
-      "version": "1.0.6",
-      "description": "Domain-specific technology experts - blockchain, fintech, gaming, IoT, payments, X/Twitter APIs",
-      "category": "developer-tools",
-      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/07-specialized-domains",
       "author": {
         "name": "VoltAgent",
         "url": "https://github.com/VoltAgent"

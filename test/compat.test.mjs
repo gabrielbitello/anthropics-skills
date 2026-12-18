@@ -73,6 +73,13 @@ test('a hook type ZCode cannot run is reported', () => {
   assert.deepEqual(warnings.map((w) => [w.file, w.detail]), [['hooks/hooks.json', 'http'], ['.claude-plugin/plugin.json', 'prompt']]);
 });
 
+test('a hook that prints its context as plain text is reported: ZCode only injects JSON', () => {
+  const warnings = structuralWarnings(new Map([
+    ['hooks/hooks.json', '{"hooks":{"SessionStart":[{"hooks":[{"type":"command","command":"cat hooks/rules.md"},{"type":"command","command":"node hooks/ctx.mjs"},{"type":"command","command":"echo {\\"additionalContext\\":\\"x\\"}"}]}],"PreToolUse":[{"hooks":[{"type":"command","command":"echo blocked"}]}]}}'],
+  ]));
+  assert.deepEqual(warnings, [{ detector: 'hook-context-needs-json', file: 'hooks/hooks.json', detail: 'SessionStart: cat hooks/rules.md' }]);
+});
+
 test('commands move under the plugin name to keep the /plugin:command form', () => {
   const files = new Map([['commands/review.md', 'a'], ['commands/git/pr.md', 'b'], ['commands/mine/keep.md', 'c'], ['skills/x/SKILL.md', 'd']]);
   assert.equal(namespaceCommands(files, 'mine', ['commands']), 2);
