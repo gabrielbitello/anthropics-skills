@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/mobile-developer",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "mobile-developer",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when building cross-platform mobile applications requiring native performance optimization, platform-specific features, and offline-first architecture. Use for React Native and Flutter ",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/01-core-development/mobile-developer.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/mobile-developer.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bf4f9ebb66b3fd15d2a516cb53c4c09c3d2703aa82ec24f8db906f2ab36c77db",
+  "omittedFiles": 0,
+  "outputHash": "9ff905e23fad84a01871dd43054c4e82459a9521a162d25f2012049353032349",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/mobile-developer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-19T18:57:20.443Z"
+}

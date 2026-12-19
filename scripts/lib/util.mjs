@@ -52,12 +52,13 @@ export function decodeText(buf) {
 export function parseFrontmatter(md) {
   const m = md.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   if (!m) return {};
+  const unquote = (value) => value.replace(/^(['"])([\s\S]*)\1$/, '$2');
   const out = {};
   let key = null;
   let buf = [];
   for (const line of m[1].split(/\r?\n/)) {
     if (/^[a-zA-Z_-]+:/.test(line)) {
-      if (key) out[key] = buf.join(' ').replace(/\s+/g, ' ').trim();
+      if (key) out[key] = unquote(buf.join(' ').replace(/\s+/g, ' ').trim());
       const i = line.indexOf(':');
       key = line.slice(0, i).trim();
       buf = [line.slice(i + 1).trim()];
@@ -65,7 +66,7 @@ export function parseFrontmatter(md) {
       buf.push(line.trim());
     }
   }
-  if (key) out[key] = buf.join(' ').replace(/\s+/g, ' ').trim();
+  if (key) out[key] = unquote(buf.join(' ').replace(/\s+/g, ' ').trim());
   return out;
 }
 

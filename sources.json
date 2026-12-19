@@ -63,9 +63,9 @@
     },
     {
       "repo": "VoltAgent/awesome-claude-code-subagents",
-      "kind": "marketplace",
+      "kind": "agents",
       "maxPlugins": 10,
-      "why": "182 specialist subagents grouped into 10 categories."
+      "why": "A wiki of 182 specialist subagents: one plugin per agent, so installs are chosen individually. The wiki itself and its category bundles are never installable."
     },
     {
       "repo": "addyosmani/agent-skills",

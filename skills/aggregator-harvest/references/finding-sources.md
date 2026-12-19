@@ -13,7 +13,7 @@
 
 Read the repository before adding it. It is untrusted: read files, never run anything.
 
-1. **Shape**: a `.claude-plugin/marketplace.json` at the root (`kind: "marketplace"`), a single plugin directory (`kind: "plugin"`), or loose `skills/<name>/SKILL.md` directories (`kind: "skills"`).
+1. **Shape**: a `.claude-plugin/marketplace.json` at the root (`kind: "marketplace"`), a single plugin directory (`kind: "plugin"`), loose `skills/<name>/SKILL.md` directories (`kind: "skills"`), or loose agent definitions (`kind: "agents"`). A wiki or awesome-list of subagents is the last kind: one plugin per agent file, the wiki itself never installable.
 2. **License**: a root `LICENSE` in the allowlist. No license means not redistributed, whatever the quality.
 3. **Volume**: how many plugins. Hundreds of near-identical skills is the pollution case; use an `include` list for those.
 4. **Overlap**: the dry run reports `duplicate-content` and `held` against everything already in the catalog.
@@ -36,7 +36,7 @@ Append to `sources` in `sources.json`:
 | Field | Use |
 |---|---|
 | `repo` | `owner/repo` on GitHub. |
-| `kind` | `marketplace`, `plugin` (with `path`) or `skills` (with `paths`). |
+| `kind` | `marketplace`, `plugin` (with `path`), `skills` (with `paths`) or `agents`. `include`/`maxPlugins` count agents for the `agents` kind. |
 | `include` | Exact plugin names from the marketplace. The precise way to keep a large source small. |
 | `maxPlugins` | Alternative to `include`: the first N entries. |
 | `exclude` | Globs of names to skip. |

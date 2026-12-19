@@ -20,7 +20,7 @@ import {
 } from './util.mjs';
 
 // Bump when the harvester changes what it writes, so every plugin is rebuilt once.
-export const PIPELINE_VERSION = 2;
+export const PIPELINE_VERSION = 3;
 export const STAGING_DIR = '.harvest';
 const DEFAULT_MAX_PLUGINS = 20;
 const UNSUPPORTED_MANIFEST_KEYS = ['channels', 'lspServers', 'outputStyles', 'settings'];
@@ -185,6 +185,21 @@ async function rootLicenseText(ctx, repo, commit, tree) {
   return ctx.remote.text(repo, commit, candidates[0]);
 }
 
+// One agent definition from a wiki source: the plugin is the file, laid out where
+// ZCode loads agents from. Files without an agent frontmatter are not agents.
+async function readAgent(ctx, repo, commit, tree, file) {
+  const text = decodeText(await ctx.remote.download(repo, commit, file));
+  const frontmatter = parseFrontmatter(text ?? '');
+  if (!text || !frontmatter.name) return { error: 'not-an-agent', detail: file };
+  const slug = slugify(frontmatter.name);
+  if (!slug) return { error: 'invalid-name', detail: frontmatter.name };
+  return {
+    files: new Map([[`agents/${slug}.md`, Buffer.from(text)]]),
+    rawHash: sha256(`${file}:${tree.get(file)?.sha ?? ''}`),
+    omitted: 0,
+  };
+}
+
 function select(source, candidates, keyOf) {
   const excluded = (source.exclude ?? []).map(globToRegExp);
   let pool = candidates.filter((c) => !excluded.some((re) => re.test(keyOf(c))));
@@ -212,6 +227,17 @@ async function listCandidates(ctx, source, repo, commit, tree) {
       for (const name of [...names].sort()) out.push({ dir: `${prefix.slice(0, -1)}/${name}`, entry: null, bare: true });
     }
     return out;
+  }
+  if (source.kind === 'agents') {
+    // A wiki of subagents is a source of agents, not a marketplace: each agent
+    // definition file becomes one plugin, so installs are chosen one by one.
+    const out = [];
+    for (const path of tree.keys()) {
+      if (!/\.md$/i.test(path) || NOISE.test(path) || NOT_SHIPPED.test(path)
+        || /(^|\/)README\.md$/i.test(path) || LICENSE_FILE.test(path.split('/').pop())) continue;
+      out.push({ file: path, name: path.split('/').pop().replace(/\.md$/i, ''), entry: null });
+    }
+    return out.sort((a, b) => a.file.localeCompare(b.file));
   }
   const manifestPath = MARKETPLACE_PATHS.find((p) => tree.has(p));
   if (!manifestPath) throw new Error('no marketplace.json at the repository root');
@@ -318,18 +344,18 @@ function commandRoots(manifest, files) {
 
 async function processCandidate(ctx, source, repo, commit, tree, c) {
   const sourceId = repoSlug(repo);
-  const skip = (reason, detail) => ({ kind: 'skip', id: `${sourceId}/${c.entry?.name ?? c.dir}`, reason, detail });
+  const skip = (reason, detail) => ({ kind: 'skip', id: `${sourceId}/${c.entry?.name ?? c.name ?? c.dir}`, reason, detail });
   let read;
   try {
-    read = await readPlugin(ctx, repo, commit, tree, c.dir);
+    read = c.file ? await readAgent(ctx, repo, commit, tree, c.file) : await readPlugin(ctx, repo, commit, tree, c.dir);
   } catch (err) {
     return skip('read-error', err.message);
   }
   if (read.error) return skip(read.error, read.detail);
 
   let files = read.files;
-  const skillMd = c.bare ? String(files.get('SKILL.md') ?? '') : '';
-  const frontmatter = parseFrontmatter(skillMd);
+  const frontFile = c.bare ? 'SKILL.md' : c.file ? [...files.keys()][0] : null;
+  const frontmatter = parseFrontmatter(frontFile ? String(files.get(frontFile) ?? '') : '');
   if (c.bare) files = relocateSkill(files, /^[a-z0-9][a-z0-9._-]{0,127}$/.test(frontmatter.name ?? '') ? frontmatter.name : c.dir.split('/').pop());
 
   const manifestPath = MANIFEST_PATHS.find((p) => files.has(p));
@@ -337,7 +363,7 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
   const unsupported = manifest ? UNSUPPORTED_MANIFEST_KEYS.filter((k) => k in manifest) : [];
   if (unsupported.length) return skip('unsupported-manifest-keys', unsupported.join(', '));
 
-  const slug = slugify(c.entry?.name ?? manifest?.name ?? frontmatter.name ?? c.dir.split('/').pop());
+  const slug = slugify(c.entry?.name ?? manifest?.name ?? frontmatter.name ?? (c.dir ?? c.file ?? '').split('/').pop());
   if (!slug) return skip('invalid-name');
   const id = `${sourceId}/${slug}`;
   const prior = ctx.existing.get(id);
@@ -359,7 +385,8 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
   const name = prior ? prior.name : decision.name;
   const upstreamVersion = c.entry?.version ?? manifest?.version ?? null;
   const owner = repo.split('/')[0];
-  const homepage = `https://github.com/${repo}/tree/${commit}${c.dir ? `/${c.dir}` : ''}`;
+  const homePath = c.dir ?? c.file ?? '';
+  const homepage = `https://github.com/${repo}/tree/${commit}${homePath ? `/${homePath}` : ''}`;
 
   const output = new Map(files);
   if (manifestPath) {
@@ -413,7 +440,7 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
     upstreamVersion,
     category: categorize({ category: c.entry?.category, name, description }),
     description,
-    source: { repo, commit, path: c.dir || '.', license },
+    source: { repo, commit, path: c.dir ?? c.file ?? '.', license },
     discovered: Boolean(source.discovered),
     homepage,
     author: { name: owner, url: `https://github.com/${owner}` },
@@ -462,7 +489,7 @@ async function harvestSource(ctx, source) {
   const commit = await ctx.remote.commit(repo, source.ref);
   const tree = await ctx.remote.tree(repo, commit);
   const candidates = await listCandidates(ctx, source, repo, commit, tree);
-  const keyOf = (c) => c.entry?.name ?? c.dir;
+  const keyOf = (c) => c.entry?.name ?? c.name ?? c.dir;
   const { chosen, missing, over } = select(source, candidates, keyOf);
   const sourceId = repoSlug(repo);
   for (const name of missing) ctx.report.skipped.push({ source: repo, id: name, reason: 'not-found' });

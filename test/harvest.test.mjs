@@ -228,6 +228,28 @@ test('bare skills become plugins with a generated manifest', async (t) => {
   assert.equal(generated.license, 'MIT');
 });
 
+test('an agents wiki yields one plugin per agent definition', async (t) => {
+  const world = fakeWorld({ 'acme/wiki': {
+    'LICENSE.md': MIT,
+    'README.md': '# A wiki of agents',
+    'notes.md': '# Not an agent, no frontmatter name',
+    'categories/01-core/golang-pro.md': skill('golang-pro', 'How to build Go services'),
+    'categories/01-core/python-pro.md': skill('python-pro', 'How to write Python'),
+    'categories/02-docs/docs-writer.md': skill('docs-writer', 'How to document systems'),
+  } });
+  const root = makeRoot({ sources: { sources: [{ repo: 'acme/wiki', kind: 'agents', maxPlugins: 4 }], discovery: noDiscovery } });
+  cleanup(t, root);
+
+  const report = await run(root, world);
+  assert.deepEqual(report.direct.map((i) => i.id), ['acme-wiki/golang-pro', 'acme-wiki/python-pro', 'acme-wiki/docs-writer']);
+  assert.ok(report.skipped.some((s) => s.reason === 'not-an-agent' && s.id === 'acme-wiki/notes'));
+  const dir = join(root, 'plugins/acme-wiki/python-pro');
+  assert.ok(existsSync(join(dir, 'agents/python-pro.md')) && existsSync(join(dir, 'LICENSE')));
+  assert.ok(!existsSync(join(dir, 'README.md')) && !existsSync(join(dir, 'notes.md')));
+  assert.equal(readJson(join(dir, '.zcode-plugin/plugin.json')).name, 'python-pro');
+  assert.equal(readJson(join(root, 'catalog/acme-wiki/python-pro.json')).components.agents, 1);
+});
+
 test('a marketplace pointing at its own repository is one plugin', async (t) => {
   const world = fakeWorld({ 'acme/mkt': {
     LICENSE: MIT,

@@ -24,7 +24,9 @@ repository is ever executed: plugins are listed, downloaded and copied as bytes.
 ## What goes where
 
 For every source in `sources.json` the harvester lists the plugins, downloads the files and
-decides, plugin by plugin, where the plugin goes:
+decides, plugin by plugin, where the plugin goes. A source that is a wiki of agent
+definitions (`kind: "agents"`) lists one plugin per agent instead: the wiki and its
+category bundles are never installable, so every install is chosen one agent at a time:
 
 ```text
 sources.json ──▶ list + download ──▶ filter ──▶ dedup ──▶ adapt ──▶ gate ──▶ main or PR

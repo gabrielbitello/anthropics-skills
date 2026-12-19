@@ -1,0 +1,41 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/graphql-architect",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "graphql-architect",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when designing or evolving GraphQL schemas across microservices, implementing federation architectures, or optimizing query performance in distributed graphs.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/01-core-development/graphql-architect.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/graphql-architect.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "01c5793be947d5e1e0e7d890b3c3c42ee75f400c248e429dd95ea377afe301b0",
+  "omittedFiles": 0,
+  "outputHash": "899aa0a8547c02db5c1741d900bd66684ab7b254688ca0ef81d36c1ae420cc10",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-19T18:57:20.383Z"
+}
