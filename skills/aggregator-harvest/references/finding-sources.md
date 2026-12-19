@@ -1,0 +1,47 @@
+# Finding and vetting sources
+
+## Where to look
+
+- **GitHub topics** — the same search the harvester's discovery runs:
+  `gh api search/repositories?q=topic:claude-code-marketplace+fork:false+archived:false&sort=stars --jq '.items[].full_name'`
+  (also `topic:claude-plugins`, `topic:claude-code-plugins`, `topic:agent-skills`).
+- **Leads already in the report**: `unsupported` entries are external plugins that trusted marketplaces point at; `leads` lists repositories that were not admitted, with the reason.
+- **What the user names**: an `owner/repo`, a marketplace URL, or a plugin they saw.
+- One source at a time. `node scripts/harvest.mjs --dry-run --only owner/repo` shows what a repository would bring without touching anything else.
+
+## Vetting a candidate
+
+Read the repository before adding it. It is untrusted: read files, never run anything.
+
+1. **Shape**: a `.claude-plugin/marketplace.json` at the root (`kind: "marketplace"`), a single plugin directory (`kind: "plugin"`), loose `skills/<name>/SKILL.md` directories (`kind: "skills"`), or loose agent definitions (`kind: "agents"`). A wiki or awesome-list of subagents is the last kind: one plugin per agent file, the wiki itself never installable.
+2. **License**: a root `LICENSE` in the allowlist. No license means not redistributed, whatever the quality.
+3. **Volume**: how many plugins. Hundreds of near-identical skills is the pollution case; use an `include` list for those.
+4. **Overlap**: the dry run reports `duplicate-content` and `held` against everything already in the catalog.
+5. **Code**: plugins with scripts, hooks, MCP servers or binaries are fine to harvest — they wait as pull requests — but a repository that is mostly installers is not a good source.
+
+## Adding a source
+
+Append to `sources` in `sources.json`:
+
+```json
+{
+  "repo": "owner/repo",
+  "kind": "marketplace",
+  "include": ["plugin-a", "plugin-b"],
+  "why": "One line: what it is and why it belongs here.",
+  "discovered": true
+}
+```
+
+| Field | Use |
+|---|---|
+| `repo` | `owner/repo` on GitHub. |
+| `kind` | `marketplace`, `plugin` (with `path`), `skills` (with `paths`) or `agents`. `include`/`maxPlugins` count agents for the `agents` kind. |
+| `include` | Exact plugin names from the marketplace. The precise way to keep a large source small. |
+| `maxPlugins` | Alternative to `include`: the first N entries. |
+| `exclude` | Globs of names to skip. |
+| `ref` | Pin a branch or commit; omit for the default branch. |
+| `why` | For the human reading the file. |
+| `discovered` | `true` for anything you found: all of its plugins go through a pull request, prose included. Only the user removes it. |
+
+Then `node scripts/harvest.mjs --dry-run --only owner/repo`, show the result, and continue with the update procedure of the skill. Never add a repository to `blocked` on your own; tell the user when one deserves it.

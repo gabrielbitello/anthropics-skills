@@ -1,0 +1,47 @@
+{
+  "id": "phuryn-pm-skills/pm-data-analytics",
+  "sourceId": "phuryn-pm-skills",
+  "name": "pm-data-analytics",
+  "version": "2.3.0",
+  "upstreamVersion": "2.3.0",
+  "category": "productivity",
+  "description": "Data analytics skills for PMs: SQL query generation and cohort analysis. Analyze user data, generate queries, and identify retention patterns.",
+  "source": {
+    "repo": "phuryn/pm-skills",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "path": "pm-data-analytics",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-data-analytics",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 3,
+    "commands": 3,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "e73368c6c8e802b06224ae5d9f5d10211a08c58564f00ab7d67cd1223f97f15a",
+  "omittedFiles": 0,
+  "outputHash": "de94521d6395945a9676e5c25ea2235c2e10d900efe547948023c2ed5af3b292",
+  "generator": "a3afffd92793:1",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-18T07:23:35.410Z"
+}

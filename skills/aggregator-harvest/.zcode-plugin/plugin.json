@@ -1,0 +1,6 @@
+{
+  "name": "aggregator-harvest",
+  "version": "0.1.0",
+  "description": "Update the plugins this ZCode marketplace aggregates, look for new plugins and marketplaces to add, and open a pull request for every plugin that carries code. Use whenever the user asks to harvest, u",
+  "skills": "."
+}

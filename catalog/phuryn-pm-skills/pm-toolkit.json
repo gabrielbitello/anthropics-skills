@@ -1,0 +1,47 @@
+{
+  "id": "phuryn-pm-skills/pm-toolkit",
+  "sourceId": "phuryn-pm-skills",
+  "name": "pm-toolkit",
+  "version": "2.3.0",
+  "upstreamVersion": "2.3.0",
+  "category": "productivity",
+  "description": "PM utility skills: resume review, NDA drafting, privacy policy generation, and grammar/flow checking. Essential tools for product managers beyond core product work.",
+  "source": {
+    "repo": "phuryn/pm-skills",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "path": "pm-toolkit",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-toolkit",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 5,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ca035b1b00df4db0c5aaee05e49c1ca4402a6cfa29829d52dd62b5ff018bd729",
+  "omittedFiles": 0,
+  "outputHash": "968ca7b9f32b1ea4afd14268c3cc3dab3404b784228080bfbb7885912d5e9d59",
+  "generator": "a3afffd92793:1",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 5
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-18T07:23:35.550Z"
+}

@@ -1,85 +1,104 @@
-// Regenerates .claude-plugin/marketplace.json from skills/*/SKILL.md and
-// creates a .zcode-plugin/plugin.json for any skill dir missing one.
+// Regenerates .claude-plugin/marketplace.json from skills/*/SKILL.md and catalog/**.json,
+// and creates a .zcode-plugin/plugin.json for any skill dir missing one.
 // Run from repo root: node scripts/generate-marketplace.mjs
-import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { skillCategory } from './lib/category.mjs';
+import { NAME_RE, parseFrontmatter, readJson } from './lib/util.mjs';
 
-const DEV_CATEGORIES = new Set([
-  'mcp-builder', 'claude-api', 'webapp-testing', 'web-artifacts-builder', 'skill-creator',
-]);
-const DOC_CATEGORIES = new Set(['docx', 'pptx', 'pdf', 'xlsx']);
+const KNOWN_CATEGORIES = new Set(['productivity', 'developer-tools', 'utilities', 'finance', 'legal', 'template', 'other']);
 
-function parseFrontmatter(md) {
-  const m = md.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-  if (!m) return {};
-  const out = {};
-  const lines = m[1].split(/\r?\n/);
-  let key = null, buf = [];
-  const flush = () => {
-    if (key) out[key] = buf.join(' ').replace(/\s+/g, ' ').trim();
-    key = null; buf = [];
-  };
-  for (const line of lines) {
-    if (/^[a-zA-Z_-]+:/.test(line)) {
-      flush();
-      key = line.slice(0, line.indexOf(':')).trim();
-      buf.push(line.slice(line.indexOf(':') + 1).trim());
-    } else if (key) {
-      buf.push(line.trim());
+export function buildCatalog(root) {
+  const plugins = [];
+  const skillsDir = join(root, 'skills');
+  if (existsSync(skillsDir)) {
+    const skillDirs = readdirSync(skillsDir, { withFileTypes: true })
+      .filter((d) => d.isDirectory())
+      .map((d) => d.name)
+      .sort();
+
+    for (const name of skillDirs) {
+      const dir = join(skillsDir, name);
+      const skillMdPath = join(dir, 'SKILL.md');
+      if (!existsSync(skillMdPath)) {
+        console.log(`skip ${name}: no SKILL.md`);
+        continue;
+      }
+      const fm = parseFrontmatter(readFileSync(skillMdPath, 'utf8'));
+      const skillName = fm.name || name;
+      const description = (fm.description || '').slice(0, 200);
+
+      const manifestPath = join(dir, '.zcode-plugin', 'plugin.json');
+      if (!existsSync(manifestPath)) {
+        mkdirSync(join(dir, '.zcode-plugin'), { recursive: true });
+        writeFileSync(manifestPath, JSON.stringify({
+          name: skillName,
+          version: '0.1.0',
+          description,
+          skills: '.',
+        }, null, 2) + '\n');
+        console.log(`created ${manifestPath}`);
+      }
+      const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+
+      plugins.push({
+        name: skillName,
+        source: `./skills/${name}`,
+        version: manifest.version,
+        description,
+        category: skillCategory(name, fm.description),
+      });
     }
   }
-  flush();
-  return out;
+
+  // Plugins harvested from other repositories: catalog/<source>/<plugin>.json describes
+  // plugins/<source>/<plugin>/. Entries whose plugin has not landed yet are not listed.
+  const catalogDir = join(root, 'catalog');
+  if (existsSync(catalogDir)) {
+    for (const sourceId of readdirSync(catalogDir).sort()) {
+      for (const file of readdirSync(join(catalogDir, sourceId)).sort()) {
+        if (!file.endsWith('.json')) continue;
+        const entry = readJson(join(catalogDir, sourceId, file));
+        if (!existsSync(join(root, 'plugins', sourceId, entry.name))) continue;
+        plugins.push({
+          name: entry.name,
+          source: `./plugins/${sourceId}/${entry.name}`,
+          version: entry.version,
+          description: entry.description,
+          category: entry.category,
+          homepage: entry.homepage,
+          author: entry.author,
+        });
+      }
+    }
+  }
+
+  const names = new Set();
+  for (const plugin of plugins) {
+    if (!NAME_RE.test(plugin.name)) throw new Error(`Invalid plugin name: ${plugin.name}`);
+    if (names.has(plugin.name)) throw new Error(`Duplicate plugin name: ${plugin.name}`);
+    if (!KNOWN_CATEGORIES.has(plugin.category)) throw new Error(`Unknown category "${plugin.category}" on ${plugin.name}`);
+    names.add(plugin.name);
+  }
+  return {
+    name: 'anthropics-skills',
+    metadata: {
+      description: 'ZCode plugins aggregated from anthropics/skills and other open-source marketplaces, split by category',
+      version: '0.3.0',
+    },
+    plugins,
+  };
 }
 
-const skillDirs = readdirSync('skills', { withFileTypes: true })
-  .filter((d) => d.isDirectory())
-  .map((d) => d.name)
-  .sort();
-
-const plugins = [];
-for (const name of skillDirs) {
-  const dir = join('skills', name);
-  const skillMdPath = join(dir, 'SKILL.md');
-  if (!existsSync(skillMdPath)) {
-    console.log(`skip ${name}: no SKILL.md`);
-    continue;
-  }
-  const fm = parseFrontmatter(readFileSync(skillMdPath, 'utf8'));
-  const skillName = fm.name || name;
-  const description = (fm.description || '').slice(0, 200);
-
-  const manifestPath = join(dir, '.zcode-plugin', 'plugin.json');
-  if (!existsSync(manifestPath)) {
-    mkdirSync(join(dir, '.zcode-plugin'), { recursive: true });
-    writeFileSync(manifestPath, JSON.stringify({
-      name: skillName,
-      version: '0.1.0',
-      description,
-      skills: '.',
-    }, null, 2) + '\n');
-    console.log(`created ${manifestPath}`);
-  }
-  const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
-
-  plugins.push({
-    name: skillName,
-    source: `./skills/${name}`,
-    version: manifest.version,
-    description,
-    category: DOC_CATEGORIES.has(name) ? 'productivity'
-      : DEV_CATEGORIES.has(name) ? 'developer-tools' : 'other',
-  });
+export function generateMarketplace(root) {
+  const catalog = buildCatalog(root);
+  mkdirSync(join(root, '.claude-plugin'), { recursive: true });
+  writeFileSync(join(root, '.claude-plugin', 'marketplace.json'), JSON.stringify(catalog, null, 2) + '\n');
+  return catalog;
 }
 
-const catalog = {
-  name: 'anthropics-skills',
-  metadata: {
-    description: 'One ZCode plugin per skill from anthropics/skills, auto-synced from upstream',
-    version: '0.2.0',
-  },
-  plugins,
-};
-
-writeFileSync('.claude-plugin/marketplace.json', JSON.stringify(catalog, null, 2) + '\n');
-console.log(`wrote .claude-plugin/marketplace.json with ${plugins.length} plugins`);
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const catalog = generateMarketplace(process.cwd());
+  console.log(`wrote .claude-plugin/marketplace.json with ${catalog.plugins.length} plugins`);
+}

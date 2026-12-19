@@ -1,8 +1,8 @@
 {
   "name": "anthropics-skills",
   "metadata": {
-    "description": "One ZCode plugin per skill from anthropics/skills, auto-synced from upstream",
-    "version": "0.2.0"
+    "description": "ZCode plugins aggregated from anthropics/skills and other open-source marketplaces, split by category",
+    "version": "0.3.0"
   },
   "plugins": [
     {
@@ -10,14 +10,28 @@
       "source": "./skills/academy-guide",
       "version": "0.1.6",
       "description": "> Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy",
-      "category": "other"
+      "category": "productivity"
+    },
+    {
+      "name": "aggregator-harvest",
+      "source": "./skills/aggregator-harvest",
+      "version": "0.1.0",
+      "description": "Update the plugins this ZCode marketplace aggregates, look for new plugins and marketplaces to add, and open a pull request for every plugin that carries code. Use whenever the user asks to harvest, u",
+      "category": "developer-tools"
+    },
+    {
+      "name": "aggregator-security-review",
+      "source": "./skills/aggregator-security-review",
+      "version": "0.1.0",
+      "description": "Review the pull requests that wait in this marketplace's security gate — harvested plugins that carry scripts, hooks, MCP servers, binaries or suspicious text — and record a verdict on each. Use whene",
+      "category": "developer-tools"
     },
     {
       "name": "algorithmic-art",
       "source": "./skills/algorithmic-art",
       "version": "0.1.6",
       "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or",
-      "category": "other"
+      "category": "developer-tools"
     },
     {
       "name": "brand-guidelines",
@@ -31,7 +45,7 @@
       "source": "./skills/canvas-design",
       "version": "0.1.6",
       "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create ori",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "claude-api",
@@ -45,20 +59,20 @@
       "source": "./skills/discernment-nudge",
       "version": "0.1.6",
       "description": "> After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, an",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "doc-coauthoring",
       "source": "./skills/doc-coauthoring",
       "version": "0.1.6",
       "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This wor",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "docx",
       "source": "./skills/docx",
       "version": "0.1.6",
-      "description": "\"Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document',",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', ",
       "category": "productivity"
     },
     {
@@ -66,14 +80,14 @@
       "source": "./skills/frontend-design",
       "version": "0.1.6",
       "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defau",
-      "category": "other"
+      "category": "developer-tools"
     },
     {
       "name": "internal-comms",
       "source": "./skills/internal-comms",
       "version": "0.1.6",
       "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal com",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "mcp-builder",
@@ -93,7 +107,7 @@
       "name": "pptx",
       "source": "./skills/pptx",
       "version": "0.1.6",
-      "description": "\"Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting t",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting te",
       "category": "productivity"
     },
     {
@@ -115,7 +129,7 @@
       "source": "./skills/theme-factory",
       "version": "0.1.6",
       "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact t",
-      "category": "other"
+      "category": "productivity"
     },
     {
       "name": "web-artifacts-builder",
@@ -135,8 +149,224 @@
       "name": "xlsx",
       "source": "./skills/xlsx",
       "version": "0.1.6",
-      "description": "\"Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.",
       "category": "productivity"
+    },
+    {
+      "name": "code-simplifier",
+      "source": "./plugins/anthropics-claude-plugins-official/code-simplifier",
+      "version": "1.0.0",
+      "description": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preserving functionality. Focuses on recently modified code.",
+      "category": "productivity",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/code-simplifier",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "pm-data-analytics",
+      "source": "./plugins/phuryn-pm-skills/pm-data-analytics",
+      "version": "2.3.0",
+      "description": "Data analytics skills for PMs: SQL query generation and cohort analysis. Analyze user data, generate queries, and identify retention patterns.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-data-analytics",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-go-to-market",
+      "source": "./plugins/phuryn-pm-skills/pm-go-to-market",
+      "version": "2.3.0",
+      "description": "Go-to-market skills for PMs: GTM strategy, growth loops, GTM motions, beachhead segments, and ideal customer profiles.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-market-research",
+      "source": "./plugins/phuryn-pm-skills/pm-market-research",
+      "version": "2.3.0",
+      "description": "Market research skills for PMs: user personas, market segmentation, sentiment analysis, competitive analysis, and survey design.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-marketing-growth",
+      "source": "./plugins/phuryn-pm-skills/pm-marketing-growth",
+      "version": "2.3.0",
+      "description": "Product marketing and growth skills: marketing ideas, value proposition statements, North Star metrics, product naming, and positioning.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-marketing-growth",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-product-discovery",
+      "source": "./plugins/phuryn-pm-skills/pm-product-discovery",
+      "version": "2.3.0",
+      "description": "Product discovery skills for PMs: ideation, experiments, assumption testing, feature prioritization, and customer interview synthesis.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-product-strategy",
+      "source": "./plugins/phuryn-pm-skills/pm-product-strategy",
+      "version": "2.3.0",
+      "description": "Product strategy skills for PMs: vision, strategy canvas, value propositions, lean canvas, business model canvas, SWOT, PESTLE, Ansoff Matrix, Porter's Five Forces, and monetization.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "pm-toolkit",
+      "source": "./plugins/phuryn-pm-skills/pm-toolkit",
+      "version": "2.3.0",
+      "description": "PM utility skills: resume review, NDA drafting, privacy policy generation, and grammar/flow checking. Essential tools for product managers beyond core product work.",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-toolkit",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "api-designer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/api-designer",
+      "version": "0.1.1",
+      "description": "Use this agent when designing new APIs, creating API specifications, or refactoring existing API architecture for scalability and developer experience. Invoke when you need REST/GraphQL endpoint desig",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/api-designer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "auth-integration-engineer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/auth-integration-engineer",
+      "version": "0.1.1",
+      "description": "Use this agent when implementing authentication and authorization — OAuth 2.1/OIDC flows, SAML enterprise SSO, session and token management, multi-tenant permission models, or MFA and passwordless log",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/auth-integration-engineer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "backend-developer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/backend-developer",
+      "version": "0.1.1",
+      "description": "Use this agent when building server-side APIs, microservices, and backend systems that require robust architecture, scalability planning, and production-ready implementation.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/backend-developer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "design-bridge",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/design-bridge",
+      "version": "0.1.1",
+      "description": "Use this agent when you need to translate a DESIGN.md from the VoltAgent/awesome-design-md repository into polished Claude Code instructions for building user interfaces that faithfully match the chos",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/design-bridge.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "electron-pro",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/electron-pro",
+      "version": "0.1.1",
+      "description": "Use this agent when building Electron desktop applications that require native OS integration, cross-platform distribution, security hardening, and performance optimization. Use electron-pro for compl",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/electron-pro.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "frontend-developer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/frontend-developer",
+      "version": "0.1.1",
+      "description": "Use when building complete frontend applications across React, Vue, and Angular frameworks requiring multi-framework expertise and full-stack integration.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/frontend-developer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "fullstack-developer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/fullstack-developer",
+      "version": "0.1.1",
+      "description": "Use this agent when you need to build complete features spanning database, API, and frontend layers together as a cohesive unit.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/fullstack-developer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "graphql-architect",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/graphql-architect",
+      "version": "0.1.1",
+      "description": "Use this agent when designing or evolving GraphQL schemas across microservices, implementing federation architectures, or optimizing query performance in distributed graphs.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/graphql-architect.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "microservices-architect",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/microservices-architect",
+      "version": "0.1.1",
+      "description": "Use when designing distributed system architecture, decomposing monolithic applications into independent microservices, or establishing communication patterns between services at scale.",
+      "category": "productivity",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/microservices-architect.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "mobile-developer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/mobile-developer",
+      "version": "0.1.1",
+      "description": "Use this agent when building cross-platform mobile applications requiring native performance optimization, platform-specific features, and offline-first architecture. Use for React Native and Flutter ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/mobile-developer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
     }
   ]
 }

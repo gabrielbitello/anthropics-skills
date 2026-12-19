@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/fullstack-developer",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "fullstack-developer",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when you need to build complete features spanning database, API, and frontend layers together as a cohesive unit.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/01-core-development/fullstack-developer.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/fullstack-developer.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "1e52a52acc85822991c680a8cf2acda55566807f221d4c316ba1ce04d9049c96",
+  "omittedFiles": 0,
+  "outputHash": "a820f064c71e77f240a7187c41de155c3b30846225815f3dd31134a0abc7cc96",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/fullstack-developer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-19T18:57:20.355Z"
+}

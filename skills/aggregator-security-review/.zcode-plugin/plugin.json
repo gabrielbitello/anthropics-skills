@@ -1,0 +1,6 @@
+{
+  "name": "aggregator-security-review",
+  "version": "0.1.0",
+  "description": "Review the pull requests that wait in this marketplace's security gate — harvested plugins that carry scripts, hooks, MCP servers, binaries or suspicious text — and record a verdict on each. Use whene",
+  "skills": "."
+}

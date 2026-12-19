@@ -1,0 +1,111 @@
+{
+  "about": "Sources in `sources` are trusted: their prose-only plugins go straight to main. `discovery` lets the harvester admit new sources by itself (GitHub topics and the external plugins listed by trusted marketplaces); whatever it admits is marked `discovered: true` and everything it produces goes through a PR. `blocked` is never harvested.",
+  "discovery": {
+    "enabled": true,
+    "topics": [
+      "claude-code-marketplace",
+      "claude-plugins"
+    ],
+    "maxNewPerRun": 2,
+    "maxSources": 40,
+    "maxPluginsPerSource": 5
+  },
+  "sources": [
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "kind": "marketplace",
+      "include": [
+        "agent-sdk-dev",
+        "claude-md-management",
+        "code-modernization",
+        "code-review",
+        "code-simplifier",
+        "commit-commands",
+        "context7",
+        "feature-dev",
+        "hookify",
+        "mcp-server-dev",
+        "plugin-dev",
+        "pr-review-toolkit",
+        "security-guidance",
+        "terraform",
+        "playwright",
+        "ralph-loop"
+      ],
+      "why": "Anthropic's official directory. Only its in-tree plugins; the LSP ones need lspServers, which ZCode does not implement, and claude-security is proprietary."
+    },
+    {
+      "repo": "wshobson/agents",
+      "kind": "marketplace",
+      "include": [
+        "documentation-standards",
+        "debugging-toolkit",
+        "git-pr-workflows",
+        "backend-development",
+        "frontend-mobile-development",
+        "unit-testing",
+        "tdd-workflows",
+        "code-refactoring",
+        "error-debugging",
+        "context-management",
+        "incident-response",
+        "observability-monitoring",
+        "cicd-automation",
+        "kubernetes-operations",
+        "comprehensive-review",
+        "database-design",
+        "security-scanning",
+        "api-scaffolding",
+        "python-development",
+        "javascript-typescript"
+      ],
+      "why": "Bundles of skills, commands and agents for the whole delivery cycle. 20 of its 92 plugins, picked for coverage."
+    },
+    {
+      "repo": "VoltAgent/awesome-claude-code-subagents",
+      "kind": "agents",
+      "maxPlugins": 10,
+      "why": "A wiki of 182 specialist subagents: one plugin per agent, so installs are chosen individually. The wiki itself and its category bundles are never installable."
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "kind": "marketplace",
+      "maxPlugins": 1,
+      "why": "Engineering-lifecycle skills: spec, plan, build, verify, review, ship."
+    },
+    {
+      "repo": "obra/superpowers",
+      "kind": "marketplace",
+      "maxPlugins": 1,
+      "why": "TDD, debugging and planning methodology with a SessionStart hook."
+    },
+    {
+      "repo": "phuryn/pm-skills",
+      "kind": "marketplace",
+      "maxPlugins": 9,
+      "why": "Product management: discovery, strategy, research, go-to-market."
+    },
+    {
+      "repo": "supabase/agent-skills",
+      "kind": "marketplace",
+      "maxPlugins": 2,
+      "why": "Official Supabase skills with a remote HTTP MCP server."
+    },
+    {
+      "repo": "obsidianmd/obsidian-skills",
+      "kind": "marketplace",
+      "maxPlugins": 1,
+      "why": "Official Obsidian skills for note-taking and vault structure."
+    }
+  ],
+  "blocked": {
+    "vercel-labs/agent-skills": "no license file",
+    "trailofbits/skills-curated": "CC-BY-SA-4.0 is share-alike",
+    "davila7/claude-code-templates": "931 skills with no plugin layout; the pollution case",
+    "alirezarezvani/claude-skills": "121 unvetted plugins; revisit with an include list",
+    "wshobson/commands": "archived, superseded by wshobson/agents",
+    "anthropics/claude-code": "no license and no unique content",
+    "wondelai/skills": "all 10 entries point at the whole repository; nothing to harvest",
+    "anthropics/claude-plugins-official/plugins/claude-security": "proprietary license (all rights reserved)"
+  }
+}
