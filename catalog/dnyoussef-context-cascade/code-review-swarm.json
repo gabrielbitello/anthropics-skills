@@ -1,0 +1,55 @@
+{
+  "id": "dnyoussef-context-cascade/code-review-swarm",
+  "sourceId": "dnyoussef-context-cascade",
+  "name": "code-review-swarm",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use for coordinating multi-perspective code reviews (security, performance, style, tests).",
+  "source": {
+    "repo": "DNYoussef/context-cascade",
+    "commit": "8c12bb178f0aab4a9c52b8645d3972e6de5e659b",
+    "path": "agents/code-review-swarm.md",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/DNYoussef/context-cascade/tree/8c12bb178f0aab4a9c52b8645d3972e6de5e659b/agents/code-review-swarm.md",
+  "author": {
+    "name": "DNYoussef",
+    "url": "https://github.com/DNYoussef"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "90dad1d0f09ac64cbd69f68c784485c717420af1acfd602689a5e091e4593a2e",
+  "omittedFiles": 0,
+  "outputHash": "03baef2fb18db32e119d311e1f1e139181a381b39a675729b33155dc9ed85355",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/code-review-swarm.md",
+      "line": 19,
+      "detail": ".claude/library"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/code-review-swarm.md",
+      "line": 20,
+      "detail": ".claude/docs"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T04:47:46.961Z"
+}
