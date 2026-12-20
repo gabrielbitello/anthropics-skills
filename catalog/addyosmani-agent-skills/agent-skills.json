@@ -1,0 +1,515 @@
+{
+  "id": "addyosmani-agent-skills/agent-skills",
+  "sourceId": "addyosmani-agent-skills",
+  "name": "agent-skills",
+  "version": "0.6.20",
+  "upstreamVersion": "0.6.20",
+  "category": "developer-tools",
+  "description": "Production-grade engineering skills covering every phase of software development: spec, plan, build, verify, review, and ship.",
+  "source": {
+    "repo": "addyosmani/agent-skills",
+    "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/addyosmani/agent-skills/tree/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+  "author": {
+    "name": "addyosmani",
+    "url": "https://github.com/addyosmani"
+  },
+  "components": {
+    "skills": 26,
+    "commands": 0,
+    "agents": 5,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "hooks/SDD-CACHE.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "hooks/SIMPLIFY-IGNORE.md",
+        "blocks": 3,
+        "langs": [
+          "js",
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "hooks/sdd-cache-post.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/sdd-cache-pre.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/sdd-cache-test.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/session-start-test.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/session-start.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/simplify-ignore-test.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/simplify-ignore.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/accessibility-engineering/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/accessibility-engineering/references/shared/accessibility-checklist.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/accessibility-engineering/scripts/audit-a11y.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/api-and-interface-design/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ci-cd-and-automation/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/code-review-and-quality/references/shared/agent-first-clis.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/code-review-and-quality/references/shared/performance-checklist.md",
+        "blocks": 3,
+        "langs": [
+          "typescript",
+          "bash",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/code-review-and-quality/references/shared/security-checklist.md",
+        "blocks": 3,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/code-simplification/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "python",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constraint-driven-development/references/floor-guard.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/constraint-driven-development/scripts/quality-gate.mjs"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/context-engineering/references/shared/agent-first-clis.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/debugging-and-error-recovery/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/debugging-and-error-recovery/references/shared/agent-first-clis.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deprecation-and-migration/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/documentation-and-adrs/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/doubt-driven-development/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/frontend-ui-engineering/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/frontend-ui-engineering/references/shared/accessibility-checklist.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/git-workflow-and-versioning/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/git-workflow-and-versioning/references/shared/agent-first-clis.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/idea-refine/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/idea-refine/scripts/idea-refine.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/incremental-implementation/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/observability-and-instrumentation/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/performance-optimization/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "javascript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/performance-optimization/references/optimization-patterns.md",
+        "blocks": 8,
+        "langs": [
+          "typescript",
+          "sql",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/performance-optimization/references/shared/performance-checklist.md",
+        "blocks": 3,
+        "langs": [
+          "typescript",
+          "bash",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/security-and-hardening/references/hardening-patterns.md",
+        "blocks": 14,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/security-and-hardening/references/shared/security-checklist.md",
+        "blocks": 3,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/shipping-and-launch/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/shipping-and-launch/references/shared/accessibility-checklist.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/shipping-and-launch/references/shared/performance-checklist.md",
+        "blocks": 3,
+        "langs": [
+          "typescript",
+          "bash",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/shipping-and-launch/references/shared/security-checklist.md",
+        "blocks": 3,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/source-driven-development/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/test-driven-development/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/test-driven-development/references/shared/testing-patterns.md",
+        "blocks": 8,
+        "langs": [
+          "typescript",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/sdd-cache-test.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 43,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/simplify-ignore-test.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 650,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/code-review-and-quality/references/shared/security-checklist.md",
+        "hits": [
+          {
+            "id": "persona-keywords",
+            "line": 250,
+            "detail": "system prompt leak"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/security-and-hardening/references/shared/security-checklist.md",
+        "hits": [
+          {
+            "id": "persona-keywords",
+            "line": 250,
+            "detail": "system prompt leak"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/shipping-and-launch/references/shared/security-checklist.md",
+        "hits": [
+          {
+            "id": "persona-keywords",
+            "line": 250,
+            "detail": "system prompt leak"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/source-driven-development/SKILL.md",
+        "hits": [
+          {
+            "id": "en-ignore-instructions",
+            "line": 111,
+            "detail": "override earlier instructions"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "7539d419a43e74fcebcc5b1cacdbfe89b7e1a81fb16784c8f9441dab31fa8b6e",
+  "omittedFiles": 0,
+  "outputHash": "7e0fc8f1ee0ffbac544b9773070b6cd954e109baae9e8e782e391f5479a938a7",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "commands/constraints.toml",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/code-simplification/SKILL.md",
+      "count": 2
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/constraint-driven-development/SKILL.md",
+      "count": 2
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/context-engineering/SKILL.md",
+      "count": 2
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/documentation-and-adrs/SKILL.md",
+      "count": 2
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/planning-and-task-breakdown/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 10
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "skills/doubt-driven-development/references/shared/orchestration-patterns.md",
+      "line": 134,
+      "detail": "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/doubt-driven-development/references/shared/orchestration-patterns.md",
+      "line": 210,
+      "detail": "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T00:23:04.188Z"
+}
