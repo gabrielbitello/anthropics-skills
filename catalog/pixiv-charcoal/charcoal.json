@@ -1,0 +1,155 @@
+{
+  "id": "pixiv-charcoal/charcoal",
+  "sourceId": "pixiv-charcoal",
+  "name": "charcoal",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0",
+  "category": "other",
+  "description": "Set up @charcoal-ui in an app, choose the right token for a color, text style, spacing, radius or border, and turn a Figma link into files a teammate can build from without any Figma access of their o",
+  "source": {
+    "repo": "pixiv/charcoal",
+    "commit": "f36e45f45aa49e2bf86f9677f66ed7477d97bd86",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/pixiv/charcoal/tree/f36e45f45aa49e2bf86f9677f66ed7477d97bd86",
+  "author": {
+    "name": "pixiv",
+    "url": "https://github.com/pixiv"
+  },
+  "components": {
+    "skills": 7,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/implement-figma-design/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/implement-figma-design/bin/check-design.mjs"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/prepare-figma-design/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/prepare-figma-design/bin/design.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/prepare-figma-design/bin/fetch-design.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/prepare-figma-design/bin/fetch-design.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/prepare-figma-design/bin/fig.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/prepare-figma-design/bin/fig.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/prepare-figma-design/bin/figma.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/prepare-figma-design/bin/kiwi.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/prepare-figma-design/bin/tokens.mjs"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/setting-up-charcoal-css-variables/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "ts",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/setting-up-charcoal-styled/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "tsx",
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/setting-up-charcoal-tailwind/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "js",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/vitest.config.ts"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "03a3a40a9f46aee5d3e23b902836f37254bd3256b29e14dd932156fc3c8864e3",
+  "omittedFiles": 0,
+  "outputHash": "bd53583c2d2ed71e57cf3be866102c165bf31a2caa95d40b19b5eef2364b7c94",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/implement-figma-design/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/prepare-figma-design/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:46:31.338Z"
+}
