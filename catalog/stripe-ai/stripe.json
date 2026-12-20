@@ -1,0 +1,264 @@
+{
+  "id": "stripe-ai/stripe",
+  "sourceId": "stripe-ai",
+  "name": "stripe",
+  "version": "0.11.17",
+  "upstreamVersion": "0.11.17",
+  "category": "developer-tools",
+  "description": "Stripe development plugin for Claude",
+  "source": {
+    "repo": "stripe/ai",
+    "commit": "deae744bc0cbf6034b4b6f22f51c690b71a4e779",
+    "path": "providers/claude/plugin",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/stripe/ai/tree/deae744bc0cbf6034b4b6f22f51c690b71a4e779/providers/claude/plugin",
+  "author": {
+    "name": "stripe",
+    "url": "https://github.com/stripe"
+  },
+  "components": {
+    "skills": 10,
+    "commands": 2,
+    "agents": 1,
+    "hooks": 1,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/cli.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/constants.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/feedback.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/hookHelpers.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/lifecycle/postToolBatch.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/lifecycle/postToolUse.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/lifecycle/postToolUseFailure.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/lifecycle/sessionStart.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/lifecycle/userPromptSubmit.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/transcriptHelpers.mjs"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/connect-recommend/references/account-types.md",
+        "blocks": 4,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/connect-recommend/references/charge-patterns.md",
+        "blocks": 10,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/connect-required-verification-information/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-apps/references/authentication.md",
+        "blocks": 2,
+        "langs": [
+          "javascript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-apps/references/backend.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-apps/references/feedback.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-apps/references/publishing.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-apps/references/script-extensions.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-apps/references/ui-extensions.md",
+        "blocks": 3,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-apps/references/webhooks.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-apps/references/workflow.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-best-practices/references/billing.md",
+        "blocks": 1,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-directory/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-docs/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stripe-projects/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/upgrade-stripe/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "python",
+          "ruby",
+          "javascript",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "0c737d316ccd1fa7897b900777cc8510cd9b294c7f7d7c9e765bc3188e59a69e",
+  "omittedFiles": 0,
+  "outputHash": "b1eb96135b39aca53d29899762454eabeb33c317fe6ad8623e82498faa75f0c3",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/stripe-projects/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 2
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "agents/company-researcher.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "hook-event-unsupported",
+      "file": "hooks/hooks.json",
+      "detail": "PostToolBatch"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/stripe-directory/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/stripe-docs/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/stripe-pay/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/stripe-projects/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 6,
+  "harvestedAt": "2026-12-20T04:47:38.983Z"
+}
