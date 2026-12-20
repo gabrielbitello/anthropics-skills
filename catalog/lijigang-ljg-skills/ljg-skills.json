@@ -1,0 +1,447 @@
+{
+  "id": "lijigang-ljg-skills/ljg-skills",
+  "sourceId": "lijigang-ljg-skills",
+  "name": "ljg-skills",
+  "version": "1.17.126",
+  "upstreamVersion": "1.17.126",
+  "category": "developer-tools",
+  "description": "LJG's personal Claude Code skills collection",
+  "source": {
+    "repo": "lijigang/ljg-skills",
+    "commit": "76b5fb9b657f420287a421737a3a9778c9e53379",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/lijigang/ljg-skills/tree/76b5fb9b657f420287a421737a3a9778c9e53379",
+  "author": {
+    "name": "lijigang",
+    "url": "https://github.com/lijigang"
+  },
+  "components": {
+    "skills": 26,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-blind/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-blind/Tools/WeReadWebUrl.help.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-blind/Tools/WeReadWebUrl.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-book/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-book/scripts/validate_note.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-book/scripts/validate_note.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-business-model/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-business-model/Tools/Render.help.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-business-model/Tools/Render.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-business-model/Tools/Render.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-card/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-card/assets/audit.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-card/assets/build-fixtures.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-card/assets/capture.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-card/assets/capture.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-card/assets/prepare-whiteboard-source.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-card/assets/prepare-whiteboard-source.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-card/assets/verify-full-text.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-card/assets/verify-full-text.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-card/references/mode-comic.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-card/references/mode-full.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-card/references/mode-long.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-card/references/mode-whiteboard.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-classic/Tools/RenderClassic.help.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-classic/Tools/RenderClassic.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-classic/Tools/RenderClassic.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-classic/Tools/ValidateClassic.help.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-classic/Tools/ValidateClassic.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-classic/Workflows/AnnotateAndRender.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-is/Tools/ValidateNote.help.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-is/Tools/ValidateNote.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-is/Tools/ValidateNote.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-is/Workflows/TraceCreation.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-paper/ReadingGuide.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-paper/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-paper/scripts/paper_map_compat.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-paper/scripts/validate_note.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-paper/scripts/validate_note.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-present/Tools/BuildDeck.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-present/Tools/DeckData.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-present/Tools/EmbedAssets.help.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-present/Tools/EmbedAssets.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-present/Tools/ProbeDeck.js"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-present/Tools/ValidateDeck.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-push/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-push/Tools/MdizeEmbeddedOrg.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-push/Tools/MdizeEmbeddedOrg.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-push/Tools/Push.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ljg-push/Tools/Push.test.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-push/Workflows/Push.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-qa/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ljg-qa/Workflows/Extract.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fa03e3114856edf90f634db2f7d73d24b29032deed8836c64c28187a70d04bea",
+  "omittedFiles": 0,
+  "outputHash": "724e550527bd6373a57b181a76098b654f59a55a5576d3022de6f1f5f718104f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-blind/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-book/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-card/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-card/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-classic/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-classic/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-constraint/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-is/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-is/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-present/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-present/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-push/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-qa/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-rank/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-structure/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-teach/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-teach/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-think/SKILL.md",
+      "detail": "user_invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-word/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ljg-word/SKILL.md",
+      "detail": "user_invocable"
+    }
+  ],
+  "compatWarningsTotal": 22,
+  "harvestedAt": "2026-12-20T03:31:17.211Z"
+}
