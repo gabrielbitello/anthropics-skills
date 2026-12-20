@@ -423,6 +423,19 @@
       "icon": "https://github.com/dvdsgl.png"
     },
     {
+      "name": "hf-cli",
+      "source": "./plugins/huggingface-skills/hf-cli",
+      "version": "0.1.0",
+      "description": "Execute Hugging Face Hub operations using the hf CLI. Install additional Hugging Face skills, discover agent resources, download models/datasets, upload files, manage repos, and run cloud compute jobs",
+      "category": "other",
+      "homepage": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/skills/hf-cli",
+      "author": {
+        "name": "huggingface",
+        "url": "https://github.com/huggingface"
+      },
+      "icon": "https://github.com/huggingface.png"
+    },
+    {
       "name": "ljg-skills",
       "source": "./plugins/lijigang-ljg-skills/ljg-skills",
       "version": "1.17.126",
