@@ -75,14 +75,37 @@ export function similarity(a, b) {
   };
 }
 
+// Above this much of the same text, two plugins are the same thing.
+const SAME_ABOVE = 0.9;
+
+// How much of two plugins is the same text, between 0 and 1. Each instruction file of one
+// is matched to a file of the other — the one at the same path, or an identical copy under
+// another name — and counts as many times over as the two are alike, character by
+// character. Compared file by file, not as one block: two plugins that merely open with
+// the same file are mostly different, however alike their first lines are.
+function equalContent(a, b) {
+  const files = (item) => (item.files?.length ? item.files : [['', String(item.body ?? '')]]);
+  const [fa, fb] = [a, b].map(files);
+  const size = (list) => list.reduce((sum, [, text]) => sum + text.length, 0);
+  const total = size(fa) + size(fb);
+  if (!total) return 0;
+  const byPath = new Map(fb);
+  const byText = new Map(fb.map(([, text]) => [text, text]));
+  let same = 0;
+  for (const [path, text] of fa) {
+    const twin = byPath.get(path) ?? byText.get(text);
+    if (twin !== undefined) same += Math.min(text.length, twin.length) * (twin === text ? 1 : dice(bigrams(text), bigrams(twin)));
+  }
+  return (2 * same) / total;
+}
+
 /**
- * The gray zone of the dedup: names and content did not match exactly, but the two
- * plugins look alike. Decides whether they are "the same thing".
+ * Whether two plugins that look alike are "the same thing". The files decide, as the user
+ * set it: more than 90% of equal content and the newcomer is a duplicate. Neither the name
+ * nor the description counts — a copy published under another name is still a copy.
  *
- * `sim` holds the likenesses already computed (0..1):
- *   name        Dice coefficient over the bigrams of the normalized name
- *   description Jaccard over the tokens of the description
- *   body        Jaccard over 3-word shingles of the instruction text
+ * `sim` holds the likenesses `nearItems` computed (name, description, body); they chose the
+ * pair, they do not judge it.
  *
  * Returns:
  *   'same'       the candidate is dropped as a duplicate of `existing`
@@ -90,9 +113,7 @@ export function similarity(a, b) {
  *   'undecided'  the candidate is held and listed in the report for a manual decision
  */
 export function isSameThing(candidate, existing, sim) {
-  // TODO(you): implement the policy. While this returns 'undecided', every candidate in
-  // the gray zone is held and reported (see test/dedup.test.mjs for the expected cases).
-  return 'undecided';
+  return equalContent(candidate, existing) > SAME_ABOVE ? 'same' : 'different';
 }
 
 export function createIndex() {
@@ -149,17 +170,16 @@ export function decide(index, candidate, sameThing = isSameThing) {
   const twin = index.byContent.get(candidate.contentKey);
   if (twin && twin !== candidate.id) return { action: 'skip', reason: 'duplicate-content', of: twin };
 
-  let name = candidate.name;
-  // Same name, different content: never overwrite, never merge — keep both under distinct names.
-  const namesake = index.byName.get(candidate.normalizedName);
-  if (namesake && namesake.id !== candidate.id) {
-    return { action: 'insert', name: prefixedName(candidate.sourceId, candidate.name), conflict: namesake.id };
-  }
-
   for (const { item, sim } of nearItems(index, candidate)) {
     const verdict = sameThing(candidate, item, sim);
     if (verdict === 'same') return { action: 'skip', reason: 'duplicate-content', of: item.id, sim };
     if (verdict === 'undecided') return { action: 'hold', reason: 'undecided', of: item.id, sim };
   }
-  return { action: 'insert', name };
+  // Same name, different content: never overwrite, never merge — keep both under distinct
+  // names. It comes after the content: the same name over the same text is a copy.
+  const namesake = index.byName.get(candidate.normalizedName);
+  if (namesake && namesake.id !== candidate.id) {
+    return { action: 'insert', name: prefixedName(candidate.sourceId, candidate.name), conflict: namesake.id };
+  }
+  return { action: 'insert', name: candidate.name };
 }

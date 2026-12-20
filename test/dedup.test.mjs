@@ -64,7 +64,9 @@ test('gray zone: the policy decides', () => {
   assert.deepEqual(near.map((n) => n.item.id), ['acme/commit-helper']);
   assert.equal(decide(index, candidate, () => 'same').action, 'skip');
   assert.equal(decide(index, candidate, () => 'different').name, 'commit-writer');
-  assert.deepEqual(decide(index, candidate), { action: 'hold', reason: 'undecided', of: 'acme/commit-helper', sim: near[0].sim });
+  // the real policy decides too; only a policy that cannot decide holds the candidate
+  assert.equal(decide(index, candidate).reason, 'duplicate-content');
+  assert.deepEqual(decide(index, candidate, () => 'undecided'), { action: 'hold', reason: 'undecided', of: 'acme/commit-helper', sim: near[0].sim });
 });
 
 test('pairs that share nothing rare are not even compared', () => {
@@ -73,8 +75,8 @@ test('pairs that share nothing rare are not even compared', () => {
   assert.deepEqual(nearItems(index, plugin('other/kubernetes-rollout', { description: 'roll out deployments', body: 'Deployments and rollouts.' })), []);
 });
 
-// The policy itself. Remove `todo` when implementing isSameThing.
-test('a republished skill is the same thing', { todo: true }, () => {
+// The policy: the files are compared, and above 90% of equal content the two are the same thing.
+test('a republished skill is the same thing', () => {
   const a = plugin('acme/api-review', {
     description: 'review REST APIs for errors',
     body: 'Check every endpoint for validation, auth and error handling.',
@@ -86,7 +88,7 @@ test('a republished skill is the same thing', { todo: true }, () => {
   assert.equal(isSameThing(b, a, similarity(b, a)), 'same');
 });
 
-test('two skills that only share boilerplate are different things', { todo: true }, () => {
+test('two skills that only share boilerplate are different things', () => {
   const a = plugin('acme/react-components', {
     description: 'build react components with hooks',
     body: 'Structure. Props. Hooks. Testing notes.',
@@ -96,6 +98,33 @@ test('two skills that only share boilerplate are different things', { todo: true
     body: 'Structure. Props. Composables. Testing notes.',
   });
   assert.equal(isSameThing(b, a, similarity(b, a)), 'different');
+});
+
+const lines = (count, text) => Array.from({ length: count }, (_, i) => text(i)).join('\n');
+
+test('two plugins that only open with the same file are different things', () => {
+  // alike where a body cut at the first 20,000 characters would look, different as a whole
+  const shared = lines(240, (i) => `Shared line ${i} of the first file, long enough to count as content.`);
+  const own = (topic) => lines(600, (i) => `A line of its own about ${topic}, number ${i}, long enough to count as content.`);
+  const a = plugin('acme/backend', { files: [['agents/architect.md', shared], ['skills/queues/SKILL.md', own('queues')]] });
+  const b = plugin('other/api', { files: [['agents/architect.md', shared], ['skills/fastapi/SKILL.md', own('fastapi')]] });
+  assert.equal(isSameThing(b, a), 'different');
+});
+
+test('a plugin republished with a few lines reworded, or under other file names, is the same thing', () => {
+  const file = (name) => lines(200, (i) => `Line ${i} of ${name}: ${i === 7 ? 'reworded here' : 'the usual wording of a long instruction line, as a plugin would have it.'}`);
+  const a = plugin('acme/review', { files: [['skills/review/SKILL.md', file('review')], ['agents/reviewer.md', file('reviewer')]] });
+  const reworded = plugin('other/review', { files: [['skills/review/SKILL.md', file('audit')], ['agents/reviewer.md', file('auditor')]] });
+  const renamed = plugin('other/audit', { files: [['skills/audit/SKILL.md', file('review')], ['agents/auditor.md', file('reviewer')]] });
+  assert.equal(isSameThing(reworded, a), 'same');
+  assert.equal(isSameThing(renamed, a), 'same');
+});
+
+test('the same name over nearly the same text is a copy, not a second plugin', () => {
+  const index = createIndex();
+  const text = (word) => `Read the whole diff before writing anything. Then list every ${word} you find in it, one per line, with the file and the line number, and say how to fix each one.`;
+  addToIndex(index, plugin('acme/review', { description: 'review pull requests for mistakes', body: text('mistake') }));
+  assert.equal(decide(index, plugin('other/review', { description: 'review pull requests for errors', body: text('error') })).reason, 'duplicate-content');
 });
 
 test('a shared name prefix alone does not make two plugins alike', () => {

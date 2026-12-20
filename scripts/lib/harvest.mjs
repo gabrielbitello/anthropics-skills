@@ -302,14 +302,14 @@ function seedIndex(ctx) {
       if (!existsSync(skill)) continue;
       const text = readFileSync(skill, 'utf8');
       const fm = parseFrontmatter(text);
-      items.push({ id: `skills/${name}`, sourceId: 'skills', name: fm.name || name, description: fm.description ?? '', body: text, contentKey: contentKey([['SKILL.md', text]]) });
+      items.push({ id: `skills/${name}`, sourceId: 'skills', name: fm.name || name, description: fm.description ?? '', body: text, contentKey: contentKey([['SKILL.md', text]]), files: [['SKILL.md', text]] });
     }
   }
   for (const [id, entry] of ctx.existing) {
     const dir = join(ctx.root, 'plugins', entry.sourceId, entry.name);
     if (!existsSync(dir)) continue;
     const md = walkMd(dir).map((path) => [path, readFileSync(join(dir, path), 'utf8')]);
-    items.push({ id, sourceId: entry.sourceId, name: entry.name, description: entry.description ?? '', body: bodyOf(md), contentKey: contentKey(md) });
+    items.push({ id, sourceId: entry.sourceId, name: entry.name, description: entry.description ?? '', body: bodyOf(md), contentKey: contentKey(md), files: md });
   }
   for (const item of items) addToIndex(ctx.index, { ...item, normalizedName: normalizeName(item.id.slice(item.id.indexOf('/') + 1)) });
 }
@@ -392,6 +392,7 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
   const description = truncate(c.entry?.description ?? manifest?.description ?? frontmatter.description ?? '');
   const decision = decide(ctx.index, {
     id, sourceId, name: slug, normalizedName: normalizeName(slug), description, body: bodyOf(md), contentKey: contentKey(md),
+    files: md.map(([path, content]) => [path, String(content)]),
   });
   if (decision.action !== 'insert') return { kind: decision.action, reason: decision.reason, id, of: decision.of, sim: decision.sim };
 
@@ -518,10 +519,10 @@ async function harvestSource(ctx, source) {
     } else {
       writeItem(ctx, item);
       ctx.report[item.kind].push({ ...describe(item), source: repo, sourceId });
+      const md = [...item.output].filter(([p]) => /\.(md|mdx)$/i.test(p)).map(([path, content]) => [path, String(content)]);
       addToIndex(ctx.index, {
         id: item.id, sourceId, name: item.name, normalizedName: normalizeName(item.id.slice(item.id.indexOf('/') + 1)),
-        description: item.entry.description, body: bodyOf([...item.output].filter(([p]) => /\.(md|mdx)$/i.test(p))),
-        contentKey: contentKey([...item.output].filter(([p]) => /\.(md|mdx)$/i.test(p))),
+        description: item.entry.description, body: bodyOf(md), contentKey: contentKey(md), files: md,
       });
     }
   }

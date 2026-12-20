@@ -8,7 +8,7 @@
 | `atualizado na main` | `refreshed` | Same, for plugins already published: their version went up. | Same. |
 | `aguardando PR` | `review` | Plugins staged under `.harvest/review/` because they carry code, a binary, or text a detector flagged. | `node scripts/gate-pr.mjs` turns each into a pull request. |
 | `inalterados` | `unchanged` | Already harvested at this exact upstream commit. | Nothing. |
-| `retidos` | `held` | A look-alike of a plugin already in the catalog (`of`), with the likeness scores `name`, `description`, `body`. The policy that decides "same thing" is `isSameThing` in `scripts/lib/dedup.mjs`. | Show the user the pair; they decide. |
+| `retidos` | `held` | A look-alike that `isSameThing` in `scripts/lib/dedup.mjs` could not decide (`undecided`), with the likeness scores `name`, `description`, `body`. The policy compares the instruction files and always decides, so this section stays empty unless the policy is changed. | Show the user the pair; they decide. |
 | `pulados` | `skipped` | Not harvested. `reason` tells why. | See below. |
 | `fora do limite` | `overCap` | Plugins a source has beyond its `maxPlugins` cap. | Raise the cap or add an `include` entry, if the user wants them. |
 | `tipo de source não suportado` | `unsupported` | Entries a marketplace points at in a form ZCode cannot install: `git-subdir`, git `url`, `npm`, `pip`. The git ones are leads for discovery, under `fontes descobertas` or `leads não admitidos`. | Nothing; for `npm` and `pip`, tell the user. |

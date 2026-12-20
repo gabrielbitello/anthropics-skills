@@ -103,10 +103,12 @@ review leaves the label in place, but the approval no longer matches: `merge` re
   redistributed. Each plugin carries its license file.
 - **Caps**: `maxPlugins` per source, or an explicit `include` list. Whatever stays out is
   listed in the run report.
-- **Duplicates**: identical instructions under a second name are dropped. The same name for
-  different content keeps both, the newcomer prefixed with its source (`<source>--<name>`).
-  Look-alikes with different names are decided by `isSameThing` in `scripts/lib/dedup.mjs`;
-  until it decides, they are held and reported.
+- **Duplicates**: identical instructions under a second name are dropped, and so is a plugin
+  that is more than 90% the same text as one already in the catalog. `isSameThing` in
+  `scripts/lib/dedup.mjs` compares the instruction files of the two, each with the file at
+  the same path or an identical copy under another name; neither the name nor the
+  description counts. The same name for different content keeps both, the newcomer prefixed
+  with its source (`<source>--<name>`).
 - **Not shipped**: test suites, eval fixtures, images and video outside the component
   directories, files over 1 MiB, and anything from a `blocked` repository.
 - **Not harvested**: plugins that need `lspServers`, `channels`, `outputStyles` or
