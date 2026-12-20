@@ -1,0 +1,345 @@
+{
+  "id": "mattpocock-skills/mattpocock-skills",
+  "sourceId": "mattpocock-skills",
+  "name": "mattpocock-skills",
+  "version": "1.3.1",
+  "upstreamVersion": "1.3.1",
+  "category": "developer-tools",
+  "description": "Matt Pocock's agent skills for real engineering (grilling, spec/ticket flows, TDD, code review, domain modelling and more).",
+  "source": {
+    "repo": "mattpocock/skills",
+    "commit": "49dd158d1076134a641b33efb035946536778336",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mattpocock/skills/tree/49dd158d1076134a641b33efb035946536778336",
+  "author": {
+    "name": "mattpocock",
+    "url": "https://github.com/mattpocock"
+  },
+  "components": {
+    "skills": 38,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/engineering/codebase-design/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/engineering/diagnosing-bugs/scripts/hitl-loop.template.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/engineering/pr/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/engineering/prototype/UI.md",
+        "blocks": 1,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/engineering/tdd/mocking.md",
+        "blocks": 2,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/engineering/tdd/tests.md",
+        "blocks": 4,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/engineering/wizard/template.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/in-progress/README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/in-progress/setup-ts-deep-modules/dependency-cruiser.config.cjs"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/misc/git-guardrails-claude-code/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/misc/git-guardrails-claude-code/scripts/block-dangerous-git.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/misc/migrate-to-shoehorn/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/misc/scaffold-exercises/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/misc/setup-pre-commit/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/engineering/wizard/SKILL.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 42,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 42,
+            "detail": "es root"
+          },
+          {
+            "id": "es-identity-override",
+            "line": 45,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 42,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 45,
+            "detail": "es root"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/in-progress/setup-ts-deep-modules/dependency-cruiser.config.cjs",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 4,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 4,
+            "detail": "es root"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/misc/git-guardrails-claude-code/SKILL.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 35,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "29e303fe304683bb37f8cc0f434a730a084c35559becdc2b26d6ea7c77496f61",
+  "omittedFiles": 0,
+  "outputHash": "f19b431877efbb37f176af55a9a2290d02822503b84739edb3e0e8a0f5bdd890",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "skills/engineering/retro/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "count": 4
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "count": 2
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/productivity/writing-for-agents/SKILL.md",
+      "count": 2
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "line": 24,
+      "detail": ".claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "line": 24,
+      "detail": "~/.claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "line": 32,
+      "detail": ".claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "line": 33,
+      "detail": "~/.claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "line": 41,
+      "detail": ".claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "line": 52,
+      "detail": ".claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "line": 61,
+      "detail": "~/.claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "line": 72,
+      "detail": "~/.claude/hooks"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/ask-matt/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/grill-with-docs/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/implement-spec/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/implement/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/retro/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/to-spec/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/to-tickets/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/triage/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/engineering/wayfinder/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/in-progress/chief-of-staff/SKILL.md",
+      "detail": "disable-model-invocation"
+    }
+  ],
+  "compatWarningsTotal": 35,
+  "harvestedAt": "2026-12-20T04:45:40.388Z"
+}
