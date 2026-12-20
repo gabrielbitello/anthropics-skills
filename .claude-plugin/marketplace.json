@@ -237,6 +237,54 @@
       }
     },
     {
+      "name": "feature-dev",
+      "source": "./plugins/anthropics-claude-plugins-official/feature-dev",
+      "version": "1.0.1",
+      "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/feature-dev",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "hookify",
+      "source": "./plugins/anthropics-claude-plugins-official/hookify",
+      "version": "0.1.1",
+      "description": "Easily create custom hooks to prevent unwanted behaviors by analyzing conversation patterns or from explicit instructions. Define rules via simple markdown files.",
+      "category": "productivity",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/hookify",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "mcp-server-dev",
+      "source": "./plugins/anthropics-claude-plugins-official/mcp-server-dev",
+      "version": "0.1.0",
+      "description": "Skills for designing and building MCP servers that work seamlessly with Claude. Guides you through deployment models (remote HTTP, MCPB, local), tool design patterns, auth, and interactive MCP apps.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/mcp-server-dev",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "plugin-dev",
+      "source": "./plugins/anthropics-claude-plugins-official/plugin-dev",
+      "version": "0.1.2",
+      "description": "Comprehensive toolkit for developing Claude Code plugins. Includes 7 expert skills covering hooks, MCP integration, commands, agents, and best practices. AI-assisted plugin creation and validation.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/plugin-dev",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
       "name": "pm-data-analytics",
       "source": "./plugins/phuryn-pm-skills/pm-data-analytics",
       "version": "2.3.0",
