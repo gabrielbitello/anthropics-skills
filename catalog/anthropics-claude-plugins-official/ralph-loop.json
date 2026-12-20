@@ -1,0 +1,145 @@
+{
+  "id": "anthropics-claude-plugins-official/ralph-loop",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "ralph-loop",
+  "version": "1.0.1",
+  "upstreamVersion": "1.0.1",
+  "category": "developer-tools",
+  "description": "Interactive self-referential AI loops for iterative development, implementing the Ralph Wiggum technique. Claude works on the same task repeatedly, seeing its previous work, until completion.",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/ralph-loop",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/ralph-loop",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 3,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/ralph-loop/help.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/ralph-loop/ralph-loop.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/stop-hook.sh"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/setup-ralph-loop.sh"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b9e4416c1120d179aa0eb507eaed7ebd0138ba533dad1c08a4b0aa6220d6f834",
+  "omittedFiles": 0,
+  "outputHash": "c0fb03d82c52284007bfccdb5f8993f5223fad138c2bcb4ae98362e198b66969",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/cancel-ralph.md",
+      "line": 3,
+      "detail": ".claude/ralph-loop.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/cancel-ralph.md",
+      "line": 3,
+      "detail": ".claude/ralph-loop.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/cancel-ralph.md",
+      "line": 3,
+      "detail": ".claude/ralph-loop.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/cancel-ralph.md",
+      "line": 11,
+      "detail": ".claude/ralph-loop.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/cancel-ralph.md",
+      "line": 11,
+      "detail": ".claude/ralph-loop.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/cancel-ralph.md",
+      "line": 16,
+      "detail": ".claude/ralph-loop.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/cancel-ralph.md",
+      "line": 17,
+      "detail": ".claude/ralph-loop.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/help.md",
+      "line": 49,
+      "detail": ".claude/.ralph-loop.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/help.md",
+      "line": 69,
+      "detail": ".claude/.ralph-loop.local.md"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/stop-hook.sh",
+      "line": 68,
+      "detail": "transcript_path"
+    }
+  ],
+  "compatWarningsTotal": 10,
+  "harvestedAt": "2026-12-20T00:22:48.250Z"
+}
