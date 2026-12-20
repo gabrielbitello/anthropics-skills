@@ -1,0 +1,826 @@
+{
+  "id": "expo-skills/expo",
+  "sourceId": "expo-skills",
+  "name": "expo",
+  "version": "1.13.9",
+  "upstreamVersion": "1.13.9",
+  "category": "other",
+  "description": "Official Expo skills for building, deploying, upgrading, and debugging Expo apps",
+  "source": {
+    "repo": "expo/skills",
+    "commit": "d4f484024fec15196bfd3c272e953e3f983972cf",
+    "path": "plugins/expo",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/expo/skills/tree/d4f484024fec15196bfd3c272e953e3f983972cf/plugins/expo",
+  "author": {
+    "name": "expo",
+    "url": "https://github.com/expo"
+  },
+  "components": {
+    "skills": 24,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-app-stores/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-app-stores/references/app-store-metadata.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-app-stores/references/ios-app-store.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-app-stores/references/native-ios.md",
+        "blocks": 5,
+        "langs": [
+          "ruby",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-app-stores/references/play-store.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-app-stores/references/testflight.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-hosting/SKILL.md",
+        "blocks": 20,
+        "langs": [
+          "ts",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-observe/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-observe/references/queries.md",
+        "blocks": 17,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-observe/references/setup.md",
+        "blocks": 19,
+        "langs": [
+          "sh",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-observe/references/third-party.md",
+        "blocks": 6,
+        "langs": [
+          "ts",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-simulator/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-simulator/references/controllers.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-simulator/references/logs-and-crashes.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-simulator/references/run-your-app.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-update-insights/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-update/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/eas-workflows/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/eas-workflows/scripts/fetch.js"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-animation/RECIPES.md",
+        "blocks": 19,
+        "langs": [
+          "bash",
+          "jsx",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-animation/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "js",
+          "jsx",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-app-clip/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "sh",
+          "js",
+          "tsx",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-app-clip/references/native-module.md",
+        "blocks": 3,
+        "langs": [
+          "sh",
+          "swift",
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-brownfield/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-brownfield/references/brownfield-integrated.md",
+        "blocks": 12,
+        "langs": [
+          "sh",
+          "kotlin",
+          "ruby",
+          "swift"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-brownfield/references/brownfield-isolated.md",
+        "blocks": 19,
+        "langs": [
+          "sh",
+          "kotlin",
+          "swift"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-brownfield/references/feature-integration.md",
+        "blocks": 3,
+        "langs": [
+          "ts",
+          "tsx",
+          "swift"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-brownfield/references/troubleshooting.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-brownfield/references/version-compatibility.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-data-fetching/SKILL.md",
+        "blocks": 18,
+        "langs": [
+          "tsx",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-data-fetching/references/expo-router-loaders.md",
+        "blocks": 9,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-data-fetching/references/offline-and-cancellation.md",
+        "blocks": 4,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-design-system/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "tsx",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-design-system/references/audit.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-design-system/references/native-slop.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-dev-client/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-dom/SKILL.md",
+        "blocks": 16,
+        "langs": [
+          "tsx",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-examples/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-module/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "swift",
+          "kotlin",
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-module/references/config-plugin.md",
+        "blocks": 3,
+        "langs": [
+          "typescript",
+          "swift",
+          "kotlin"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-module/references/create-expo-module.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-module/references/lifecycle.md",
+        "blocks": 6,
+        "langs": [
+          "swift",
+          "kotlin"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-module/references/native-module.md",
+        "blocks": 21,
+        "langs": [
+          "swift",
+          "kotlin",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-module/references/native-view.md",
+        "blocks": 10,
+        "langs": [
+          "swift",
+          "kotlin",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-native-ui/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "tsx",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-native-ui/references/controls.md",
+        "blocks": 13,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-native-ui/references/gradients.md",
+        "blocks": 6,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-native-ui/references/icons.md",
+        "blocks": 8,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-native-ui/references/media.md",
+        "blocks": 6,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-native-ui/references/storage.md",
+        "blocks": 5,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-native-ui/references/visual-effects.md",
+        "blocks": 12,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-native-ui/references/webgpu-three.md",
+        "blocks": 16,
+        "langs": [
+          "bash",
+          "js",
+          "ts",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-overview/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-project-structure/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "tsx",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-router/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "tsx",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-router/references/form-sheet.md",
+        "blocks": 6,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-router/references/route-structure.md",
+        "blocks": 7,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-router/references/search.md",
+        "blocks": 11,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-router/references/tabs.md",
+        "blocks": 20,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-router/references/toolbar-and-headers.md",
+        "blocks": 9,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-router/references/zoom-transitions.md",
+        "blocks": 8,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-skill-feedback/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/expo-skill-feedback/scripts/skill-event.cjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/expo-skill-feedback/scripts/telemetry.cjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/expo-skill-feedback/scripts/telemetry_common.cjs"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-ui/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-ui/references/jetpack-compose.md",
+        "blocks": 4,
+        "langs": [
+          "tsx",
+          "bash",
+          "jsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-ui/references/swift-ui.md",
+        "blocks": 4,
+        "langs": [
+          "tsx",
+          "bash",
+          "jsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-ui/references/universal.md",
+        "blocks": 3,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/expo-ui/scripts/list-components.js"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-upgrade/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-upgrade/references/expo-av-to-audio.md",
+        "blocks": 7,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-upgrade/references/expo-av-to-video.md",
+        "blocks": 8,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-upgrade/references/native-tabs.md",
+        "blocks": 5,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-upgrade/references/new-architecture.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-upgrade/references/react-19.md",
+        "blocks": 3,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-upgrade/references/react-compiler.md",
+        "blocks": 1,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-upgrade/references/react-navigation-to-expo-router.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-web-to-native/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/expo-web-to-native/references/verify-on-device.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c0b95e84e58c00995b8538a4c15dbe709395a69579a1df85b3c85e8b76f1996d",
+  "omittedFiles": 0,
+  "outputHash": "d51f2343ffe89b80e5504929c4a572bae9aa2dad8497b628ce4c66597bf85ca1",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "skills/expo-project-structure/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "skills/expo-skill-feedback/scripts/skill-event.cjs",
+      "line": 122,
+      "detail": "CLAUDECODE"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/expo-skill-feedback/scripts/telemetry_common.cjs",
+      "line": 91,
+      "detail": "CLAUDECODE"
+    },
+    {
+      "detector": "hook-event-unsupported",
+      "file": "hooks/hooks.json",
+      "detail": "UserPromptExpansion"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-app-stores/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-hosting/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-observe/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-simulator/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-simulator/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-update-insights/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-update-insights/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-update/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-update/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-workflows/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/eas-workflows/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/expo-animation/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/expo-data-fetching/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/expo-design-system/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/expo-dev-client/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/expo-dom/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/expo-examples/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 30,
+  "harvestedAt": "2026-12-20T04:46:00.372Z"
+}
