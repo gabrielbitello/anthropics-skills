@@ -1,0 +1,85 @@
+{
+  "id": "anthropics-claude-plugins-official/claude-md-management",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "claude-md-management",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "productivity",
+  "description": "Tools to maintain and improve CLAUDE.md files - audit quality, capture session learnings, and keep project memory current.",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/claude-md-management",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-md-management",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/claude-md-management/revise-claude-md.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/claude-md-improver/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b16c0b25d6929f87b3834a972b970d4b67441b0350f616e1783f76a2f7516e12",
+  "omittedFiles": 0,
+  "outputHash": "588f993b440e382b156e8222e654d0d05cbb0c8b3d564de5fc1cda70b24ebb0f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "commands/revise-claude-md.md",
+      "count": 6
+    },
+    {
+      "rule": "user-instruction-file",
+      "file": "skills/claude-md-improver/SKILL.md",
+      "count": 2
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/claude-md-improver/SKILL.md",
+      "count": 18
+    },
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/claude-md-improver/SKILL.md",
+      "detail": "tools"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T00:22:37.152Z"
+}
