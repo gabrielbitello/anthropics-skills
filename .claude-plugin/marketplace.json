@@ -553,6 +553,45 @@
       "icon": "https://github.com/modelcontextprotocol.png"
     },
     {
+      "name": "handbook-extras",
+      "source": "./plugins/nikiforovall-claude-code-rules/handbook-extras",
+      "version": "1.19.7",
+      "description": "Extended features and experimental tools for Claude Code Handbook",
+      "category": "developer-tools",
+      "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/handbook-extras",
+      "author": {
+        "name": "NikiforovAll",
+        "url": "https://github.com/NikiforovAll"
+      },
+      "icon": "https://github.com/NikiforovAll.png"
+    },
+    {
+      "name": "handbook-qa",
+      "source": "./plugins/nikiforovall-claude-code-rules/handbook-qa",
+      "version": "1.19.5",
+      "description": "Browser automation and QA testing tools with Playwright MCP integration",
+      "category": "developer-tools",
+      "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/handbook-qa",
+      "author": {
+        "name": "NikiforovAll",
+        "url": "https://github.com/NikiforovAll"
+      },
+      "icon": "https://github.com/NikiforovAll.png"
+    },
+    {
+      "name": "handbook",
+      "source": "./plugins/nikiforovall-claude-code-rules/handbook",
+      "version": "1.20.2",
+      "description": "Core Claude Code handbook with best practices and essential tools",
+      "category": "productivity",
+      "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/handbook",
+      "author": {
+        "name": "NikiforovAll",
+        "url": "https://github.com/NikiforovAll"
+      },
+      "icon": "https://github.com/NikiforovAll.png"
+    },
+    {
       "name": "superpowers",
       "source": "./plugins/obra-superpowers/superpowers",
       "version": "7.1.0",
