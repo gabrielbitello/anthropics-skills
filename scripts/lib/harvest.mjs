@@ -648,9 +648,11 @@ async function discover(ctx, trusted) {
     // What a source brings is only known once it is harvested. One that brings nothing —
     // every plugin too large, a duplicate, of an unsupported kind — gives its place back.
     const before = produced();
+    const saved = structuredClone(ctx.index);
     try {
       await harvestSource(ctx, source);
     } catch (err) {
+      ctx.index = saved;
       refuse(repo, String(err.message).slice(0, 200));
       continue;
     }
@@ -660,6 +662,23 @@ async function discover(ctx, trusted) {
         ...ctx.report.unsupported.filter((u) => u.source === repo).map((u) => `${u.count} × ${u.kind}`),
       ];
       refuse(repo, why.length ? `brings nothing: ${why.join(', ')}` : 'brings nothing');
+      continue;
+    }
+    // So does one that only republishes what the marketplace already carries: half or more
+    // of its plugins come under a name and a description another source has. Whether two
+    // plugins are the same thing is decided elsewhere; this only says the producer is not new.
+    const sourceId = repoSlug(repo);
+    const items = [...ctx.index.items.values()];
+    const repeats = items.filter((item) => item.sourceId === sourceId && items.some((other) => other.id !== item.id
+      && other.sourceId !== sourceId && other.normalizedName === item.normalizedName && other.description === item.description)).length;
+    const brought = ['direct', 'review', 'held'].flatMap((key) => ctx.report[key]).filter((i) => i.source === repo).length;
+    if (repeats > 0 && repeats * 2 >= brought) {
+      rmSync(join(ctx.reviewDir, sourceId), { recursive: true, force: true });
+      for (const key of ['direct', 'review', 'held', 'skipped', 'overCap', 'unsupported']) {
+        ctx.report[key] = ctx.report[key].filter((i) => i.source !== repo);
+      }
+      ctx.index = saved;
+      refuse(repo, `brings nothing new: ${repeats} of ${brought} plugins repeat a name and a description already in the marketplace`);
       continue;
     }
     admitted.push(source);

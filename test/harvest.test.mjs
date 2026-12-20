@@ -366,10 +366,13 @@ test('a plugin a marketplace fetches by git URL is a lead; new producers come fi
         byUrl('small/tool', 'tool', '2'.repeat(40)),
         byUrl('big/tool', 'big-tool', '3'.repeat(40)),
         byUrl('big/second', 'second', '4'.repeat(40)),
+        byUrl('copy/cat', 'second', '6'.repeat(40)),
       ]) },
       // a marketplace whose only plugin is of a kind the aggregator cannot harvest
       'none/empty': { LICENSE: MIT, '.claude-plugin/marketplace.json': marketplace([byUrl('none/empty', 'empty', '5'.repeat(40))]) },
       'acme/other': rootPlugin('other'), 'small/tool': rootPlugin('tool'), 'big/tool': rootPlugin('big-tool'), 'big/second': rootPlugin('second'),
+      // a republication: the same plugin under another producer, worded differently inside
+      'copy/cat': { ...rootPlugin('second'), 'skills/second/SKILL.md': skill('second', 'How to use second', 'A different body altogether.') },
       'solo/dev': {
         LICENSE: MIT, 'README.md': '# Skills',
         'skills/alpha/SKILL.md': skill('alpha', 'How to write documentation'),
@@ -377,16 +380,17 @@ test('a plugin a marketplace fetches by git URL is a lead; new producers come fi
         'skills/gamma/SKILL.md': skill('gamma', 'How to test documentation'),
       },
     }),
-    // the most starred brings nothing; the next is a producer already in the marketplace;
-    // the two after it share one. A topic search adds one more producer, listed twice.
-    stars: async (repo) => ({ 'none/empty': 5000, 'acme/other': 999, 'big/second': 100, 'big/tool': 50, 'small/tool': 1 })[repo],
+    // the most starred brings nothing; the least starred of the rest is a producer
+    // already in the marketplace; the two after the first share one; and one republishes
+    // a plugin of the other. A topic search adds one more producer, listed twice.
+    stars: async (repo) => ({ 'none/empty': 5000, 'big/second': 1000, 'copy/cat': 90, 'small/tool': 1 })[repo],
     searchRepositories: async () => [{ full_name: 'acme/mkt' }, { full_name: 'solo/dev' }, { full_name: 'solo/dev' }],
   };
   const root = makeRoot({ sources: { sources: [{ repo: 'acme/mkt', kind: 'marketplace' }], discovery: { enabled: true, topics: ['claude-code'], maxNewPerRun: 3, maxPluginsPerSource: 5 } } });
   cleanup(t, root);
 
   const report = await run(root, world);
-  // marketplace, topic, marketplace — and the place of the one that brought nothing
+  // marketplace, topic, marketplace — and the places of the two that gave them back
   assert.deepEqual(report.discoveredSources, [
     { repo: 'solo/dev', kind: 'skills', via: 'topic:claude-code' },
     { repo: 'big/second', kind: 'plugin', via: 'acme/mkt' },
@@ -395,7 +399,11 @@ test('a plugin a marketplace fetches by git URL is a lead; new producers come fi
   assert.deepEqual(report.review.map((i) => [i.id, i.forced]).sort(), [
     ['big-second/second', true], ['small-tool/tool', true], ['solo-dev/alpha', true], ['solo-dev/beta', true], ['solo-dev/gamma', true],
   ]);
-  assert.deepEqual(report.leads, [{ repo: 'none/empty', why: 'brings nothing: 1 × url' }]);
+  assert.deepEqual(report.leads, [
+    { repo: 'none/empty', why: 'brings nothing: 1 × url' },
+    { repo: 'copy/cat', why: 'brings nothing new: 1 of 1 plugins repeat a name and a description already in the marketplace' },
+  ]);
+  assert.equal(existsSync(join(root, '.harvest/review/copy-cat')), false);
   assert.deepEqual(readJson(join(root, 'sources.json')).sources.slice(1).map((s) => [s.repo, s.kind, s.name ?? s.paths, s.ref ?? null]), [
     ['solo/dev', 'skills', ['skills'], null], ['big/second', 'plugin', 'second', '4'.repeat(40)], ['small/tool', 'plugin', 'tool', '2'.repeat(40)],
   ]);

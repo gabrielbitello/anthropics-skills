@@ -158,7 +158,10 @@ a producer the marketplace does not carry yet comes before one it does; and of a
 only its first repository counts as new, so twelve extensions by the same company do not
 fill a run. The rest follow, and enter only when the new producers run out. A source is
 kept once it has brought something: one whose every plugin is too large, a duplicate or of
-an unsupported kind gives its place back in the same run. The harvest
+an unsupported kind gives its place back in the same run, and so does one that only
+republishes what the marketplace already carries — half or more of its plugins under a name
+and a description another source has. That says the producer is not new; whether two plugins
+are the same thing is still decided by `isSameThing`. The harvest
 skill looks further when asked. Admitted sources are
 appended to `sources.json` with `discovered: true` and everything they produce goes through
 a pull request; the license allowlist and the gate decide the rest. Delete one, or move it

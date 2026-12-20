@@ -13,7 +13,7 @@
 | `fora do limite` | `overCap` | Plugins a source has beyond its `maxPlugins` cap. | Raise the cap or add an `include` entry, if the user wants them. |
 | `tipo de source não suportado` | `unsupported` | Entries a marketplace points at in a form ZCode cannot install: `git-subdir`, git `url`, `npm`, `pip`. The git ones are leads for discovery, under `fontes descobertas` or `leads não admitidos`. | Nothing; for `npm` and `pip`, tell the user. |
 | `fontes descobertas` | `discoveredSources` | Sources admitted by discovery, now in `sources.json` with `discovered: true`. | The user keeps or removes them. |
-| `leads não admitidos` | `leads` | Candidates found but not admitted, with `why`. `brings nothing: …` is a source discovery harvested and gave back: no plugin of it could ship. | Nothing, unless the user wants to force one. |
+| `leads não admitidos` | `leads` | Candidates found but not admitted, with `why`. `brings nothing: …` is a source discovery harvested and gave back: no plugin of it could ship. `brings nothing new: …` is one that only republishes plugins another source already has. | Nothing, unless the user wants to force one. |
 
 Each item of `direct`, `refreshed` and `review` carries `id` (`<source>/<plugin>`), `category`, `version`, `reasons` (how many gate reasons) and `source`.
 
