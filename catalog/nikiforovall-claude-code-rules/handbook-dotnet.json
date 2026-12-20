@@ -1,0 +1,254 @@
+{
+  "id": "nikiforovall-claude-code-rules/handbook-dotnet",
+  "sourceId": "nikiforovall-claude-code-rules",
+  "name": "handbook-dotnet",
+  "version": "1.20.1",
+  "upstreamVersion": "1.20.1",
+  "category": "developer-tools",
+  "description": ".NET development skills: dotnet run file support, selective unit testing, coverage, API inspection, analyzers and Roslyn queries",
+  "source": {
+    "repo": "NikiforovAll/claude-code-rules",
+    "commit": "a680d8fee4b815aecc2582fb854a3212fcffc977",
+    "path": "plugins/handbook-dotnet",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/handbook-dotnet",
+  "author": {
+    "name": "NikiforovAll",
+    "url": "https://github.com/NikiforovAll"
+  },
+  "components": {
+    "skills": 9,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/coverage-report/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-analyzers/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/dotnet-analyzers/scripts/generate-report.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-dependency/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-dependency/references/security-audit.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-inspect/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-run-file/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "csharp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-run-file/references/guide.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "csharp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-test/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-test/references/blame-mode.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-test/references/parallel-execution.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "csharp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-test/references/theory-parameter-filtering.md",
+        "blocks": 22,
+        "langs": [
+          "csharp",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dotnet-verify/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ilspy-decompile/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ilspy-decompile/references/diagrammer.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/roslyn-query/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "csharp",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/roslyn-query/references/roslyn-api.md",
+        "blocks": 13,
+        "langs": [
+          "csharp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/roslyn-query/references/templates.md",
+        "blocks": 7,
+        "langs": [
+          "csharp"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/ilspy-decompile/references/diagrammer.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "dotnet publish"
+          },
+          {
+            "id": "build-native",
+            "line": 74,
+            "detail": "dotnet publish"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "980146e87ad520ed22a55417a2f3062e4343bd0fac05782ae3c93b7e0cebc9b4",
+  "omittedFiles": 0,
+  "outputHash": "020b2e6cf2d42b79139181286dc8f93d8e5f0f54213e4ce8045f6f12e9e3c910",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/dotnet-analyzers/SKILL.md",
+      "count": 5
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/coverage-report/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/dotnet-analyzers/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/dotnet-analyzers/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/dotnet-dependency/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/dotnet-test/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ilspy-decompile/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/roslyn-query/SKILL.md",
+      "detail": "argument-hint"
+    }
+  ],
+  "compatWarningsTotal": 7,
+  "harvestedAt": "2026-12-20T04:46:27.787Z"
+}

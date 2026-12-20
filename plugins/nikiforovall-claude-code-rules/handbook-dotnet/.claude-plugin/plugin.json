@@ -1,0 +1,26 @@
+{
+  "name": "handbook-dotnet",
+  "version": "1.20.1",
+  "description": ".NET development skills: running single C# files, testing, coverage, API inspection, analyzers and Roslyn queries",
+  "author": {
+    "name": "nikiforovall",
+    "url": "https://github.com/nikiforovall"
+  },
+  "homepage": "https://nikiforovall.blog/claude-code-rules/",
+  "repository": "https://github.com/nikiforovall/claude-code-rules",
+  "license": "MIT",
+  "keywords": [
+    "dotnet",
+    "csharp",
+    "development",
+    "tools",
+    "scripting",
+    "run-files",
+    "testing",
+    "xunit",
+    "dependencies",
+    "nuget",
+    "ilspy",
+    "decompile"
+  ]
+}
