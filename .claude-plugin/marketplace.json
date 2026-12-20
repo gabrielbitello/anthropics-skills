@@ -501,6 +501,19 @@
       "icon": "https://github.com/DNYoussef.png"
     },
     {
+      "name": "code-review-swarm",
+      "source": "./plugins/dnyoussef-context-cascade/code-review-swarm",
+      "version": "0.1.0",
+      "description": "Use for coordinating multi-perspective code reviews (security, performance, style, tests).",
+      "category": "developer-tools",
+      "homepage": "https://github.com/DNYoussef/context-cascade/tree/8c12bb178f0aab4a9c52b8645d3972e6de5e659b/agents/code-review-swarm.md",
+      "author": {
+        "name": "DNYoussef",
+        "url": "https://github.com/DNYoussef"
+      },
+      "icon": "https://github.com/DNYoussef.png"
+    },
+    {
       "name": "dogwood",
       "source": "./plugins/dogwood-policy-dogwood/dogwood",
       "version": "1.0.0",
@@ -1474,6 +1487,19 @@
         "url": "https://github.com/vshulcz"
       },
       "icon": "https://github.com/vshulcz.png"
+    },
+    {
+      "name": "api-scaffolding",
+      "source": "./plugins/wshobson-agents/api-scaffolding",
+      "version": "1.2.4",
+      "description": "REST and GraphQL API scaffolding, framework selection, backend architecture, and API generation",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/api-scaffolding",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      },
+      "icon": "https://github.com/wshobson.png"
     },
     {
       "name": "backend-development",
