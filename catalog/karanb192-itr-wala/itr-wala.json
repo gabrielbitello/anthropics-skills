@@ -1,0 +1,144 @@
+{
+  "id": "karanb192-itr-wala/itr-wala",
+  "sourceId": "karanb192-itr-wala",
+  "name": "itr-wala",
+  "version": "1.3.6",
+  "upstreamVersion": "1.3.6",
+  "category": "productivity",
+  "description": "File FY 2025-26 Indian ITRs or plan FY 2026-27 advance tax: reads documents, compares regimes, reconciles TDS and plans advance tax. You always pay, submit and e-verify yourself.",
+  "source": {
+    "repo": "karanb192/itr-wala",
+    "commit": "653bd2b1999ffbcfb84b923fe356c0bdacaef84f",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/karanb192/itr-wala/tree/653bd2b1999ffbcfb84b923fe356c0bdacaef84f",
+  "author": {
+    "name": "karanb192",
+    "url": "https://github.com/karanb192"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 5,
+        "langs": [
+          "sh",
+          "powershell",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/itr-wala/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/ais_schema.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/blind_copy.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/decrypt_ais.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/decrypt_pdf.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/extract_tis.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/fuzz_engine.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/parse_26as.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/private_output.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/redact_ais.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/shape.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/star_invitation.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/tax_engine.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/tax_years.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/test_extraction.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/test_tax_engine.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/test_validate_income.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/unzip_26as.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/itr-wala/scripts/validate_income.py"
+      },
+      {
+        "kind": "remote-code",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 330,
+            "detail": "curl … | bash"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f10587446d793dd55df28ed1d5e9134b426630c464c9104bde9079382043a1e9",
+  "omittedFiles": 0,
+  "outputHash": "d17ae4a49a469310f2329aaa870cf1a7e74b2e3bb04d72ac8a3233afc49ab0b5",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:45:57.119Z"
+}
