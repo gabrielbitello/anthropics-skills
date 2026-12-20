@@ -1,0 +1,546 @@
+{
+  "id": "localixai-plugins/test-anything",
+  "sourceId": "localixai-plugins",
+  "name": "test-anything",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0",
+  "category": "developer-tools",
+  "description": "Your agent tests any app: it explores a web app, or a native one on macOS, Linux, Android or iPhone, reports bugs with video and evidence, and leaves flows that replay with no model.",
+  "source": {
+    "repo": "localixai/plugins",
+    "commit": "bfb6304c04c23af95682ac134416d0c24894d7ae",
+    "path": "plugins/test-anything",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/localixai/plugins/tree/bfb6304c04c23af95682ac134416d0c24894d7ae/plugins/test-anything",
+  "author": {
+    "name": "localixai",
+    "url": "https://github.com/localixai"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "script",
+        "path": ".dependency-cruiser.cjs"
+      },
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "CONTRIBUTING.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/android/desk.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/clip.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/desk/crash.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/desk/desk.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/desk/dumped.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/desk/fresh.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/desk/screen.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/desk/session.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/desk/system.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/driver.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/findings.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/inspect-tools.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/ios/desk.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/linux/atspi.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/linux/desk.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/macos/desk.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/main.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/android-host.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/android.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/browser.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/cli.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/lane.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/lanes.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/run.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/sheet-file.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/simulator.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/tool.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/matrix/windows.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/mcp.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/phone-pass.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/recorder.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/replay.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/report.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/run-folder.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/session.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/settle.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/sys.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/target.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/tools.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/version.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/web/browser.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/web/determinism.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/web/emulation.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/web/geometry.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/web/locate.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/web/paint.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/web/session.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/web/watch.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/src/windows/desk.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/android-host.integration.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/desks.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/matrix.integration.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/mcp.integration.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/paint.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/phone-pass.integration.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/support/fake-android.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/support/shop.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/version.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "apps/cli/tests/web.integration.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "config/dependency-cruiser/layers.cjs"
+      },
+      {
+        "kind": "script",
+        "path": "config/layers.cjs"
+      },
+      {
+        "kind": "script",
+        "path": "dist/main.js"
+      },
+      {
+        "kind": "script",
+        "path": "packages/contracts/src/index.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/contracts/src/parse.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/contracts/src/types.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/contracts/tests/parse.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/android.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/checkpoint.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/detect.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/devices.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/find.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/geometry.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/html.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/index.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/locator.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/point.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/repeat.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/report.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/sheet.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/snapshot.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/style.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/src/words.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/tests/android.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/tests/checkpoint.property.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/tests/core.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/tests/detect.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/tests/devices.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/tests/find.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/tests/geometry.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "packages/core/tests/sheet.test.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "results/2026-12-10-detectors-and-package.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "results/2026-12-10-edge-states-and-phone-pass.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "results/2026-12-10.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "scripts/build.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/check"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/check-files.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/check-layers.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/check-quality.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/check-test-layout.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/check-timers.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/files.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/ratchet.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/serve-fixture.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/test-anything"
+      },
+      {
+        "kind": "hidden-text",
+        "path": "apps/cli/src/macos/desk.ts",
+        "hits": [
+          {
+            "id": "invisible-characters",
+            "line": 56,
+            "detail": "‎"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "apps/cli/tests/support/shop.ts",
+        "hits": [
+          {
+            "id": "decode-executable",
+            "line": 28,
+            "detail": "exec(new textdecoder().decode("
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "hidden-text",
+        "path": "dist/main.js",
+        "hits": [
+          {
+            "id": "invisible-characters",
+            "line": 11312,
+            "detail": "‎"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "results/2026-12-10.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 97,
+            "detail": "install -m 755"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/test/SKILL.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 71,
+            "detail": "install -m 755"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "25f7f63a83c459e22b9f193cc110b3bc7179cc2bfa54476c33cf9ff8a7737af8",
+  "omittedFiles": 0,
+  "outputHash": "0706091e82267adcc659e55fb364201a2398aff9402fbed25490be4b72afe69a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:46:21.166Z"
+}
