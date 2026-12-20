@@ -1,0 +1,320 @@
+{
+  "id": "obra-superpowers/superpowers",
+  "sourceId": "obra-superpowers",
+  "name": "superpowers",
+  "version": "7.1.0",
+  "upstreamVersion": "7.1.0",
+  "category": "developer-tools",
+  "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
+  "source": {
+    "repo": "obra/superpowers",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195",
+  "author": {
+    "name": "obra",
+    "url": "https://github.com/obra"
+  },
+  "components": {
+    "skills": 15,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 23,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/run-hook.cmd"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/session-start"
+      },
+      {
+        "kind": "script",
+        "path": "skills/brainstorming/scripts/helper.js"
+      },
+      {
+        "kind": "script",
+        "path": "skills/brainstorming/scripts/server.cjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/brainstorming/scripts/start-server.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/brainstorming/scripts/stop-server.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/brainstorming/visual-companion.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/diagnosing-superpowers/references/context-safety.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/diagnosing-superpowers/references/github-issues.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/executing-plans/scripts/task-done"
+      },
+      {
+        "kind": "script",
+        "path": "skills/executing-plans/scripts/task-start"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/finishing-a-development-branch/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/requesting-code-review/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/subagent-driven-development/scripts/review-package"
+      },
+      {
+        "kind": "script",
+        "path": "skills/subagent-driven-development/scripts/sdd-repo"
+      },
+      {
+        "kind": "script",
+        "path": "skills/subagent-driven-development/scripts/sdd-workspace"
+      },
+      {
+        "kind": "script",
+        "path": "skills/subagent-driven-development/scripts/task-brief"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/systematic-debugging/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/systematic-debugging/condition-based-waiting-example.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/systematic-debugging/condition-based-waiting.md",
+        "blocks": 3,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/systematic-debugging/defense-in-depth.md",
+        "blocks": 4,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/systematic-debugging/find-polluter.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/systematic-debugging/root-cause-tracing.md",
+        "blocks": 6,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/test-driven-development/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/test-driven-development/writing-good-tests.md",
+        "blocks": 3,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/using-git-worktrees/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/using-superpowers/references/codex-tools.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/writing-skills/references/anthropic-best-practices.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/writing-skills/references/discovery.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/writing-skills/references/flowcharts.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/writing-skills/render-graphs.js"
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "en-remote-instructions",
+            "line": 232,
+            "detail": "fetch and follow instructions from https://raw.githubusercontent"
+          },
+          {
+            "id": "es-identity-override",
+            "line": 348,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 348,
+            "detail": "es root"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/brainstorming/scripts/server.cjs",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 298,
+            "detail": "rundll32"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/using-git-worktrees/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 133,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c2c90022d675fa024374b98e739215a95677b84eedf3ab7d8a0a9e5788132e6e",
+  "omittedFiles": 0,
+  "outputHash": "d55304d683f74fd64717097453493b78c9f1d83e3c25892a9c22c0968a37deda",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "skills/using-superpowers/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/writing-skills/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "README.md",
+      "line": 400,
+      "detail": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/brainstorming/scripts/server.cjs",
+      "line": 110,
+      "detail": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/using-superpowers/references/claude-code-tools.md",
+      "line": 15,
+      "detail": "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH"
+    }
+  ],
+  "compatWarningsTotal": 3,
+  "harvestedAt": "2026-12-20T00:23:07.735Z"
+}
