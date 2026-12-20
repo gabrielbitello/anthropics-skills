@@ -397,6 +397,19 @@
       "icon": "https://github.com/BrainBlend-AI.png"
     },
     {
+      "name": "chrome-devtools-mcp",
+      "source": "./plugins/chromedevtools-chrome-devtools-mcp/chrome-devtools-mcp",
+      "version": "1.11.0",
+      "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer",
+      "category": "developer-tools",
+      "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp/tree/a878bcad39584337e055778353246820deafa7c0",
+      "author": {
+        "name": "ChromeDevTools",
+        "url": "https://github.com/ChromeDevTools"
+      },
+      "icon": "https://github.com/ChromeDevTools.png"
+    },
+    {
       "name": "deepeval",
       "source": "./plugins/confident-ai-deepeval/deepeval",
       "version": "1.0.0",
