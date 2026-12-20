@@ -1,0 +1,11 @@
+{
+  "name": "golang-pro",
+  "version": "0.1.0",
+  "description": "Use when building Go applications requiring concurrent programming, high-performance systems, microservices, or cloud-native architectures where idiomatic patterns, error handling excellence, and effi",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/02-language-specialists/golang-pro.md"
+}

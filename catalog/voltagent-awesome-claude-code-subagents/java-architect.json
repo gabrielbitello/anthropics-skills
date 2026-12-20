@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/java-architect",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "java-architect",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when designing enterprise Java architectures, migrating Spring Boot applications, or establishing microservices patterns for scalable cloud-native systems.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/02-language-specialists/java-architect.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/02-language-specialists/java-architect.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "8f4ee7ff47ec6fd6ac39d22f5570a99335fde21387cb6f336de028ce644a442e",
+  "omittedFiles": 0,
+  "outputHash": "9edc1136544fbd5c034753d41ece9ccdceff2021d6125a2f21b9ce5f5661b167",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/java-architect.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T01:53:10.431Z"
+}

@@ -64,8 +64,29 @@
     {
       "repo": "VoltAgent/awesome-claude-code-subagents",
       "kind": "agents",
-      "maxPlugins": 10,
-      "why": "A wiki of 182 specialist subagents: one plugin per agent, so installs are chosen individually. The wiki itself and its category bundles are never installable."
+      "include": [
+        "ui-designer",
+        "websocket-engineer",
+        "rust-engineer",
+        "golang-pro",
+        "java-architect",
+        "swift-expert",
+        "docker-expert",
+        "sre-engineer",
+        "ai-engineer",
+        "llm-architect",
+        "prompt-engineer",
+        "mlops-engineer",
+        "data-engineer",
+        "accessibility-tester",
+        "performance-engineer",
+        "penetration-tester",
+        "multi-agent-coordinator",
+        "workflow-orchestrator",
+        "research-analyst",
+        "project-idea-validator"
+      ],
+      "why": "A wiki of 182 specialist subagents: one plugin per agent, so installs are chosen individually. The wiki itself and its category bundles are never installable. The include list picks the niches the rest of the marketplace does not cover: languages without a specialist (Rust, Go, Java, Swift), Docker/SRE, the whole data-AI block, a11y/performance/offensive security, multi-agent orchestration, and research."
     },
     {
       "repo": "addyosmani/agent-skills",
@@ -96,6 +117,26 @@
       "kind": "marketplace",
       "maxPlugins": 1,
       "why": "Official Obsidian skills for note-taking and vault structure."
+    },
+    {
+      "repo": "adobe/skills",
+      "kind": "plugin",
+      "path": "plugins/creative-cloud/adobe-for-creativity",
+      "ref": "0f487c9b1b98d8e62dfc80ee4d28b29f5471261f",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "forcedotcom/sf-skills",
+      "kind": "plugin",
+      "path": "plugins/builder/agentforce-adlc",
+      "ref": "4bbae5c421e51b40e4169afa72c4496372a602a7",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
     }
   ],
   "blocked": {

@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/websocket-engineer",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "websocket-engineer",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Use this agent when implementing real-time bidirectional communication features using WebSockets, Socket.IO, or similar technologies at scale.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/01-core-development/websocket-engineer.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/websocket-engineer.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c0923cc03c97465ff017d5a4782952adcef177d4d6ddf0ab0cd7301107e6fc0e",
+  "omittedFiles": 0,
+  "outputHash": "99e5947d62afa06fac9a30640dda138c65ce2ab5653bf9488443018f91edeaa1",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/websocket-engineer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T01:53:09.555Z"
+}

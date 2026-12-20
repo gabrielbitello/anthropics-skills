@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/mlops-engineer",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "mlops-engineer",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when you need to design and implement ML infrastructure, set up CI/CD for machine learning models, establish model versioning systems, or optimize ML platforms for reliability and autom",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/05-data-ai/mlops-engineer.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai/mlops-engineer.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ab1916489c2bf4041e8f4058b6ee7dc595584427b938299017ebd5ca99884f04",
+  "omittedFiles": 0,
+  "outputHash": "24a06b8ffd316d5834db96c9b305ef5b79880217c5d4ce96f89185fdc4c30deb",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/mlops-engineer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T01:53:12.476Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/llm-architect",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "llm-architect",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use when designing LLM systems for production, implementing fine-tuning or RAG architectures, optimizing inference serving infrastructure, or managing multi-model deployments.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/05-data-ai/llm-architect.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai/llm-architect.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "7771fa10e82afbb56916b4c5d66fab936978371c043dbabf494714d7c42fc320",
+  "omittedFiles": 0,
+  "outputHash": "935be36d0ebdc0a2d59774d0d83ca0e9f3c531478a94c19a37ec374a8aea4488",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T01:53:11.864Z"
+}

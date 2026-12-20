@@ -1,0 +1,41 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/ai-engineer",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "ai-engineer",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when architecting, implementing, or optimizing end-to-end AI systems—from model selection and training pipelines to production deployment and monitoring.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/05-data-ai/ai-engineer.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai/ai-engineer.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f21ec4b144394ddcc5d5fb694055309915940a9266bd4a76258e77868fc5f5f7",
+  "omittedFiles": 0,
+  "outputHash": "4c7166c356506bc0abfb951d33a0fe120fd7eb6cd4d8405a9ba57ef6202f6b08",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T01:53:11.591Z"
+}

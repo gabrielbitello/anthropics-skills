@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/swift-expert",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "swift-expert",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Use this agent when building native iOS, macOS, or server-side Swift applications requiring advanced concurrency patterns, protocol-oriented architecture, and Swift-specific optimizations. Invoke for ",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/02-language-specialists/swift-expert.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/02-language-specialists/swift-expert.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d3ba0aa2a4f5b113e5e523ac3bc2d107607a7b9de2121c41bede326c5b8f2a5b",
+  "omittedFiles": 0,
+  "outputHash": "55e49733a3099004aa8abf434b05497be0f5a3a1c308b2d04c38a849a058d7d3",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/swift-expert.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T01:53:10.698Z"
+}

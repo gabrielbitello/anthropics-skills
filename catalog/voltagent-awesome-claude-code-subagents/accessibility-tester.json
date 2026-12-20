@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/accessibility-tester",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "accessibility-tester",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "legal",
+  "description": "Use this agent when you need comprehensive accessibility testing, WCAG compliance verification, or assessment of assistive technology support.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/04-quality-security/accessibility-tester.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/04-quality-security/accessibility-tester.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "9974938bab9a557ffa176a76c7c033d51a4c36039205f530a3fe778579773ad3",
+  "omittedFiles": 0,
+  "outputHash": "f67c720eea0f0aaf78b31def002bd15f8a5d03cf7e315e972351e4865cd8d1f0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/accessibility-tester.md",
+      "line": 5,
+      "detail": "model: haiku"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T01:53:13.018Z"
+}

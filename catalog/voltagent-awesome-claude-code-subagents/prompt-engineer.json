@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/prompt-engineer",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "prompt-engineer",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when you need to design, optimize, test, or evaluate prompts for large language models in production systems.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/05-data-ai/prompt-engineer.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai/prompt-engineer.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "55ba23ae73164ba00bbbbf657c0a193466f04f87d952add8faa3c8b4c255c884",
+  "omittedFiles": 0,
+  "outputHash": "1cd5b5c32872395422603198e3788f150d77d4db2a6ae8124c0bca904a0c168f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/prompt-engineer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T01:53:12.179Z"
+}

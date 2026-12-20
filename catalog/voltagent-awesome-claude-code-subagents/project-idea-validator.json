@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/project-idea-validator",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "project-idea-validator",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Use this agent when you need an idea pressure-tested with brutal honesty, competitor teardown, market validation, and clear go/no-go guidance before building.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/10-research-analysis/project-idea-validator.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/10-research-analysis/project-idea-validator.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4404b26bdfe04fc80777b2b0c9e74ee66fb7bc264617cbca72110f7d4f4f8ae0",
+  "omittedFiles": 0,
+  "outputHash": "421a5c927b8b7926ed78a752eceb9bf4d637ed3b2ecf754705fcb2701c35dfcb",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/project-idea-validator.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T01:53:14.604Z"
+}

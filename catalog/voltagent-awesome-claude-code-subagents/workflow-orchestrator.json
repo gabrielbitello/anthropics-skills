@@ -1,0 +1,41 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/workflow-orchestrator",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "workflow-orchestrator",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Use when you need to design workflow and state-machine definitions — states, transitions, error handling, and compensation/rollback logic — and write them as specs or config that other agents or a run",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/09-meta-orchestration/workflow-orchestrator.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/09-meta-orchestration/workflow-orchestrator.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4f74b756203c218b13718d0bc9dd8cd56bdbff40634f2b67363e9d9b33eb1327",
+  "omittedFiles": 0,
+  "outputHash": "d75d538d8f59b5dc7ca6b3c1b783db7c55219efacc7ecfad426cb7925774ae4f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T01:53:14.072Z"
+}

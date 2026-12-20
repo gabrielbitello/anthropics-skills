@@ -1,0 +1,11 @@
+{
+  "name": "docker-expert",
+  "version": "0.1.0",
+  "description": "Use this agent when you need to build, optimize, or secure Docker container images and orchestration for production environments.",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/03-infrastructure/docker-expert.md"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/multi-agent-coordinator",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "multi-agent-coordinator",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Use when you need to plan how multiple concurrent subagents should communicate, sequence their work, share state through files, and handle failures — written up as a coordination plan or convention in",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/09-meta-orchestration/multi-agent-coordinator.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/09-meta-orchestration/multi-agent-coordinator.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ca297fdaa864e936ceb1a6fbe17fc932e6b38ff164ffb802b7a5621957e0571b",
+  "omittedFiles": 0,
+  "outputHash": "8fb3803f2c4d1c288c9ae4e229a6e08e88c7ff11ff6b7142eb8a2d13dcee5697",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T01:53:13.786Z"
+}

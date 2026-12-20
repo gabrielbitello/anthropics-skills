@@ -1,0 +1,41 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/penetration-tester",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "penetration-tester",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when you need to conduct authorized security penetration tests to identify real vulnerabilities through active exploitation and validation. Use penetration-tester for offensive security",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/04-quality-security/penetration-tester.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/04-quality-security/penetration-tester.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fbd1d6df6ff6532ae552d95570b84ec0a1c78a89850db9147c783f321dfa6c4e",
+  "omittedFiles": 0,
+  "outputHash": "712481143ee11e1bd3356f1170bc6cd1ec4b91463623effca710103c55550b6a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T01:53:13.535Z"
+}

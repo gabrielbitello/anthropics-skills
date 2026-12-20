@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/docker-expert",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "docker-expert",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when you need to build, optimize, or secure Docker container images and orchestration for production environments.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/03-infrastructure/docker-expert.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/03-infrastructure/docker-expert.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "56ef16122c2ae268da0b9e5eebaaba17fb3729b7d910022286a7835676511737",
+  "omittedFiles": 0,
+  "outputHash": "abe91d4284c7faea6f71415858318d0141f31e423e62b4b2fee67b79dd2369ae",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/docker-expert.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T01:53:10.937Z"
+}

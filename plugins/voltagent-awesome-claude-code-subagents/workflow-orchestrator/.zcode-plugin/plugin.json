@@ -1,0 +1,11 @@
+{
+  "name": "workflow-orchestrator",
+  "version": "0.1.0",
+  "description": "Use when you need to design workflow and state-machine definitions — states, transitions, error handling, and compensation/rollback logic — and write them as specs or config that other agents or a run",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/09-meta-orchestration/workflow-orchestrator.md"
+}
