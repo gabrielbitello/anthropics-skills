@@ -370,23 +370,34 @@ test('a plugin a marketplace fetches by git URL is a lead; new producers come fi
       // a marketplace whose only plugin is of a kind the aggregator cannot harvest
       'none/empty': { LICENSE: MIT, '.claude-plugin/marketplace.json': marketplace([byUrl('none/empty', 'empty', '5'.repeat(40))]) },
       'acme/other': rootPlugin('other'), 'small/tool': rootPlugin('tool'), 'big/tool': rootPlugin('big-tool'), 'big/second': rootPlugin('second'),
+      'solo/dev': {
+        LICENSE: MIT, 'README.md': '# Skills',
+        'skills/alpha/SKILL.md': skill('alpha', 'How to write documentation'),
+        'skills/beta/SKILL.md': skill('beta', 'How to review documentation'),
+        'skills/gamma/SKILL.md': skill('gamma', 'How to test documentation'),
+      },
     }),
     // the most starred brings nothing; the next is a producer already in the marketplace;
-    // the two after it share one
+    // the two after it share one. A topic search adds one more producer, listed twice.
     stars: async (repo) => ({ 'none/empty': 5000, 'acme/other': 999, 'big/second': 100, 'big/tool': 50, 'small/tool': 1 })[repo],
+    searchRepositories: async () => [{ full_name: 'acme/mkt' }, { full_name: 'solo/dev' }, { full_name: 'solo/dev' }],
   };
-  const root = makeRoot({ sources: { sources: [{ repo: 'acme/mkt', kind: 'marketplace' }], discovery: { enabled: true, maxNewPerRun: 2, maxPluginsPerSource: 5 } } });
+  const root = makeRoot({ sources: { sources: [{ repo: 'acme/mkt', kind: 'marketplace' }], discovery: { enabled: true, topics: ['claude-code'], maxNewPerRun: 3, maxPluginsPerSource: 5 } } });
   cleanup(t, root);
 
   const report = await run(root, world);
+  // marketplace, topic, marketplace — and the place of the one that brought nothing
   assert.deepEqual(report.discoveredSources, [
+    { repo: 'solo/dev', kind: 'skills', via: 'topic:claude-code' },
     { repo: 'big/second', kind: 'plugin', via: 'acme/mkt' },
     { repo: 'small/tool', kind: 'plugin', via: 'acme/mkt' },
   ]);
-  assert.deepEqual(report.review.map((i) => [i.id, i.forced]), [['big-second/second', true], ['small-tool/tool', true]]);
+  assert.deepEqual(report.review.map((i) => [i.id, i.forced]).sort(), [
+    ['big-second/second', true], ['small-tool/tool', true], ['solo-dev/alpha', true], ['solo-dev/beta', true], ['solo-dev/gamma', true],
+  ]);
   assert.deepEqual(report.leads, [{ repo: 'none/empty', why: 'brings nothing: 1 × url' }]);
-  assert.deepEqual(readJson(join(root, 'sources.json')).sources.slice(1).map((s) => [s.repo, s.name, s.ref]), [
-    ['big/second', 'second', '4'.repeat(40)], ['small/tool', 'tool', '2'.repeat(40)],
+  assert.deepEqual(readJson(join(root, 'sources.json')).sources.slice(1).map((s) => [s.repo, s.kind, s.name ?? s.paths, s.ref ?? null]), [
+    ['solo/dev', 'skills', ['skills'], null], ['big/second', 'plugin', 'second', '4'.repeat(40)], ['small/tool', 'plugin', 'tool', '2'.repeat(40)],
   ]);
 });
 

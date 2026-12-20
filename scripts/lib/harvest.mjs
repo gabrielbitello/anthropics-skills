@@ -584,24 +584,37 @@ async function discover(ctx, trusted) {
   // The kinds of lead take turns, so none starves the others — and one a trusted marketplace
   // vouched for goes twice: the turns run marketplace, topic, marketplace, code.
   const vouched = [fromMarketplaces.filter((_, i) => i % 2 === 0), fromMarketplaces.filter((_, i) => i % 2 === 1)];
-  const leads = [];
-  for (let i = 0; i < Math.max(fromTopics.length, fromCode.length, vouched[0].length, vouched[1].length); i++) {
-    for (const feeder of [vouched[0], fromTopics, vouched[1], fromCode]) if (feeder[i]) leads.push(feeder[i]);
-  }
+  const interleave = (feeders) => {
+    const out = [];
+    for (let i = 0; i < Math.max(0, ...feeders.map((feeder) => feeder.length)); i++) {
+      for (const feeder of feeders) if (feeder[i]) out.push(feeder[i]);
+    }
+    return out;
+  };
+  const all = interleave([vouched[0], fromTopics, vouched[1], fromCode]);
 
   // A producer the marketplace already carries adds nothing new, and neither does a second
-  // repository of a new one. The first repository of each producer absent from the
-  // marketplace comes first, in the order above; the rest follow.
+  // repository of a new one. Each producer absent from the marketplace keeps one repository,
+  // and those take the turns first — taken before the turns are dealt, so the share of
+  // each kind holds as the marketplace grows. The rest follow.
   const ownerOf = (repo) => repo.split('/')[0].toLowerCase();
   const producers = new Set([...known].map(ownerOf));
-  const queue = [[], []];
-  for (const lead of leads) {
+  const usable = (lead) => {
     const repo = parseRepo(lead.repo);
-    if (!repo || known.has(repo) || blocked.has(repo)) continue;
-    const seen = producers.has(ownerOf(repo));
+    return repo && !known.has(repo) && !blocked.has(repo) ? repo : null;
+  };
+  const firstOfEach = (feeder) => feeder.filter((lead) => {
+    const repo = usable(lead);
+    if (!repo || producers.has(ownerOf(repo))) return false;
     producers.add(ownerOf(repo));
-    queue[seen ? 1 : 0].push({ lead, repo });
-  }
+    return true;
+  });
+  // The marketplace claims a producer before a search does: its lead carries a path and a pin.
+  const [first, second] = vouched.map(firstOfEach);
+  const [newTopics, newCode] = [fromTopics, fromCode].map(firstOfEach);
+  const fresh = new Set([...first, ...newTopics, ...second, ...newCode]);
+  const queue = [...interleave([first, newTopics, second, newCode]), ...all.filter((lead) => !fresh.has(lead) && usable(lead))]
+    .map((lead) => ({ lead, repo: parseRepo(lead.repo) }));
 
   const admitted = [];
   const refuse = (repo, why) => {
