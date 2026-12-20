@@ -1,0 +1,164 @@
+{
+  "id": "confident-ai-deepeval/deepeval",
+  "sourceId": "confident-ai-deepeval",
+  "name": "deepeval",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "developer-tools",
+  "description": "Skills for adding DeepEval evaluations, tracing, datasets, Confident AI reports, and iterative improvement loops to AI applications.",
+  "source": {
+    "repo": "confident-ai/deepeval",
+    "commit": "da9b2c969f8a15e8aa4ef67c372157ce060cd63e",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/confident-ai/deepeval/tree/da9b2c969f8a15e8aa4ef67c372157ce060cd63e",
+  "author": {
+    "name": "confident-ai",
+    "url": "https://github.com/confident-ai"
+  },
+  "components": {
+    "skills": 3,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 21,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/README.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval-otel/references/endpoint-and-exporter.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval-otel/references/span-attributes.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/deepeval-otel/templates/confident_otel_setup.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval-tracing/references/tracing.md",
+        "blocks": 8,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval/references/confident-ai.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval/references/datasets.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval/references/iteration-loop.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval/references/pytest-e2e-evals.md",
+        "blocks": 8,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval/references/synthetic-data.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deepeval/references/traced-evals.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/deepeval/templates/metrics.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/deepeval/templates/test_multi_turn_e2e.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/deepeval/templates/test_single_turn_no_tracing.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/deepeval/templates/test_single_turn_tracing.py"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "6666d2500d62d97f4a3677a43d28af033dcf0206e67b44d6725c20ae217e46a2",
+  "omittedFiles": 0,
+  "outputHash": "f11cf9b2896b1d8c1689585f4b105a18b0cf1d3087dac6c91d3b069852b6bdd9",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:45:50.397Z"
+}
