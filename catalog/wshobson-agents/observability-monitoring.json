@@ -1,0 +1,107 @@
+{
+  "id": "wshobson-agents/observability-monitoring",
+  "sourceId": "wshobson-agents",
+  "name": "observability-monitoring",
+  "version": "1.2.6",
+  "upstreamVersion": "1.2.6",
+  "category": "developer-tools",
+  "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/observability-monitoring",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/observability-monitoring",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 2,
+    "agents": 4,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/observability-monitoring/monitor-setup.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/observability-monitoring/slo-implement.md",
+        "blocks": 9,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/distributed-tracing/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/distributed-tracing/references/details.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "python",
+          "javascript",
+          "go"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/prometheus-configuration/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/prometheus-configuration/references/details.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "41b78f53d210c99163b471c5d13c3fc9a953c7ea068f53572519797a3d4d9b55",
+  "omittedFiles": 0,
+  "outputHash": "233539852e194d73532d1c1d48a838caa8c6eb86933fd282dfd7dfe8637499e1",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 2
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/network-engineer.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T00:22:54.202Z"
+}
