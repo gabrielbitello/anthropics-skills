@@ -1,0 +1,65 @@
+{
+  "id": "wshobson-agents/context-management",
+  "sourceId": "wshobson-agents",
+  "name": "context-management",
+  "version": "1.2.2",
+  "upstreamVersion": "1.2.2",
+  "category": "developer-tools",
+  "description": "Context persistence, restoration, and long-running conversation management",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/context-management",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/context-management",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 2,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/context-management/context-restore.md",
+        "blocks": 4,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/context-management/context-save.md",
+        "blocks": 2,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "8712eff527ff6dc5e5e6e7a477a4b1ff9d32d85048026aa352d19097faafba9d",
+  "omittedFiles": 0,
+  "outputHash": "afa640979ca85d2b6034e2da80a76caf6c7d7340d089fa76fa43d3390741dcc5",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 2
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T00:22:53.263Z"
+}
