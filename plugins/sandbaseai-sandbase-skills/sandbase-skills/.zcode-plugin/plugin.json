@@ -1,0 +1,11 @@
+{
+  "name": "sandbase-skills",
+  "version": "0.3.5",
+  "description": "245 Agent Skills for evidence-led research, social intelligence, marketing, media generation, software engineering, data science, and business workflows.",
+  "author": {
+    "name": "sandbaseai",
+    "url": "https://github.com/sandbaseai"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/sandbaseai/sandbase-skills/tree/13c75611335bf7ceddd1b1f9349dcaaa277ff1da"
+}
