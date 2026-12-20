@@ -1,0 +1,306 @@
+{
+  "id": "anthropics-claude-plugins-official/security-guidance",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "security-guidance",
+  "version": "2.0.27",
+  "upstreamVersion": "2.0.27",
+  "category": "developer-tools",
+  "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/security-guidance",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/security-guidance",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "hooks/_base.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/crypto_config_patterns.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/crypto_languages.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/crypto_patterns.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/diffstate.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/ensure_agent_sdk.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/extensibility.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/gitutil.py"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/key_scan.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/llm.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/patterns.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/reporesolve.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/review_api.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/security_reminder_hook.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/session_state.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/sg-python.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/workflow_patterns.py"
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/_base.py",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 71,
+            "detail": "os.chmod("
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/ensure_agent_sdk.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 65,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 1203,
+            "detail": "rustc"
+          },
+          {
+            "id": "exec-bit",
+            "line": 889,
+            "detail": "chmod(0o700"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/gitutil.py",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 637,
+            "detail": "os.chmod("
+          },
+          {
+            "id": "exec-bit",
+            "line": 704,
+            "detail": "os.chmod("
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/llm.py",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 1955,
+            "detail": "ld_preload"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "e705e692fbf6010f3a560eb88176b9ed91ebc3192b089e81cad88d361c84dbb1",
+  "omittedFiles": 0,
+  "outputHash": "f3e1a18ec74b637f8c52fb49c93cb38219f4877616e74633d87e04e96ddb5811",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "README.md",
+      "line": 44,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "README.md",
+      "line": 70,
+      "detail": "CLAUDE_CODE_USE_GATEWAY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "README.md",
+      "line": 73,
+      "detail": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "README.md",
+      "line": 162,
+      "detail": "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/_base.py",
+      "line": 243,
+      "detail": "CLAUDECODE"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/_base.py",
+      "line": 243,
+      "detail": "CLAUDE_CODE_ENTRYPOINT"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/diffstate.py",
+      "line": 98,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/diffstate.py",
+      "line": 115,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/diffstate.py",
+      "line": 141,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 122,
+      "detail": "CLAUDE_CODE_USE_GATEWAY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 130,
+      "detail": "CLAUDE_CODE_USE_GATEWAY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 145,
+      "detail": "CLAUDE_CODE_USE_GATEWAY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 172,
+      "detail": "CLAUDE_CODE_USE_BEDROCK"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 173,
+      "detail": "CLAUDE_CODE_USE_VERTEX"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 174,
+      "detail": "CLAUDE_CODE_USE_FOUNDRY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 175,
+      "detail": "CLAUDE_CODE_USE_MANTLE"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 176,
+      "detail": "CLAUDE_CODE_USE_ANTHROPIC_AWS"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 216,
+      "detail": "CLAUDE_CODE_USE_ANTHROPIC_GOOGLE_CLOUD"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 248,
+      "detail": "CLAUDE_CODE_SYSTEM_PROMPT"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "hooks/llm.py",
+      "line": 449,
+      "detail": "CLAUDE_CODE_REMOTE"
+    }
+  ],
+  "compatWarningsTotal": 43,
+  "harvestedAt": "2026-12-20T00:22:47.221Z"
+}
