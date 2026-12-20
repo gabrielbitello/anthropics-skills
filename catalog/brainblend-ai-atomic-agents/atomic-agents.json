@@ -1,0 +1,222 @@
+{
+  "id": "brainblend-ai-atomic-agents/atomic-agents",
+  "sourceId": "brainblend-ai-atomic-agents",
+  "name": "atomic-agents",
+  "version": "2.2.0",
+  "upstreamVersion": "2.2.0",
+  "category": "developer-tools",
+  "description": "Skills plus explorer and reviewer subagents for building, scaffolding, debugging, understanding, and auditing applications with the Atomic Agents Python framework. Progressive-disclosure references fo",
+  "source": {
+    "repo": "BrainBlend-AI/atomic-agents",
+    "commit": "33d2ec94f42d4a65393a336e35edf21ee5700303",
+    "path": "claude-plugin/atomic-agents",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/BrainBlend-AI/atomic-agents/tree/33d2ec94f42d4a65393a336e35edf21ee5700303/claude-plugin/atomic-agents",
+  "author": {
+    "name": "BrainBlend-AI",
+    "url": "https://github.com/BrainBlend-AI"
+  },
+  "components": {
+    "skills": 7,
+    "commands": 0,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/create-atomic-agent/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/create-atomic-context-provider/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/create-atomic-schema/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/create-atomic-tool/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/agents.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/context-providers.md",
+        "blocks": 9,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/hooks.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/memory.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/orchestration.md",
+        "blocks": 8,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/project-structure.md",
+        "blocks": 2,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/prompts.md",
+        "blocks": 2,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/providers.md",
+        "blocks": 7,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/schemas.md",
+        "blocks": 9,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/testing.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/framework/references/tools.md",
+        "blocks": 7,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/new-app/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c71c2844fe560807bc53d819ad22346f4a9e5588315e70c47506d84d4250c5aa",
+  "omittedFiles": 0,
+  "outputHash": "7065fd27bf23a4f26016963bfab53f25e10257e965680b9a8313a1aaf0939aa0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "skills/new-app/SKILL.md",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/atomic-explorer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/atomic-reviewer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/new-app/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/new-app/SKILL.md",
+      "detail": "argument-hint"
+    }
+  ],
+  "compatWarningsTotal": 4,
+  "harvestedAt": "2026-12-20T04:45:53.823Z"
+}
