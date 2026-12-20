@@ -1,0 +1,107 @@
+{
+  "id": "wshobson-agents/error-debugging",
+  "sourceId": "wshobson-agents",
+  "name": "error-debugging",
+  "version": "1.2.2",
+  "upstreamVersion": "1.2.2",
+  "category": "utilities",
+  "description": "Error analysis, trace debugging, and multi-agent problem diagnosis",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/error-debugging",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/error-debugging",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 3,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/error-debugging/error-analysis.md",
+        "blocks": 12,
+        "langs": [
+          "javascript",
+          "python",
+          "typescript",
+          "go"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/error-debugging/error-trace.md",
+        "blocks": 9,
+        "langs": [
+          "python",
+          "javascript",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/error-debugging/multi-agent-review.md",
+        "blocks": 10,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "agents/error-detective.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 3,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 3,
+            "detail": "es root"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "61e4e169ae871d9bd0baa9d08651b0b41351f40d44b2d6aaeeb0c7b7bcbfc8dc",
+  "omittedFiles": 0,
+  "outputHash": "3b9740afea1ed33c0a8ad17c98908b16945c4d08a55f5a93497718f0d06296be",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/debugger.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/error-detective.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T00:22:53.020Z"
+}
