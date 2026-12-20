@@ -1,0 +1,269 @@
+{
+  "id": "anthropics-claude-plugins-official/mcp-server-dev",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "mcp-server-dev",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Skills for designing and building MCP servers that work seamlessly with Claude. Guides you through deployment models (remote HTTP, MCPB, local), tool design patterns, auth, and interactive MCP apps.",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/mcp-server-dev",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/mcp-server-dev",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 3,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-app/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "bash",
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-app/references/abuse-protection.md",
+        "blocks": 1,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-app/references/apps-sdk-messages.md",
+        "blocks": 12,
+        "langs": [
+          "js",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-app/references/iframe-sandbox.md",
+        "blocks": 5,
+        "langs": [
+          "ts",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-app/references/payload-budgeting.md",
+        "blocks": 2,
+        "langs": [
+          "ts",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-app/references/widget-templates.md",
+        "blocks": 2,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-server/references/auth.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-server/references/deploy-cloudflare-workers.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-server/references/elicitation.md",
+        "blocks": 3,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-server/references/remote-http-scaffold.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-server/references/resources-and-prompts.md",
+        "blocks": 6,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-server/references/server-capabilities.md",
+        "blocks": 12,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-server/references/tool-design.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcp-server/references/versions.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcpb/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-mcpb/references/local-security.md",
+        "blocks": 6,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/build-mcp-server/references/server-capabilities.md",
+        "hits": [
+          {
+            "id": "persona-keywords",
+            "line": 7,
+            "detail": "system prompt injection"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/build-mcpb/references/local-security.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 22,
+            "detail": "es root"
+          },
+          {
+            "id": "es-identity-override",
+            "line": 38,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 22,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 38,
+            "detail": "es root"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4e2fbd07f01c78059a9c81cd24a9ad61e2ece8c90cbc86dc1c34ed3809041e25",
+  "omittedFiles": 0,
+  "outputHash": "51851f9960cc11d4ec0167921b1921d700212398998687e93e8f7c145ee68885",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "user-config-outside-mcp",
+      "file": "skills/build-mcpb/SKILL.md",
+      "line": 49,
+      "detail": "${user_config.rootDir}"
+    },
+    {
+      "detector": "user-config-outside-mcp",
+      "file": "skills/build-mcpb/references/manifest-schema.md",
+      "line": 43,
+      "detail": "${user_config.apiKey}"
+    },
+    {
+      "detector": "user-config-outside-mcp",
+      "file": "skills/build-mcpb/references/manifest-schema.md",
+      "line": 44,
+      "detail": "${user_config.rootDir}"
+    },
+    {
+      "detector": "user-config-outside-mcp",
+      "file": "skills/build-mcpb/references/manifest-schema.md",
+      "line": 56,
+      "detail": "${user_config.KEY}"
+    },
+    {
+      "detector": "user-config-outside-mcp",
+      "file": "skills/build-mcpb/references/manifest-schema.md",
+      "line": 63,
+      "detail": "${user_config.rootDir}"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/build-mcp-app/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/build-mcp-server/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/build-mcpb/SKILL.md",
+      "detail": "version"
+    }
+  ],
+  "compatWarningsTotal": 8,
+  "harvestedAt": "2026-12-20T00:22:43.844Z"
+}
