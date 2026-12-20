@@ -285,6 +285,18 @@
       }
     },
     {
+      "name": "pr-review-toolkit",
+      "source": "./plugins/anthropics-claude-plugins-official/pr-review-toolkit",
+      "version": "1.0.1",
+      "description": "Comprehensive PR review agents specializing in comments, tests, error handling, type design, code quality, and code simplification",
+      "category": "productivity",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/pr-review-toolkit",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
       "name": "pm-data-analytics",
       "source": "./plugins/phuryn-pm-skills/pm-data-analytics",
       "version": "2.3.0",
