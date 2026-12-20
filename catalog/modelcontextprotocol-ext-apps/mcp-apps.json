@@ -1,0 +1,77 @@
+{
+  "id": "modelcontextprotocol-ext-apps/mcp-apps",
+  "sourceId": "modelcontextprotocol-ext-apps",
+  "name": "mcp-apps",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0",
+  "category": "developer-tools",
+  "description": "Claude Code skill for building MCP Apps with interactive UIs",
+  "source": {
+    "repo": "modelcontextprotocol/ext-apps",
+    "commit": "6d9bdc7babf275b759225aa722cbf5510c4c6021",
+    "path": "plugins/mcp-apps",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/modelcontextprotocol/ext-apps/tree/6d9bdc7babf275b759225aa722cbf5510c4c6021/plugins/mcp-apps",
+  "author": {
+    "name": "modelcontextprotocol",
+    "url": "https://github.com/modelcontextprotocol"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/add-app-to-server/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/convert-web-app/SKILL.md",
+        "blocks": 17,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/create-mcp-app/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/migrate-oai-app/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "83aa9dc5d404b1f92399cee81b5d8dd994972a0b164a0bb1467194290527b350",
+  "omittedFiles": 0,
+  "outputHash": "2cbf20fab17d78798997efc4eaaff0a8597ab3966ea951b8d57620f32e3b1f1d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:46:24.982Z"
+}
