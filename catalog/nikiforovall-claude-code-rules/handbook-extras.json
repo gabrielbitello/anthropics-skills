@@ -1,0 +1,93 @@
+{
+  "id": "nikiforovall-claude-code-rules/handbook-extras",
+  "sourceId": "nikiforovall-claude-code-rules",
+  "name": "handbook-extras",
+  "version": "1.19.7",
+  "upstreamVersion": "1.19.7",
+  "category": "developer-tools",
+  "description": "Extended features and experimental tools for Claude Code Handbook",
+  "source": {
+    "repo": "NikiforovAll/claude-code-rules",
+    "commit": "a680d8fee4b815aecc2582fb854a3212fcffc977",
+    "path": "plugins/handbook-extras",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/handbook-extras",
+  "author": {
+    "name": "NikiforovAll",
+    "url": "https://github.com/NikiforovAll"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 7,
+    "agents": 4,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/handbook-extras/commit.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ef496cd5634796b5a0b3bdb286e36c00e51d3df7d93a8e624b477b16ba5df029",
+  "omittedFiles": 0,
+  "outputHash": "0605c4dff1f254aa7a1a94b7c65929d8a725d8f6801d1a7d1e8573c60f52a0bc",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 7
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/codebase-analyzer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/reflect.md",
+      "line": 30,
+      "detail": ".claude/reflections"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/reflect.md",
+      "line": 36,
+      "detail": ".claude/reflections"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "agents/backend-architect.md",
+      "detail": "category"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "agents/system-architect.md",
+      "detail": "category"
+    }
+  ],
+  "compatWarningsTotal": 5,
+  "harvestedAt": "2026-12-20T04:46:27.051Z"
+}
