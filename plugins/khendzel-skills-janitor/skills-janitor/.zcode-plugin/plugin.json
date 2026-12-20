@@ -1,0 +1,11 @@
+{
+  "name": "skills-janitor",
+  "version": "0.1.0",
+  "description": "6 skill hygiene tools: health report, auto-fix + prune, value (honest token split + usage), security scan (prompt injection + malicious patterns), discover (search + precheck), swipe (interactive tria",
+  "author": {
+    "name": "khendzel",
+    "url": "https://github.com/khendzel"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/khendzel/skills-janitor/tree/4b42f391fd537b791d1c09c7825be0bc641fd41c"
+}

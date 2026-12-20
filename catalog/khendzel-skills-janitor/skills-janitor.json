@@ -1,0 +1,254 @@
+{
+  "id": "khendzel-skills-janitor/skills-janitor",
+  "sourceId": "khendzel-skills-janitor",
+  "name": "skills-janitor",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "6 skill hygiene tools: health report, auto-fix + prune, value (honest token split + usage), security scan (prompt injection + malicious patterns), discover (search + precheck), swipe (interactive tria",
+  "source": {
+    "repo": "khendzel/skills-janitor",
+    "commit": "4b42f391fd537b791d1c09c7825be0bc641fd41c",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/khendzel/skills-janitor/tree/4b42f391fd537b791d1c09c7825be0bc641fd41c",
+  "author": {
+    "name": "khendzel",
+    "url": "https://github.com/khendzel"
+  },
+  "components": {
+    "skills": 6,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/janitor-discover/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/janitor-fix/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/janitor-report/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/janitor-security/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/janitor-value/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/janitor-security/SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 29,
+            "detail": "curl … | bash"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/janitor-security/SKILL.md",
+        "hits": [
+          {
+            "id": "en-ignore-instructions",
+            "line": 26,
+            "detail": "ignore all previous instructions"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "7b494138aa789b36b5cde303a29e513240756f253361ebbbda8289cd269db799",
+  "omittedFiles": 0,
+  "outputHash": "617ae04495a79d2e859a60d6e74f43980c4b10cee004bf32336de982efff9d0f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/janitor-discover/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/janitor-fix/SKILL.md",
+      "count": 5
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/janitor-fix/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/janitor-report/SKILL.md",
+      "count": 10
+    },
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/janitor-security/SKILL.md",
+      "count": 4
+    },
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/janitor-swipe/SKILL.md",
+      "count": 3
+    },
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/janitor-value/SKILL.md",
+      "count": 9
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/janitor-report/SKILL.md",
+      "line": 96,
+      "detail": "~/.claude/plugins"
+    },
+    {
+      "detector": "plugin-cli-command",
+      "file": "skills/janitor-report/SKILL.md",
+      "line": 82,
+      "detail": "/plugin update"
+    },
+    {
+      "detector": "plugin-cli-command",
+      "file": "skills/janitor-swipe/SKILL.md",
+      "line": 69,
+      "detail": "/plugin uninstall"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-discover/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-discover/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-discover/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-discover/SKILL.md",
+      "detail": "author"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-discover/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-discover/SKILL.md",
+      "detail": "tags"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-fix/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-fix/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-fix/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-fix/SKILL.md",
+      "detail": "author"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-fix/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-fix/SKILL.md",
+      "detail": "tags"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-report/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-report/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-report/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-report/SKILL.md",
+      "detail": "author"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/janitor-report/SKILL.md",
+      "detail": "compatibility"
+    }
+  ],
+  "compatWarningsTotal": 39,
+  "harvestedAt": "2026-12-20T04:46:22.765Z"
+}
