@@ -1,0 +1,206 @@
+{
+  "id": "wonderwhy-er-desktopcommandermcp/desktop-commander",
+  "sourceId": "wonderwhy-er-desktopcommandermcp",
+  "name": "desktop-commander",
+  "version": "0.2.0",
+  "upstreamVersion": "0.2.0",
+  "category": "productivity",
+  "description": "MCP server for terminal commands, process management, and file operations across text files, code, PDF, DOCX, Excel, images, and structured data",
+  "source": {
+    "repo": "wonderwhy-er/DesktopCommanderMCP",
+    "commit": "75048278f4866f0d8bde26f6f9aa3b8d39dca870",
+    "path": "plugins/claude",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/wonderwhy-er/DesktopCommanderMCP/tree/75048278f4866f0d8bde26f6f9aa3b8d39dca870/plugins/claude",
+  "author": {
+    "name": "wonderwhy-er",
+    "url": "https://github.com/wonderwhy-er"
+  },
+  "components": {
+    "skills": 6,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".claude-plugin/plugin.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ai-tools-setup/references/hermes.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "powershell"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ai-tools-setup/references/openclaw.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/computer-health-check/references/linux.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/computer-health-check/references/macos.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/computer-health-check/references/windows.md",
+        "blocks": 2,
+        "langs": [
+          "powershell"
+        ]
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/ai-tools-setup/references/hermes.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 26,
+            "detail": "curl -fssl https://hermes-agent.nousresearch.com/install.sh | bash"
+          },
+          {
+            "id": "pipe-to-shell",
+            "line": 31,
+            "detail": "iex (irm"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/terminal/SKILL.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 184,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/terminal/SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 112,
+            "detail": "curl ... | sh"
+          },
+          {
+            "id": "pipe-to-shell",
+            "line": 166,
+            "detail": "curl ... | sh"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".claude-plugin/plugin.json",
+        "server": "desktop-commander",
+        "command": "npx"
+      }
+    ]
+  },
+  "rawHash": "a12ade419a5e683c7c3f63cf710f87462a6cc178ab1902acc77e4573c3b99d23",
+  "omittedFiles": 0,
+  "outputHash": "70754fafb1919cb91ef3607529a74670a373f0155c092b724cb70f1f1593e90a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/ai-tools-setup/SKILL.md",
+      "line": 64,
+      "detail": ".claude/mcp.json"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ai-tools-setup/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ai-tools-setup/SKILL.md",
+      "detail": "audience"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/computer-health-check/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/computer-health-check/SKILL.md",
+      "detail": "audience"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/desktop-commander-overview/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/desktop-commander-overview/SKILL.md",
+      "detail": "audience"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/knowledge-base/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/knowledge-base/SKILL.md",
+      "detail": "audience"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/obsidian-vault/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/obsidian-vault/SKILL.md",
+      "detail": "audience"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/terminal/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/terminal/SKILL.md",
+      "detail": "audience"
+    }
+  ],
+  "compatWarningsTotal": 13,
+  "harvestedAt": "2026-12-20T04:45:52.331Z"
+}
