@@ -535,6 +535,18 @@
         "name": "VoltAgent",
         "url": "https://github.com/VoltAgent"
       }
+    },
+    {
+      "name": "documentation-standards",
+      "source": "./plugins/wshobson-agents/documentation-standards",
+      "version": "1.1.0",
+      "description": "HADS (Human-AI Document Standard) — semantic tagging convention for docs that work for both humans and AI models — plus the grounded-vault pattern for provenance-linked, drift-checked knowledge stores",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/documentation-standards",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
     }
   ]
 }
