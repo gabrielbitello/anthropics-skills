@@ -488,6 +488,19 @@
       "icon": "https://github.com/exa-labs.png"
     },
     {
+      "name": "expo",
+      "source": "./plugins/expo-skills/expo",
+      "version": "1.13.9",
+      "description": "Official Expo skills for building, deploying, upgrading, and debugging Expo apps",
+      "category": "other",
+      "homepage": "https://github.com/expo/skills/tree/d4f484024fec15196bfd3c272e953e3f983972cf/plugins/expo",
+      "author": {
+        "name": "expo",
+        "url": "https://github.com/expo"
+      },
+      "icon": "https://github.com/expo.png"
+    },
+    {
       "name": "modern-web-guidance",
       "source": "./plugins/googlechrome-modern-web-guidance/modern-web-guidance",
       "version": "1.0.3",
