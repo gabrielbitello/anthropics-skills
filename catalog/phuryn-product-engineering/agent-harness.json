@@ -1,0 +1,208 @@
+{
+  "id": "phuryn-product-engineering/agent-harness",
+  "sourceId": "phuryn-product-engineering",
+  "name": "agent-harness",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Make your own agent setup reliable: instruction files that are met at the moment they apply, rules held by hooks instead of prose, status that survives context compaction, the handover the next sessio",
+  "source": {
+    "repo": "phuryn/product-engineering",
+    "commit": "1484dda9c0316d109096477793c0d376b2baa6e4",
+    "path": "agent-harness",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/agent-harness",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 6,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agent-instructions/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agent-instructions/references/maintenance.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agent-instructions/references/working-rules.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/agent-instructions/scripts/check_budgets.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agent-instructions/scripts/check_reachable.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flight-deck/references/owner-page.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/guardrail-hooks/scripts/block_wrong_identity.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/guardrail-hooks/scripts/guard_one_way_doors.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/guardrail-hooks/scripts/test_hooks.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/windows-agent-shell/scripts/check_text.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/windows-agent-shell/scripts/probe_argv.py"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f251badeca3085a97e2a9b7f6c40761a80a6b88888f819ddf32ff0f2725825ce",
+  "omittedFiles": 0,
+  "outputHash": "202affe661819074c6cd8976ac4eb2f9ce998947b82e4e48c204a99b8848206a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "skills/agent-instructions/SKILL.md",
+      "count": 7
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/agent-instructions/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-local-instructions",
+      "file": "skills/agent-instructions/SKILL.md",
+      "line": 54,
+      "detail": "CLAUDE.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/guardrail-hooks/SKILL.md",
+      "line": 57,
+      "detail": ".claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/guardrail-hooks/SKILL.md",
+      "line": 57,
+      "detail": "~/.claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/guardrail-hooks/SKILL.md",
+      "line": 58,
+      "detail": ".claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/guardrail-hooks/SKILL.md",
+      "line": 58,
+      "detail": "~/.claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/guardrail-hooks/SKILL.md",
+      "line": 69,
+      "detail": ".claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/guardrail-hooks/SKILL.md",
+      "line": 71,
+      "detail": ".claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/guardrail-hooks/SKILL.md",
+      "line": 79,
+      "detail": "~/.claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/guardrail-hooks/SKILL.md",
+      "line": 102,
+      "detail": ".claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/guardrail-hooks/SKILL.md",
+      "line": 102,
+      "detail": "~/.claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/windows-agent-shell/SKILL.md",
+      "line": 57,
+      "detail": ".claude/settings"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/handover/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/handover/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/retro/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/retro/SKILL.md",
+      "detail": "disable-model-invocation"
+    }
+  ],
+  "compatWarningsTotal": 15,
+  "harvestedAt": "2026-12-20T02:54:05.707Z"
+}
