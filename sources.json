@@ -142,6 +142,33 @@
       "maxPlugins": 5,
       "discovered": true,
       "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "phuryn/product-engineering",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "Airtable/skills",
+      "kind": "plugin",
+      "path": "plugins/airtable",
+      "name": "airtable",
+      "ref": "812ee67f1fd3d76fb45ff8df40afaa0448602ba8",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "pegasi-ai/reins",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
     }
   ],
   "blocked": {
