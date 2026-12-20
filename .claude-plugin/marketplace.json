@@ -449,6 +449,19 @@
       "icon": "https://github.com/dvdsgl.png"
     },
     {
+      "name": "dxos",
+      "source": "./plugins/dxos-dxos/dxos",
+      "version": "0.3.0",
+      "description": "Durable, resumable project and task tracking for coding agents: a committed registry of work-streams plus a TASKS.md ledger per project, driven by one /dxos:project command. Bundles the DXOS Composer ",
+      "category": "other",
+      "homepage": "https://github.com/dxos/dxos/tree/246477196e1b4a065955119070b1abb51e0a927f/tools/claude/plugins/dxos",
+      "author": {
+        "name": "dxos",
+        "url": "https://github.com/dxos"
+      },
+      "icon": "https://github.com/dxos.png"
+    },
+    {
       "name": "exa",
       "source": "./plugins/exa-labs-exa-mcp-server/exa",
       "version": "3.4.1",
@@ -720,6 +733,19 @@
         "url": "https://github.com/phuryn"
       },
       "icon": "https://github.com/phuryn.png"
+    },
+    {
+      "name": "sandbase-skills",
+      "source": "./plugins/sandbaseai-sandbase-skills/sandbase-skills",
+      "version": "0.3.5",
+      "description": "245 Agent Skills for evidence-led research, social intelligence, marketing, media generation, software engineering, data science, and business workflows.",
+      "category": "productivity",
+      "homepage": "https://github.com/sandbaseai/sandbase-skills/tree/13c75611335bf7ceddd1b1f9349dcaaa277ff1da",
+      "author": {
+        "name": "sandbaseai",
+        "url": "https://github.com/sandbaseai"
+      },
+      "icon": "https://github.com/sandbaseai.png"
     },
     {
       "name": "supabase",
