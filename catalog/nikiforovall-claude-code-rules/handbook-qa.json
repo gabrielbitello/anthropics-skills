@@ -1,0 +1,60 @@
+{
+  "id": "nikiforovall-claude-code-rules/handbook-qa",
+  "sourceId": "nikiforovall-claude-code-rules",
+  "name": "handbook-qa",
+  "version": "1.19.5",
+  "upstreamVersion": "1.19.5",
+  "category": "developer-tools",
+  "description": "Browser automation and QA testing tools with Playwright MCP integration",
+  "source": {
+    "repo": "NikiforovAll/claude-code-rules",
+    "commit": "a680d8fee4b815aecc2582fb854a3212fcffc977",
+    "path": "plugins/handbook-qa",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/handbook-qa",
+  "author": {
+    "name": "NikiforovAll",
+    "url": "https://github.com/NikiforovAll"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "playwright",
+        "command": "npx"
+      }
+    ]
+  },
+  "rawHash": "0e19d5c5dfcc82cece61e56d413509a45091b843e4651b91797a7a6a64331065",
+  "omittedFiles": 0,
+  "outputHash": "8cbdb885299827fc2ab2633aabeb6ad455cdb131b6e8436684d01e256ad820a2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:46:27.267Z"
+}
