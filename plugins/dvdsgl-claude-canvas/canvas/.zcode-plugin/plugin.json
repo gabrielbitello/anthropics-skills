@@ -1,0 +1,11 @@
+{
+  "name": "canvas",
+  "version": "0.1.0",
+  "description": "Spawn and control interactive terminal displays (calendars, documents, flights) with real-time IPC communication",
+  "author": {
+    "name": "dvdsgl",
+    "url": "https://github.com/dvdsgl"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/dvdsgl/claude-canvas/tree/2a88ac56bc38e5ab37c5619952686f757935ab80/canvas"
+}

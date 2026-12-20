@@ -1,0 +1,274 @@
+{
+  "id": "dvdsgl-claude-canvas/canvas",
+  "sourceId": "dvdsgl-claude-canvas",
+  "name": "canvas",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0",
+  "category": "productivity",
+  "description": "Spawn and control interactive terminal displays (calendars, documents, flights) with real-time IPC communication",
+  "source": {
+    "repo": "dvdsgl/claude-canvas",
+    "commit": "2a88ac56bc38e5ab37c5619952686f757935ab80",
+    "path": "canvas",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/dvdsgl/claude-canvas/tree/2a88ac56bc38e5ab37c5619952686f757935ab80/canvas",
+  "author": {
+    "name": "dvdsgl",
+    "url": "https://github.com/dvdsgl"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 1,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "CLAUDE.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/canvas.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "run-canvas.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/calendar/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/canvas/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/document/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flight/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "src/api/canvas-api.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/api/index.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/calendar.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/calendar/hooks/index.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/calendar/hooks/use-ipc-server.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/calendar/hooks/use-ipc.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/calendar/hooks/use-mouse.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/calendar/scenarios/meeting-picker-view.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/calendar/types.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/document.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/document/components/email-header.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/document/components/markdown-renderer.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/document/components/raw-markdown-renderer.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/document/hooks/index.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/document/hooks/use-text-selection.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/document/types.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/components/cyberpunk-header.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/components/flight-card.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/components/flight-info.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/components/flight-list.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/components/flight-tabs.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/components/route-display.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/components/seat-row.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/components/seatmap-panel.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/components/status-bar.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/flight/types.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/canvases/index.tsx"
+      },
+      {
+        "kind": "script",
+        "path": "src/cli.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/ipc/client.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/ipc/index.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/ipc/server.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/ipc/types.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/scenarios/calendar/display.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/scenarios/calendar/meeting-picker.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/scenarios/document/display.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/scenarios/document/edit.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/scenarios/document/email-preview.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/scenarios/index.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/scenarios/registry.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/scenarios/types.ts"
+      },
+      {
+        "kind": "script",
+        "path": "src/terminal.ts"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "dbcff9d416a0aad1a0b80e4d7201511bc249f54a32ffdbdbcebfab8cc0942399",
+  "omittedFiles": 0,
+  "outputHash": "37988537f713f4228f6a60f33b1b841e0257cee5d5fe2260dd72e344e35c19b5",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T03:31:17.775Z"
+}
