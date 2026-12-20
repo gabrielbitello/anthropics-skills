@@ -1,0 +1,56 @@
+{
+  "id": "phuryn-pm-skills/pm-execution",
+  "sourceId": "phuryn-pm-skills",
+  "name": "pm-execution",
+  "version": "2.3.0",
+  "upstreamVersion": "2.3.0",
+  "category": "productivity",
+  "description": "Execution and product management skills: PRDs, OKRs, roadmaps, sprints, pre-mortems, stakeholder maps, user stories, prioritization frameworks, live Q&A and polls, and more.",
+  "source": {
+    "repo": "phuryn/pm-skills",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "path": "pm-execution",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 18,
+    "commands": 11,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/dummy-dataset/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ddb81ef9acfde4b143f58d869e3d1e023ed088a98bcfd8298e9a75ac2e46a34a",
+  "omittedFiles": 0,
+  "outputHash": "7fdae445961312808cb3ac8e811f08e5de9d1b86d0f055ca9d5191082eb227cd",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 11
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T00:23:10.804Z"
+}
