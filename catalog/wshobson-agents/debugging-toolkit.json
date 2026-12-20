@@ -1,0 +1,75 @@
+{
+  "id": "wshobson-agents/debugging-toolkit",
+  "sourceId": "wshobson-agents",
+  "name": "debugging-toolkit",
+  "version": "1.2.2",
+  "upstreamVersion": "1.2.2",
+  "category": "developer-tools",
+  "description": "Interactive debugging, developer experience optimization, and smart debugging workflows",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/debugging-toolkit",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/debugging-toolkit",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 1,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/debugging-toolkit/smart-debug.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c6b546bf289b2f0f6db4de93c342ae54d614b3424ed7d471333d9b774b759dd9",
+  "omittedFiles": 0,
+  "outputHash": "831b3c4e22d7c1f0fa02fe5b2f3819e6f1738dbaae9ea62d1da8b4a1d0582b31",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/debugger.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/dx-optimizer.md",
+      "line": 49,
+      "detail": ".claude/commands"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/dx-optimizer.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 3,
+  "harvestedAt": "2026-12-20T00:22:50.345Z"
+}
