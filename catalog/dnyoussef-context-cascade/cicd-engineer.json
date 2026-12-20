@@ -1,0 +1,55 @@
+{
+  "id": "dnyoussef-context-cascade/cicd-engineer",
+  "sourceId": "dnyoussef-context-cascade",
+  "name": "cicd-engineer",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use for improving CI/CD pipelines, automation, and release hygiene.",
+  "source": {
+    "repo": "DNYoussef/context-cascade",
+    "commit": "8c12bb178f0aab4a9c52b8645d3972e6de5e659b",
+    "path": "agents/cicd-engineer.md",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/DNYoussef/context-cascade/tree/8c12bb178f0aab4a9c52b8645d3972e6de5e659b/agents/cicd-engineer.md",
+  "author": {
+    "name": "DNYoussef",
+    "url": "https://github.com/DNYoussef"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "e04ec4c29ad6e534de539ac261bbc106c167eddbcdfde9783f9f0a34c041ab48",
+  "omittedFiles": 0,
+  "outputHash": "2e667fcf4dbf99ab2d27b478b8d867f5e2631b7809905fdb85efb0f1ff863639",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/cicd-engineer.md",
+      "line": 19,
+      "detail": ".claude/library"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/cicd-engineer.md",
+      "line": 20,
+      "detail": ".claude/docs"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T04:47:46.731Z"
+}
