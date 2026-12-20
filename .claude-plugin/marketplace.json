@@ -405,6 +405,18 @@
       }
     },
     {
+      "name": "reins",
+      "source": "./plugins/pegasi-ai-reins/reins",
+      "version": "0.0.13",
+      "description": "Deterministic policy enforcement, OWASP ASI10 scanning, and audit trails for Claude Code and MCP-compatible agents.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/pegasi-ai/reins/tree/4bd8a7f6f9261487628b3da80581b4107dbf3a97/plugin",
+      "author": {
+        "name": "pegasi-ai",
+        "url": "https://github.com/pegasi-ai"
+      }
+    },
+    {
       "name": "pm-ai-shipping",
       "source": "./plugins/phuryn-pm-skills/pm-ai-shipping",
       "version": "2.3.0",
