@@ -561,6 +561,18 @@
       }
     },
     {
+      "name": "cicd-automation",
+      "source": "./plugins/wshobson-agents/cicd-automation",
+      "version": "1.2.4",
+      "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/cicd-automation",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
       "name": "code-refactoring",
       "source": "./plugins/wshobson-agents/code-refactoring",
       "version": "1.2.2",
@@ -651,6 +663,30 @@
       "description": "Production incident management, triage workflows, and automated incident resolution",
       "category": "developer-tools",
       "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/incident-response",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "kubernetes-operations",
+      "source": "./plugins/wshobson-agents/kubernetes-operations",
+      "version": "1.2.4",
+      "description": "Kubernetes manifest generation, networking configuration, security policies, observability setup, GitOps workflows, and auto-scaling",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/kubernetes-operations",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "observability-monitoring",
+      "source": "./plugins/wshobson-agents/observability-monitoring",
+      "version": "1.2.6",
+      "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/observability-monitoring",
       "author": {
         "name": "wshobson",
         "url": "https://github.com/wshobson"
