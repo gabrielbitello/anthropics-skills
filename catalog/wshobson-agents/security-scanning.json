@@ -1,0 +1,142 @@
+{
+  "id": "wshobson-agents/security-scanning",
+  "sourceId": "wshobson-agents",
+  "name": "security-scanning",
+  "version": "1.3.3",
+  "upstreamVersion": "1.3.3",
+  "category": "developer-tools",
+  "description": "SAST analysis, dependency vulnerability scanning, OWASP Top 10 compliance, container security scanning, and automated security hardening",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/security-scanning",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/security-scanning",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 5,
+    "commands": 3,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/security-scanning/security-dependencies.md",
+        "blocks": 6,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/security-scanning/security-sast.md",
+        "blocks": 14,
+        "langs": [
+          "bash",
+          "python",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/attack-tree-construction/references/details.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/sast-configuration/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/security-requirement-extraction/references/details.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/stride-analysis-patterns/references/details.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/threat-mitigation-mapping/references/details.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "commands/security-scanning/security-dependencies.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 351,
+            "detail": "go install"
+          },
+          {
+            "id": "build-native",
+            "line": 510,
+            "detail": "go install"
+          },
+          {
+            "id": "build-native",
+            "line": 513,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a263d285b0071f7ae8cfe20a50b3bd9bed926bcac10f2206f6cefb4a550657cd",
+  "omittedFiles": 0,
+  "outputHash": "56cffc6187e13e17aa242ab79af985683e1fb172b65c0b95601212928d0f3445",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/security-auditor.md",
+      "line": 4,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/threat-modeling-expert.md",
+      "line": 4,
+      "detail": "model: opus"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T00:22:56.254Z"
+}
