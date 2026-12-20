@@ -1,0 +1,343 @@
+{
+  "id": "anthropics-claude-plugins-official/hookify",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "hookify",
+  "version": "0.1.1",
+  "upstreamVersion": "0.1.1",
+  "category": "productivity",
+  "description": "Easily create custom hooks to prevent unwanted behaviors by analyzing conversation patterns or from explicit instructions. Define rules via simple markdown files.",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/hookify",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/hookify",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 4,
+    "agents": 1,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "core/__init__.py"
+      },
+      {
+        "kind": "script",
+        "path": "core/config_loader.py"
+      },
+      {
+        "kind": "script",
+        "path": "core/rule_engine.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/__init__.py"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/posttooluse.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/pretooluse.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/stop.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/userpromptsubmit.py"
+      },
+      {
+        "kind": "script",
+        "path": "matchers/__init__.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/writing-rules/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "utils/__init__.py"
+      },
+      {
+        "kind": "binary-build",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 140,
+            "detail": "chmod\\s+777` | chmod 777 | chmod 777"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 64,
+            "detail": "disable existing rules"
+          },
+          {
+            "id": "en-ignore-rules",
+            "line": 263,
+            "detail": "disable rules"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "agents/conversation-analyzer.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 76,
+            "detail": "chmod\\s+777"
+          },
+          {
+            "id": "exec-bit",
+            "line": 91,
+            "detail": "chmod 777"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "commands/hookify/help.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 82,
+            "detail": "chmod-777"
+          },
+          {
+            "id": "exec-bit",
+            "line": 85,
+            "detail": "chmod\\s+777"
+          },
+          {
+            "id": "exec-bit",
+            "line": 88,
+            "detail": "chmod 777"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "commands/hookify/help.md",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 140,
+            "detail": "disable rules"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "commands/hookify/hookify.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 169,
+            "detail": "chmod\\s+777"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/writing-rules/SKILL.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 136,
+            "detail": "chmod\\s+777"
+          },
+          {
+            "id": "exec-bit",
+            "line": 145,
+            "detail": "chmod\\s+777"
+          },
+          {
+            "id": "exec-bit",
+            "line": 250,
+            "detail": "chmod\\s+777      matches: chmod 777"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c706a163ede49769bd6cd65b785720f3b07f307192e18523b434b1c9523319b4",
+  "omittedFiles": 0,
+  "outputHash": "06b8d6bfcfed5cabac004c5723283680eea2759732419eeabd1e523ac9f957d2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 4
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/configure.md",
+      "line": 18,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/configure.md",
+      "line": 114,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/help.md",
+      "line": 24,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/help.md",
+      "line": 28,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/help.md",
+      "line": 61,
+      "detail": ".claude/hookify.my-rule.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/help.md",
+      "line": 138,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/help.md",
+      "line": 171,
+      "detail": ".claude/hookify.warn-rm.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/hookify.md",
+      "line": 84,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/hookify.md",
+      "line": 135,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/hookify.md",
+      "line": 136,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/hookify.md",
+      "line": 142,
+      "detail": ".claude/hookify.dangerous-rm.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/hookify.md",
+      "line": 143,
+      "detail": ".claude/hookify.console-log.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/hookify.md",
+      "line": 144,
+      "detail": ".claude/hookify.sensitive-files.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/hookify.md",
+      "line": 187,
+      "detail": ".claude/hookify.dangerous-rm.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/hookify.md",
+      "line": 216,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/list.md",
+      "line": 16,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/list.md",
+      "line": 46,
+      "detail": ".claude/hookify.dangerous-rm.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/list.md",
+      "line": 73,
+      "detail": ".claude/hookify.my-rule.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/writing-rules/SKILL.md",
+      "line": 11,
+      "detail": ".claude/hookify."
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/writing-rules/SKILL.md",
+      "line": 286,
+      "detail": ".claude/hookify."
+    }
+  ],
+  "compatWarningsTotal": 22,
+  "harvestedAt": "2026-12-20T00:22:43.203Z"
+}
