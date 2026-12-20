@@ -1,0 +1,70 @@
+{
+  "id": "wshobson-agents/unit-testing",
+  "sourceId": "wshobson-agents",
+  "name": "unit-testing",
+  "version": "1.2.2",
+  "upstreamVersion": "1.2.2",
+  "category": "developer-tools",
+  "description": "Unit and integration test automation for Python and JavaScript with debugging support",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/unit-testing",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/unit-testing",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 1,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/unit-testing/test-generate.md",
+        "blocks": 6,
+        "langs": [
+          "python",
+          "typescript"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c6ab4830dfd9757c4e5b8c008bbce79dd1fdb6f02d58d258204ad62f5fb21057",
+  "omittedFiles": 0,
+  "outputHash": "daf00ce542ce11a328b0fc2986a75f73f151919b6c1a8c040fe8cab5d188165c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/debugger.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/test-automator.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T00:22:52.199Z"
+}
