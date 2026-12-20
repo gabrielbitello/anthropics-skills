@@ -501,6 +501,30 @@
       }
     },
     {
+      "name": "accessibility-tester",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/accessibility-tester",
+      "version": "0.1.0",
+      "description": "Use this agent when you need comprehensive accessibility testing, WCAG compliance verification, or assessment of assistive technology support.",
+      "category": "legal",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/04-quality-security/accessibility-tester.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "ai-engineer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/ai-engineer",
+      "version": "0.1.0",
+      "description": "Use this agent when architecting, implementing, or optimizing end-to-end AI systems—from model selection and training pipelines to production deployment and monitoring.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai/ai-engineer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
       "name": "api-designer",
       "source": "./plugins/voltagent-awesome-claude-code-subagents/api-designer",
       "version": "0.1.1",
@@ -537,12 +561,36 @@
       }
     },
     {
+      "name": "data-engineer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/data-engineer",
+      "version": "0.1.0",
+      "description": "Use this agent when you need to design, build, or optimize data pipelines, ETL/ELT processes, and data infrastructure. Invoke when designing data platforms, implementing pipeline orchestration, handli",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai/data-engineer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
       "name": "design-bridge",
       "source": "./plugins/voltagent-awesome-claude-code-subagents/design-bridge",
       "version": "0.1.1",
       "description": "Use this agent when you need to translate a DESIGN.md from the VoltAgent/awesome-design-md repository into polished Claude Code instructions for building user interfaces that faithfully match the chos",
       "category": "developer-tools",
       "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/design-bridge.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "docker-expert",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/docker-expert",
+      "version": "0.1.0",
+      "description": "Use this agent when you need to build, optimize, or secure Docker container images and orchestration for production environments.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/03-infrastructure/docker-expert.md",
       "author": {
         "name": "VoltAgent",
         "url": "https://github.com/VoltAgent"
@@ -585,12 +633,48 @@
       }
     },
     {
+      "name": "golang-pro",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/golang-pro",
+      "version": "0.1.0",
+      "description": "Use when building Go applications requiring concurrent programming, high-performance systems, microservices, or cloud-native architectures where idiomatic patterns, error handling excellence, and effi",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/02-language-specialists/golang-pro.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
       "name": "graphql-architect",
       "source": "./plugins/voltagent-awesome-claude-code-subagents/graphql-architect",
       "version": "0.1.1",
       "description": "Use this agent when designing or evolving GraphQL schemas across microservices, implementing federation architectures, or optimizing query performance in distributed graphs.",
       "category": "developer-tools",
       "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/graphql-architect.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "java-architect",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/java-architect",
+      "version": "0.1.0",
+      "description": "Use this agent when designing enterprise Java architectures, migrating Spring Boot applications, or establishing microservices patterns for scalable cloud-native systems.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/02-language-specialists/java-architect.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "llm-architect",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/llm-architect",
+      "version": "0.1.0",
+      "description": "Use when designing LLM systems for production, implementing fine-tuning or RAG architectures, optimizing inference serving infrastructure, or managing multi-model deployments.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai/llm-architect.md",
       "author": {
         "name": "VoltAgent",
         "url": "https://github.com/VoltAgent"
@@ -609,12 +693,168 @@
       }
     },
     {
+      "name": "mlops-engineer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/mlops-engineer",
+      "version": "0.1.0",
+      "description": "Use this agent when you need to design and implement ML infrastructure, set up CI/CD for machine learning models, establish model versioning systems, or optimize ML platforms for reliability and autom",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai/mlops-engineer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
       "name": "mobile-developer",
       "source": "./plugins/voltagent-awesome-claude-code-subagents/mobile-developer",
       "version": "0.1.1",
       "description": "Use this agent when building cross-platform mobile applications requiring native performance optimization, platform-specific features, and offline-first architecture. Use for React Native and Flutter ",
       "category": "developer-tools",
       "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/mobile-developer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "multi-agent-coordinator",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/multi-agent-coordinator",
+      "version": "0.1.0",
+      "description": "Use when you need to plan how multiple concurrent subagents should communicate, sequence their work, share state through files, and handle failures — written up as a coordination plan or convention in",
+      "category": "productivity",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/09-meta-orchestration/multi-agent-coordinator.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "penetration-tester",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/penetration-tester",
+      "version": "0.1.0",
+      "description": "Use this agent when you need to conduct authorized security penetration tests to identify real vulnerabilities through active exploitation and validation. Use penetration-tester for offensive security",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/04-quality-security/penetration-tester.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "performance-engineer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/performance-engineer",
+      "version": "0.1.0",
+      "description": "Use this agent when you need to identify and eliminate performance bottlenecks in applications, databases, or infrastructure systems, and when baseline performance metrics need improvement.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/04-quality-security/performance-engineer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "project-idea-validator",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/project-idea-validator",
+      "version": "0.1.0",
+      "description": "Use this agent when you need an idea pressure-tested with brutal honesty, competitor teardown, market validation, and clear go/no-go guidance before building.",
+      "category": "other",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/10-research-analysis/project-idea-validator.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "prompt-engineer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/prompt-engineer",
+      "version": "0.1.0",
+      "description": "Use this agent when you need to design, optimize, test, or evaluate prompts for large language models in production systems.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/05-data-ai/prompt-engineer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "research-analyst",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/research-analyst",
+      "version": "0.1.0",
+      "description": "Use this agent when you need comprehensive research across multiple sources with synthesis of findings into actionable insights, trend identification, and detailed reporting.",
+      "category": "other",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/10-research-analysis/research-analyst.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "rust-engineer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/rust-engineer",
+      "version": "0.1.0",
+      "description": "Use when building Rust systems where memory safety, ownership patterns, zero-cost abstractions, and performance optimization are critical for systems programming, embedded development, async applicati",
+      "category": "developer-tools",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/02-language-specialists/rust-engineer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "sre-engineer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/sre-engineer",
+      "version": "0.1.0",
+      "description": "Use this agent when you need to establish or improve system reliability through SLO definition, error budget management, and automation. Invoke when implementing SLI/SLO frameworks, reducing operation",
+      "category": "finance",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/03-infrastructure/sre-engineer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "swift-expert",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/swift-expert",
+      "version": "0.1.0",
+      "description": "Use this agent when building native iOS, macOS, or server-side Swift applications requiring advanced concurrency patterns, protocol-oriented architecture, and Swift-specific optimizations. Invoke for ",
+      "category": "other",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/02-language-specialists/swift-expert.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "ui-designer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/ui-designer",
+      "version": "0.1.0",
+      "description": "Use this agent when designing visual interfaces, creating design systems, building component libraries, or refining user-facing aesthetics requiring expert visual design, interaction patterns, and acc",
+      "category": "other",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/ui-designer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "websocket-engineer",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/websocket-engineer",
+      "version": "0.1.0",
+      "description": "Use this agent when implementing real-time bidirectional communication features using WebSockets, Socket.IO, or similar technologies at scale.",
+      "category": "productivity",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/websocket-engineer.md",
+      "author": {
+        "name": "VoltAgent",
+        "url": "https://github.com/VoltAgent"
+      }
+    },
+    {
+      "name": "workflow-orchestrator",
+      "source": "./plugins/voltagent-awesome-claude-code-subagents/workflow-orchestrator",
+      "version": "0.1.0",
+      "description": "Use when you need to design workflow and state-machine definitions — states, transitions, error handling, and compensation/rollback logic — and write them as specs or config that other agents or a run",
+      "category": "other",
+      "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/09-meta-orchestration/workflow-orchestrator.md",
       "author": {
         "name": "VoltAgent",
         "url": "https://github.com/VoltAgent"
