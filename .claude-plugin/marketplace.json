@@ -501,6 +501,18 @@
       }
     },
     {
+      "name": "product",
+      "source": "./plugins/phuryn-product-engineering/product",
+      "version": "0.1.0",
+      "description": "Decide what to build before building it: find where the work stands, research an idea and propose hypotheses with their sources in one artifact with key screens, then competitors and segments, the val",
+      "category": "productivity",
+      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/product",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
       "name": "supabase",
       "source": "./plugins/supabase-agent-skills/supabase",
       "version": "0.1.0",
