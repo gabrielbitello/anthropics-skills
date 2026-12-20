@@ -153,6 +153,18 @@
       "category": "productivity"
     },
     {
+      "name": "agent-sdk-dev",
+      "source": "./plugins/anthropics-claude-plugins-official/agent-sdk-dev",
+      "version": "1.0.1",
+      "description": "Development kit for working with the Claude Agent SDK",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/agent-sdk-dev",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
       "name": "code-simplifier",
       "source": "./plugins/anthropics-claude-plugins-official/code-simplifier",
       "version": "1.0.0",
