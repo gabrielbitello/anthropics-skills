@@ -273,6 +273,18 @@
       }
     },
     {
+      "name": "playwright",
+      "source": "./plugins/anthropics-claude-plugins-official/playwright",
+      "version": "0.1.0",
+      "description": "Browser automation and end-to-end testing MCP server by Microsoft. Enables Claude to interact with web pages, take screenshots, fill forms, click elements, and perform automated browser testing workfl",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/external_plugins/playwright",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
       "name": "plugin-dev",
       "source": "./plugins/anthropics-claude-plugins-official/plugin-dev",
       "version": "0.1.2",
@@ -537,12 +549,60 @@
       }
     },
     {
+      "name": "backend-development",
+      "source": "./plugins/wshobson-agents/backend-development",
+      "version": "1.3.4",
+      "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/backend-development",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "debugging-toolkit",
+      "source": "./plugins/wshobson-agents/debugging-toolkit",
+      "version": "1.2.2",
+      "description": "Interactive debugging, developer experience optimization, and smart debugging workflows",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/debugging-toolkit",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
       "name": "documentation-standards",
       "source": "./plugins/wshobson-agents/documentation-standards",
       "version": "1.1.0",
       "description": "HADS (Human-AI Document Standard) — semantic tagging convention for docs that work for both humans and AI models — plus the grounded-vault pattern for provenance-linked, drift-checked knowledge stores",
       "category": "developer-tools",
       "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/documentation-standards",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "frontend-mobile-development",
+      "source": "./plugins/wshobson-agents/frontend-mobile-development",
+      "version": "1.2.4",
+      "description": "Frontend UI development and mobile application implementation across platforms",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "git-pr-workflows",
+      "source": "./plugins/wshobson-agents/git-pr-workflows",
+      "version": "1.3.2",
+      "description": "Git workflow automation, pull request enhancement, and team onboarding processes",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/git-pr-workflows",
       "author": {
         "name": "wshobson",
         "url": "https://github.com/wshobson"
