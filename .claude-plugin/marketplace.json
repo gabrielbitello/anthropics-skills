@@ -465,6 +465,18 @@
       }
     },
     {
+      "name": "supabase",
+      "source": "./plugins/supabase-agent-skills/supabase",
+      "version": "0.1.0",
+      "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "author": {
+        "name": "supabase",
+        "url": "https://github.com/supabase"
+      }
+    },
+    {
       "name": "api-designer",
       "source": "./plugins/voltagent-awesome-claude-code-subagents/api-designer",
       "version": "0.1.1",
