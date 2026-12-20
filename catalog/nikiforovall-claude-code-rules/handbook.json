@@ -1,0 +1,67 @@
+{
+  "id": "nikiforovall-claude-code-rules/handbook",
+  "sourceId": "nikiforovall-claude-code-rules",
+  "name": "handbook",
+  "version": "1.20.2",
+  "upstreamVersion": "1.20.2",
+  "category": "productivity",
+  "description": "Core Claude Code handbook with best practices and essential tools",
+  "source": {
+    "repo": "NikiforovAll/claude-code-rules",
+    "commit": "a680d8fee4b815aecc2582fb854a3212fcffc977",
+    "path": "plugins/handbook",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/handbook",
+  "author": {
+    "name": "NikiforovAll",
+    "url": "https://github.com/NikiforovAll"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 4,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4be0e8ccd8bee8645a5ec02e8f7262a0c4ff86f0912c10d74b49a2074e5b8442",
+  "omittedFiles": 0,
+  "outputHash": "020ef4a61724468861ff49ac8e634682180c62868a77a16a3d78ede8f7b5cac0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/differ.md",
+      "line": 5,
+      "detail": "model: haiku\r"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "agents/refactoring-expert.md",
+      "detail": "category"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "agents/root-cause-analyst.md",
+      "detail": "category"
+    }
+  ],
+  "compatWarningsTotal": 3,
+  "harvestedAt": "2026-12-20T04:46:26.667Z"
+}
