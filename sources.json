@@ -199,6 +199,106 @@
       "maxPlugins": 5,
       "discovered": true,
       "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "mattpocock/skills",
+      "kind": "marketplace",
+      "name": "mattpocock-skills",
+      "ref": "49dd158d1076134a641b33efb035946536778336",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "kind": "marketplace",
+      "name": "chrome-devtools-mcp",
+      "ref": "a878bcad39584337e055778353246820deafa7c0",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance",
+      "kind": "marketplace",
+      "name": "modern-web-guidance",
+      "ref": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "confident-ai/deepeval",
+      "kind": "marketplace",
+      "name": "deepeval",
+      "ref": "da9b2c969f8a15e8aa4ef67c372157ce060cd63e",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "huggingface/skills",
+      "kind": "marketplace",
+      "name": "huggingface-skills",
+      "ref": "c3ff942be3e07116b475253f0a8fc4f54682c1a8",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "wonderwhy-er/DesktopCommanderMCP",
+      "kind": "plugin",
+      "path": "plugins/claude",
+      "name": "desktop-commander",
+      "ref": "75048278f4866f0d8bde26f6f9aa3b8d39dca870",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "BrainBlend-AI/atomic-agents",
+      "kind": "marketplace",
+      "name": "atomic-agents",
+      "ref": "33d2ec94f42d4a65393a336e35edf21ee5700303",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "exa-labs/exa-mcp-server",
+      "kind": "marketplace",
+      "name": "exa",
+      "ref": "15ffb50519e719dc791cdc750ce5ed1934c0a1ed",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "karanb192/itr-wala",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "expo/skills",
+      "kind": "plugin",
+      "path": "plugins/expo",
+      "name": "expo",
+      "ref": "d4f484024fec15196bfd3c272e953e3f983972cf",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
     }
   ],
   "blocked": {
