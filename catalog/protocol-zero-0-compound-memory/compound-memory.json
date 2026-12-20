@@ -1,0 +1,58 @@
+{
+  "id": "protocol-zero-0-compound-memory/compound-memory",
+  "sourceId": "protocol-zero-0-compound-memory",
+  "name": "compound-memory",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0",
+  "category": "productivity",
+  "description": "Recall what past sessions learned about you by topic; set up nightly memory distillation.",
+  "source": {
+    "repo": "Protocol-zero-0/compound-memory",
+    "commit": "4d0de0e668b331151bbcab2a0b456fa85648b498",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/Protocol-zero-0/compound-memory/tree/4d0de0e668b331151bbcab2a0b456fa85648b498",
+  "author": {
+    "name": "Protocol-zero-0",
+    "url": "https://github.com/Protocol-zero-0"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/compound-memory/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c00f3c868040e250ae53ad3ce9573beffb3957a7810b46062fb0a97752a57919",
+  "omittedFiles": 0,
+  "outputHash": "9e5180426a91d3d6f7a868db4cdec387a005d527ce0a549f5227a4d1cbe4736d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:46:24.194Z"
+}
