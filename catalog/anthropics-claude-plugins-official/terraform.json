@@ -1,0 +1,46 @@
+{
+  "id": "anthropics-claude-plugins-official/terraform",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "terraform",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development.",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "external_plugins/terraform",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/external_plugins/terraform",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4ac160dbf7ae19bb6e13a665b683c4747a5ee55f8e3841ab71b7feee70284189",
+  "omittedFiles": 0,
+  "outputHash": "f621f2a551abe2c1da1814e3a79fe4f5289599f27ac8f9a12d42cc457fcb2642",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T00:22:47.544Z"
+}
