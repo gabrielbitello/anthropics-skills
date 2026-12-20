@@ -222,6 +222,7 @@ export function list({ cwd = ROOT, reviewsDir = reviewsDirOf(cwd) } = {}) {
       ...(entry?.gate?.forced ? { forced: entry.gate.forced } : {}),
     };
   });
+  mkdirSync(reviewsDir, { recursive: true });
   writeFileSync(join(reviewsDir, 'pending.json'), JSON.stringify(rows, null, 2) + '\n');
   return rows;
 }
