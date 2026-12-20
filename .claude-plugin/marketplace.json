@@ -165,12 +165,72 @@
       }
     },
     {
+      "name": "claude-md-management",
+      "source": "./plugins/anthropics-claude-plugins-official/claude-md-management",
+      "version": "1.0.0",
+      "description": "Tools to maintain and improve CLAUDE.md files - audit quality, capture session learnings, and keep project memory current.",
+      "category": "productivity",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-md-management",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "code-modernization",
+      "source": "./plugins/anthropics-claude-plugins-official/code-modernization",
+      "version": "1.2.0",
+      "description": "Guided modernization for any legacy codebase: start with /modernize, get an assessment, an interactive map, the business rules mined from the code, and a plan you approve, then an upgrade, a rewrite o",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-modernization",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "code-review",
+      "source": "./plugins/anthropics-claude-plugins-official/code-review",
+      "version": "1.0.1",
+      "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring to filter false positives",
+      "category": "productivity",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-review",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
       "name": "code-simplifier",
       "source": "./plugins/anthropics-claude-plugins-official/code-simplifier",
       "version": "1.0.0",
       "description": "Agent that simplifies and refines code for clarity, consistency, and maintainability while preserving functionality. Focuses on recently modified code.",
       "category": "productivity",
       "homepage": "https://github.com/anthropics/claude-plugins-official/tree/03ee161f621d745fa84a4b88e935cebdbf446fd3/plugins/code-simplifier",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "commit-commands",
+      "source": "./plugins/anthropics-claude-plugins-official/commit-commands",
+      "version": "1.0.1",
+      "description": "Commands for git commit workflows including commit, push, and PR creation",
+      "category": "productivity",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/commit-commands",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "context7",
+      "source": "./plugins/anthropics-claude-plugins-official/context7",
+      "version": "0.1.0",
+      "description": "Upstash Context7 MCP server for up-to-date documentation lookup. Connects to Context7's hosted remote MCP server (https://mcp.context7.com/mcp) — no local Node.js or npx required — to pull version-spe",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/external_plugins/context7",
       "author": {
         "name": "anthropics",
         "url": "https://github.com/anthropics"
