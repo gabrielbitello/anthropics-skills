@@ -488,6 +488,19 @@
       "icon": "https://github.com/exa-labs.png"
     },
     {
+      "name": "modern-web-guidance",
+      "source": "./plugins/googlechrome-modern-web-guidance/modern-web-guidance",
+      "version": "1.0.3",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "category": "other",
+      "homepage": "https://github.com/GoogleChrome/modern-web-guidance/tree/9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "author": {
+        "name": "GoogleChrome",
+        "url": "https://github.com/GoogleChrome"
+      },
+      "icon": "https://github.com/GoogleChrome.png"
+    },
+    {
       "name": "hf-cli",
       "source": "./plugins/huggingface-skills/hf-cli",
       "version": "0.1.0",
