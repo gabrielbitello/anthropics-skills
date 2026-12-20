@@ -2,8 +2,9 @@
 
 This repository is one ZCode plugin marketplace. It keeps the skills of
 [anthropics/skills](https://github.com/anthropics/skills) and harvests plugins from
-other open-source marketplaces, sorted into the seven categories the ZCode store labels
-(`productivity`, `developer-tools`, `utilities`, `finance`, `legal`, `template`, `other`).
+other open-source marketplaces, each labelled with one of seven categories (`productivity`,
+`developer-tools`, `utilities`, `finance`, `legal`, `template`, `other`). ZCode does not
+show the category; the field stays for the clients that do.
 
 Add it in ZCode with **Plugin Marketplace → Add → Add Plugin Marketplace** and the URL
 `https://github.com/gabrielbitello/anthropics-skills`.
@@ -109,7 +110,9 @@ review leaves the label in place, but the approval no longer matches: `merge` re
 - **Not shipped**: test suites, eval fixtures, images and video outside the component
   directories, files over 1 MiB, and anything from a `blocked` repository.
 - **Not harvested**: plugins that need `lspServers`, `channels`, `outputStyles` or
-  `settings`, and sources of a kind ZCode cannot install (`url` zips, `npm`, `pip`).
+  `settings`, and sources of a kind ZCode cannot install (`npm`, `pip`, zip archives). A
+  plugin a marketplace fetches from a git URL is not harvested as that entry either: its
+  repository is a lead for discovery, like a `git-subdir` one.
 
 ## Claude Code → ZCode
 
@@ -135,8 +138,9 @@ the dictionary grows.
 ## Self-expansion
 
 With `discovery.enabled`, every harvest admits new sources on its own, at most
-`maxNewPerRun` per run and `maxSources` in total. The hunt covers every shape a component
-takes and reaches beyond the lists: each topic in `discovery.topics` is searched twice — once
+`maxNewPerRun` per run and `maxSources` in total — 41, the 16 sources of 2026-12-20 plus the
+25 new producers set as the goal. The hunt covers every shape a component takes and reaches
+beyond the lists: each topic in `discovery.topics` is searched twice — once
 ordered by stars (the famous), once by last update (the active that never trended) — and each
 query in `discovery.codeSearch` looks for repositories by the **shape of a file**
 (`marketplace.json`, `.mcp.json`, `SKILL.md`), most recently indexed first. A topic is a
@@ -144,8 +148,17 @@ label the owner chose to put on; a file shape is not, so code search is where re
 that no topic or list covers come from. Either way a repository joins by what it is, read
 from its tree: a marketplace, a whole-repository plugin (an MCP server keeps its `.mcp.json`
 at the root), a skills repository (`skills/<name>/SKILL.md`), or a wiki of agent
-definitions. The external plugins that trusted marketplaces point at are leads too, and the
-kinds of lead take turns. The harvest skill looks further when asked. Admitted sources are
+definitions.
+
+The external plugins that trusted marketplaces point at are leads too — a subdirectory of
+another repository, or a whole repository fetched by git URL — most starred first. Three
+rules keep the shelf varied: the kinds of lead take turns, so none starves the others; a
+producer the marketplace does not carry yet comes before one it does; and of a new producer
+only its first repository counts as new, so twelve extensions by the same company do not
+fill a run. The rest follow, and enter only when the new producers run out. A source is
+kept once it has brought something: one whose every plugin is too large, a duplicate or of
+an unsupported kind gives its place back in the same run. The harvest
+skill looks further when asked. Admitted sources are
 appended to `sources.json` with `discovered: true` and everything they produce goes through
 a pull request; the license allowlist and the gate decide the rest. Delete one, or move it
 to `blocked`, to undo; remove the flag only for a source you have come to trust.

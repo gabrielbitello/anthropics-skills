@@ -16,7 +16,7 @@
   repository: they cannot be harvested as they are, because the aggregator copies what a
   repository holds and checks its license. Report them to the user as candidates, never wrap one on your own.
 - **npm** (`https://registry.npmjs.org/-/v1/search?text=keywords:mcp&size=100`): packages with a `links.repository` are leads like any other.
-- **Leads already in the report**: `unsupported` entries are external plugins that trusted marketplaces point at; `leads` lists repositories that were not admitted, with the reason.
+- **Leads already in the report**: `unsupported` entries are external plugins that trusted marketplaces point at — a subdirectory of another repository (`git-subdir`) or a whole repository fetched by git URL (`url`); each one is a repository discovery may admit, most starred first. `leads` lists repositories that were not admitted, with the reason.
 - **What the user names**: an `owner/repo`, a marketplace URL, or a plugin they saw.
 - One source at a time. `node scripts/harvest.mjs --dry-run --only owner/repo` shows what a repository would bring without touching anything else.
 

@@ -351,6 +351,45 @@ test('plugins a trusted marketplace sources elsewhere become discovered sources'
   });
 });
 
+test('a plugin a marketplace fetches by git URL is a lead; new producers come first, one repository each', async (t) => {
+  const rootPlugin = (name) => ({
+    LICENSE: MIT,
+    '.claude-plugin/plugin.json': manifest({ name, version: '1.0.0', description: `The ${name} plugin` }),
+    [`skills/${name}/SKILL.md`]: skill(name, `How to use ${name}`, 'Explain how to use it.'),
+  });
+  const byUrl = (repo, name, sha) => ({ name, source: { source: 'url', url: `https://github.com/${repo}.git`, sha } });
+  const world = {
+    ...fakeWorld({
+      'acme/mkt': { LICENSE: MIT, '.claude-plugin/marketplace.json': marketplace([
+        byUrl('none/empty', 'empty', '5'.repeat(40)),
+        byUrl('acme/other', 'other', '1'.repeat(40)),
+        byUrl('small/tool', 'tool', '2'.repeat(40)),
+        byUrl('big/tool', 'big-tool', '3'.repeat(40)),
+        byUrl('big/second', 'second', '4'.repeat(40)),
+      ]) },
+      // a marketplace whose only plugin is of a kind the aggregator cannot harvest
+      'none/empty': { LICENSE: MIT, '.claude-plugin/marketplace.json': marketplace([byUrl('none/empty', 'empty', '5'.repeat(40))]) },
+      'acme/other': rootPlugin('other'), 'small/tool': rootPlugin('tool'), 'big/tool': rootPlugin('big-tool'), 'big/second': rootPlugin('second'),
+    }),
+    // the most starred brings nothing; the next is a producer already in the marketplace;
+    // the two after it share one
+    stars: async (repo) => ({ 'none/empty': 5000, 'acme/other': 999, 'big/second': 100, 'big/tool': 50, 'small/tool': 1 })[repo],
+  };
+  const root = makeRoot({ sources: { sources: [{ repo: 'acme/mkt', kind: 'marketplace' }], discovery: { enabled: true, maxNewPerRun: 2, maxPluginsPerSource: 5 } } });
+  cleanup(t, root);
+
+  const report = await run(root, world);
+  assert.deepEqual(report.discoveredSources, [
+    { repo: 'big/second', kind: 'plugin', via: 'acme/mkt' },
+    { repo: 'small/tool', kind: 'plugin', via: 'acme/mkt' },
+  ]);
+  assert.deepEqual(report.review.map((i) => [i.id, i.forced]), [['big-second/second', true], ['small-tool/tool', true]]);
+  assert.deepEqual(report.leads, [{ repo: 'none/empty', why: 'brings nothing: 1 × url' }]);
+  assert.deepEqual(readJson(join(root, 'sources.json')).sources.slice(1).map((s) => [s.repo, s.name, s.ref]), [
+    ['big/second', 'second', '4'.repeat(40)], ['small/tool', 'tool', '2'.repeat(40)],
+  ]);
+});
+
 test('topic discovery infers the kind of what it admits', async (t) => {
   const world = {
     ...fakeWorld({

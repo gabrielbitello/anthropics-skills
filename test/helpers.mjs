@@ -21,6 +21,7 @@ export function fakeWorld(repos) {
     },
     searchRepositories: async () => [],
     searchCode: async () => [],
+    stars: async () => 0,
   };
 }
 

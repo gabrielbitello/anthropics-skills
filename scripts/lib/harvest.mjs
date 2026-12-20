@@ -62,6 +62,9 @@ const githubRemote = {
     const res = await github(`/search/code?q=${encodeURIComponent(query)}&sort=indexed&order=desc&per_page=100`);
     return [...new Set((res.items ?? []).map((item) => item.repository?.full_name).filter(Boolean))];
   },
+  async stars(repo) {
+    return (await github(`/repos/${repo}`)).stargazers_count ?? 0;
+  },
   download,
 };
 
@@ -83,6 +86,7 @@ function cachedRemote(remote) {
     download: (repo, commit, path) => remote.download(repo, commit, path),
     searchRepositories: (query, sort) => remote.searchRepositories(query, sort),
     searchCode: (query) => remote.searchCode(query),
+    stars: (repo) => remote.stars(repo),
     async text(repo, commit, path) {
       return decodeText(await remote.download(repo, commit, path));
     },
@@ -270,6 +274,9 @@ async function listCandidates(ctx, source, repo, commit, tree) {
     }
     recordUnsupported(ctx, repo, kind, entry.name);
     if (['git-subdir', 'github', 'git'].includes(kind)) ctx.leads.push({ repo: src.repo ?? parseRepo(src.url), path: src.path, ref: src.sha ?? src.ref, name: entry.name, kind: 'plugin', via: repo });
+    // A plugin fetched from a git URL is a repository of its own; what it is gets read
+    // from its tree when it is admitted.
+    if (kind === 'url' && parseRepo(src.url)) ctx.leads.push({ repo: parseRepo(src.url), ref: src.sha ?? src.ref, name: entry.name, kind: 'repo', via: repo });
   }
   return out;
 }
@@ -529,6 +536,8 @@ async function discover(ctx, trusted) {
   const known = new Set(ctx.sources.sources.map((s) => s.repo));
   const blocked = new Set(Object.keys(ctx.sources.blocked ?? {}));
   const budget = Math.min(settings.maxNewPerRun ?? 2, (settings.maxSources ?? 40) - known.size);
+  // Nothing left to admit: nothing to search for either.
+  if (budget <= 0) return [];
   const fromTopics = [];
   const seenTopics = new Set();
   try {
@@ -560,21 +569,49 @@ async function discover(ctx, trusted) {
   } catch (err) {
     ctx.report.leads.push({ repo: 'code search', why: err.message });
   }
+  // What a trusted marketplace points at goes most starred first: among plugins it vouched
+  // for, that is the one people chose. One that cannot be read keeps the order it came in.
+  const fromMarketplaces = [...ctx.leads];
+  if (budget > 0) {
+    const stars = new Map();
+    await mapLimit([...new Set(fromMarketplaces.map((lead) => lead.repo))], 8, async (repo) => {
+      try {
+        stars.set(repo, await ctx.remote.stars(repo));
+      } catch { /* not ranked */ }
+    });
+    fromMarketplaces.sort((a, b) => (stars.get(b.repo) ?? 0) - (stars.get(a.repo) ?? 0));
+  }
   // The kinds of lead take turns, so none starves the others.
-  const fromMarketplaces = ctx.leads.map((lead) => ({ ...lead, kind: 'plugin' }));
   const leads = [];
   for (let i = 0; i < Math.max(fromTopics.length, fromMarketplaces.length, fromCode.length); i++) {
     for (const feeder of [fromTopics, fromMarketplaces, fromCode]) if (feeder[i]) leads.push(feeder[i]);
   }
 
-  const admitted = [];
+  // A producer the marketplace already carries adds nothing new, and neither does a second
+  // repository of a new one. The first repository of each producer absent from the
+  // marketplace comes first, in the order above; the rest follow.
+  const ownerOf = (repo) => repo.split('/')[0].toLowerCase();
+  const producers = new Set([...known].map(ownerOf));
+  const queue = [[], []];
   for (const lead of leads) {
-    if (admitted.length >= budget) break;
     const repo = parseRepo(lead.repo);
-    if (!repo || known.has(repo) || blocked.has(repo) || admitted.some((a) => a.repo === repo)) continue;
+    if (!repo || known.has(repo) || blocked.has(repo)) continue;
+    const seen = producers.has(ownerOf(repo));
+    producers.add(ownerOf(repo));
+    queue[seen ? 1 : 0].push({ lead, repo });
+  }
+
+  const admitted = [];
+  const refuse = (repo, why) => {
+    if (ctx.report.leads.length < LEADS_SHOWN) ctx.report.leads.push({ repo, why });
+  };
+  const produced = () => ctx.report.direct.length + ctx.report.review.length + ctx.report.held.length + ctx.report.unchanged;
+  for (const { lead, repo } of queue.flat()) {
+    if (admitted.length >= budget) break;
+    if (admitted.some((a) => a.repo === repo)) continue;
     const verdict = await admissionOf(ctx, lead, repo);
     if (verdict.why) {
-      if (ctx.report.leads.length < LEADS_SHOWN) ctx.report.leads.push({ repo, why: verdict.why });
+      refuse(repo, verdict.why);
       continue;
     }
     const shape = verdict.shape;
@@ -593,6 +630,23 @@ async function discover(ctx, trusted) {
       discovered: true,
       addedAt: ctx.now().slice(0, 10),
     };
+    // What a source brings is only known once it is harvested. One that brings nothing —
+    // every plugin too large, a duplicate, of an unsupported kind — gives its place back.
+    const before = produced();
+    try {
+      await harvestSource(ctx, source);
+    } catch (err) {
+      refuse(repo, String(err.message).slice(0, 200));
+      continue;
+    }
+    if (produced() === before) {
+      const why = [
+        ...ctx.report.skipped.filter((s) => s.source === repo).map((s) => s.reason),
+        ...ctx.report.unsupported.filter((u) => u.source === repo).map((u) => `${u.count} × ${u.kind}`),
+      ];
+      refuse(repo, why.length ? `brings nothing: ${why.join(', ')}` : 'brings nothing');
+      continue;
+    }
     admitted.push(source);
     known.add(repo);
   }
@@ -683,14 +737,7 @@ export async function harvest({
       ctx.report.skipped.push({ source: source.repo, reason: 'source-error', detail: String(err.message).slice(0, 200) });
     }
   }
-  const admitted = await discover(ctx, selected);
-  for (const source of admitted) {
-    try {
-      await harvestSource(ctx, source);
-    } catch (err) {
-      ctx.report.skipped.push({ source: source.repo, reason: 'source-error', detail: String(err.message).slice(0, 200) });
-    }
-  }
+  await discover(ctx, selected);
   ctx.report.refreshed = ctx.report.direct.filter((item) => item.update);
   ctx.report.direct = ctx.report.direct.filter((item) => !item.update);
   ctx.report.finishedAt = now();
