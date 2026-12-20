@@ -297,6 +297,42 @@
       }
     },
     {
+      "name": "ralph-loop",
+      "source": "./plugins/anthropics-claude-plugins-official/ralph-loop",
+      "version": "1.0.1",
+      "description": "Interactive self-referential AI loops for iterative development, implementing the Ralph Wiggum technique. Claude works on the same task repeatedly, seeing its previous work, until completion.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/ralph-loop",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "security-guidance",
+      "source": "./plugins/anthropics-claude-plugins-official/security-guidance",
+      "version": "2.0.27",
+      "description": "Security review for Claude-generated code. Pattern-based warnings on edits, LLM-powered diff review on Stop, and an agentic commit reviewer that catches injection, XSS, SSRF, hardcoded secrets, and 25",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/security-guidance",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
+      "name": "terraform",
+      "source": "./plugins/anthropics-claude-plugins-official/terraform",
+      "version": "0.1.0",
+      "description": "The Terraform MCP Server provides seamless integration with Terraform ecosystem, enabling advanced automation and interaction capabilities for Infrastructure as Code (IaC) development.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/external_plugins/terraform",
+      "author": {
+        "name": "anthropics",
+        "url": "https://github.com/anthropics"
+      }
+    },
+    {
       "name": "pm-data-analytics",
       "source": "./plugins/phuryn-pm-skills/pm-data-analytics",
       "version": "2.3.0",
