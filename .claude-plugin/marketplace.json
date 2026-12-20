@@ -878,6 +878,19 @@
       "icon": "https://github.com/sandbaseai.png"
     },
     {
+      "name": "stripe",
+      "source": "./plugins/stripe-ai/stripe",
+      "version": "0.11.17",
+      "description": "Stripe development plugin for Claude",
+      "category": "developer-tools",
+      "homepage": "https://github.com/stripe/ai/tree/deae744bc0cbf6034b4b6f22f51c690b71a4e779/providers/claude/plugin",
+      "author": {
+        "name": "stripe",
+        "url": "https://github.com/stripe"
+      },
+      "icon": "https://github.com/stripe.png"
+    },
+    {
       "name": "supabase",
       "source": "./plugins/supabase-agent-skills/supabase",
       "version": "0.1.0",
