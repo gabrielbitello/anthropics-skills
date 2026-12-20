@@ -609,6 +609,18 @@
       }
     },
     {
+      "name": "database-design",
+      "source": "./plugins/wshobson-agents/database-design",
+      "version": "1.2.2",
+      "description": "Database architecture, schema design, and SQL optimization for production systems",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/database-design",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
       "name": "debugging-toolkit",
       "source": "./plugins/wshobson-agents/debugging-toolkit",
       "version": "1.2.2",
@@ -699,6 +711,30 @@
       "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards",
       "category": "developer-tools",
       "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/observability-monitoring",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "python-development",
+      "source": "./plugins/wshobson-agents/python-development",
+      "version": "1.2.4",
+      "description": "Modern Python development with Python 3.12+, Django, FastAPI, async patterns, and production best practices",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/python-development",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "security-scanning",
+      "source": "./plugins/wshobson-agents/security-scanning",
+      "version": "1.3.3",
+      "description": "SAST analysis, dependency vulnerability scanning, OWASP Top 10 compliance, container security scanning, and automated security hardening",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/security-scanning",
       "author": {
         "name": "wshobson",
         "url": "https://github.com/wshobson"
