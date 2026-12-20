@@ -501,6 +501,19 @@
       "icon": "https://github.com/lijigang.png"
     },
     {
+      "name": "awake",
+      "source": "./plugins/localixai-plugins/awake",
+      "version": "0.3.0",
+      "description": "Keeps the computer awake while an agent works, and lets it sleep when the agent goes quiet.",
+      "category": "other",
+      "homepage": "https://github.com/localixai/plugins/tree/bfb6304c04c23af95682ac134416d0c24894d7ae/plugins/awake",
+      "author": {
+        "name": "localixai",
+        "url": "https://github.com/localixai"
+      },
+      "icon": "https://github.com/localixai.png"
+    },
+    {
       "name": "mattpocock-skills",
       "source": "./plugins/mattpocock-skills/mattpocock-skills",
       "version": "1.3.1",
