@@ -384,6 +384,19 @@
       }
     },
     {
+      "name": "deepeval",
+      "source": "./plugins/confident-ai-deepeval/deepeval",
+      "version": "1.0.0",
+      "description": "Skills for adding DeepEval evaluations, tracing, datasets, Confident AI reports, and iterative improvement loops to AI applications.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/confident-ai/deepeval/tree/da9b2c969f8a15e8aa4ef67c372157ce060cd63e",
+      "author": {
+        "name": "confident-ai",
+        "url": "https://github.com/confident-ai"
+      },
+      "icon": "https://github.com/confident-ai.png"
+    },
+    {
       "name": "drift",
       "source": "./plugins/dadbodgeoff-drift/drift",
       "version": "0.1.0",
