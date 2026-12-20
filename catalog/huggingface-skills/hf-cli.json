@@ -1,0 +1,54 @@
+{
+  "id": "huggingface-skills/hf-cli",
+  "sourceId": "huggingface-skills",
+  "name": "hf-cli",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Execute Hugging Face Hub operations using the hf CLI. Install additional Hugging Face skills, discover agent resources, download models/datasets, upload files, manage repos, and run cloud compute jobs",
+  "source": {
+    "repo": "huggingface/skills",
+    "commit": "c3ff942be3e07116b475253f0a8fc4f54682c1a8",
+    "path": "skills/hf-cli",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/skills/hf-cli",
+  "author": {
+    "name": "huggingface",
+    "url": "https://github.com/huggingface"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "remote-code",
+        "path": "SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 6,
+            "detail": "curl -lssf https://hf.co/cli/install.sh | bash"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "6738b4c003ab14e8895987f98cf0448cf119b7f269c4e6f9bf8f630349e4cd4e",
+  "omittedFiles": 0,
+  "outputHash": "2a62a9e0a437945ba131fec02e3590ffd48ebf00f9767d864407ad3832c2240c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:45:51.333Z"
+}

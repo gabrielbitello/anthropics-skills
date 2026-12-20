@@ -1,0 +1,12 @@
+{
+  "name": "hf-cli",
+  "version": "0.1.0",
+  "description": "Execute Hugging Face Hub operations using the hf CLI. Install additional Hugging Face skills, discover agent resources, download models/datasets, upload files, manage repos, and run cloud compute jobs",
+  "author": {
+    "name": "huggingface",
+    "url": "https://github.com/huggingface"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/huggingface/skills/tree/c3ff942be3e07116b475253f0a8fc4f54682c1a8/skills/hf-cli",
+  "skills": "."
+}
