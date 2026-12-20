@@ -107,12 +107,24 @@ function openPr(branch) {
 }
 
 // The entry recorded on the PR branch, so a run can tell an up-to-date PR from a stale one.
+// With the branch gone (merged or closed), main's own catalog entry tells: the same
+// outputHash there means the plugin already landed and no pull request is needed.
 function remoteState(branch, catalogRel) {
-  if (!git(['ls-remote', '--heads', 'origin', `refs/heads/${branch}`])) return { branch: false };
+  const hashAt = (ref) => {
+    try {
+      return JSON.parse(git(['show', `${ref}:${catalogRel}`])).outputHash;
+    } catch {
+      return undefined;
+    }
+  };
+  if (!git(['ls-remote', '--heads', 'origin', `refs/heads/${branch}`])) {
+    const landed = hashAt('origin/main');
+    return landed === undefined ? { branch: false } : { branch: false, outputHash: landed };
+  }
   git(['fetch', '--quiet', 'origin', `refs/heads/${branch}`]);
   const sha = git(['rev-parse', 'FETCH_HEAD']);
   try {
-    return { branch: true, sha, outputHash: JSON.parse(git(['show', `FETCH_HEAD:${catalogRel}`])).outputHash };
+    return { branch: true, sha, outputHash: hashAt('FETCH_HEAD') };
   } catch {
     return { branch: true, sha };
   }
