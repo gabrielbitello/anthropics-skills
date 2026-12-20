@@ -1,0 +1,62 @@
+{
+  "id": "dogwood-policy-dogwood/dogwood",
+  "sourceId": "dogwood-policy-dogwood",
+  "name": "dogwood",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "other",
+  "description": "Dogwood policy authoring tools: the autoformalize-policies skill (natural language → validated .dw policy, CLI-checked).",
+  "source": {
+    "repo": "dogwood-policy/dogwood",
+    "commit": "eea59a031e0d3429ac5c3b6deabda386e79a0a61",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/dogwood-policy/dogwood/tree/eea59a031e0d3429ac5c3b6deabda386e79a0a61",
+  "author": {
+    "name": "dogwood-policy",
+    "url": "https://github.com/dogwood-policy"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 54,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a7650865d107f69f771f0f47aab31000bb65834adebfc32716e732f442992928",
+  "omittedFiles": 0,
+  "outputHash": "ae4c699348c3ac00c14d7919dcb16ac89bddcff124ff9de3c3cfbb8a1889039c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:46:03.161Z"
+}
