@@ -1,0 +1,11 @@
+{
+  "name": "mobile-developer",
+  "version": "0.1.0",
+  "description": "Use this agent when building cross-platform mobile applications requiring native performance optimization, platform-specific features, and offline-first architecture. Use for React Native and Flutter ",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/mobile-developer.md"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "phuryn-pm-skills/pm-go-to-market",
+  "sourceId": "phuryn-pm-skills",
+  "name": "pm-go-to-market",
+  "version": "2.3.0",
+  "upstreamVersion": "2.3.0",
+  "category": "productivity",
+  "description": "Go-to-market skills for PMs: GTM strategy, growth loops, GTM motions, beachhead segments, and ideal customer profiles.",
+  "source": {
+    "repo": "phuryn/pm-skills",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "path": "pm-go-to-market",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 6,
+    "commands": 3,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "23a38c0333b6ed24576f017b65f3eb2ef8e339a90ca43d04798ba7d586fae4f5",
+  "omittedFiles": 0,
+  "outputHash": "e957046b161db81b6c4d311a4729d1ba7853191f177434817b0f01bda70d452f",
+  "generator": "a3afffd92793:1",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-18T07:23:35.440Z"
+}

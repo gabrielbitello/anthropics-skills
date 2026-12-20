@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/api-designer",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "api-designer",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when designing new APIs, creating API specifications, or refactoring existing API architecture for scalability and developer experience. Invoke when you need REST/GraphQL endpoint desig",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/01-core-development/api-designer.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/api-designer.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a697b2e07f8b7892dd7157682cb2bddc3fd4e450d014e4a027cc100e4c355537",
+  "omittedFiles": 0,
+  "outputHash": "ea85bc78548a6e0911ba1df924da6e75b6aed921a7033f3ca4c7e55a4079b856",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/api-designer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-19T18:57:20.168Z"
+}

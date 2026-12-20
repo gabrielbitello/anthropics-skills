@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/auth-integration-engineer",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "auth-integration-engineer",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when implementing authentication and authorization — OAuth 2.1/OIDC flows, SAML enterprise SSO, session and token management, multi-tenant permission models, or MFA and passwordless log",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/01-core-development/auth-integration-engineer.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/auth-integration-engineer.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bda0b9104108a31346ed0169dd9063f314a2a8c90bbfcbd6ddb8f194ec69ddad",
+  "omittedFiles": 0,
+  "outputHash": "55cbb826bc8f93349ae6fd0e11d55a756bcd9a9477a1fd4c65fad3c61ba3ef4c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/auth-integration-engineer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-19T18:57:20.202Z"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/backend-developer",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "backend-developer",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when building server-side APIs, microservices, and backend systems that require robust architecture, scalability planning, and production-ready implementation.",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/01-core-development/backend-developer.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/backend-developer.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "916c7d6bb3e4a6dc7a0d7393d660485d86dec2a6c9aefabec30111febad6c50e",
+  "omittedFiles": 0,
+  "outputHash": "52e597d27790b67fe63db26d5166eae93b962f5bf67a5a8d4a5b7f0d45e28e0f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/backend-developer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-19T18:57:20.230Z"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "phuryn-pm-skills/pm-product-strategy",
+  "sourceId": "phuryn-pm-skills",
+  "name": "pm-product-strategy",
+  "version": "2.3.0",
+  "upstreamVersion": "2.3.0",
+  "category": "productivity",
+  "description": "Product strategy skills for PMs: vision, strategy canvas, value propositions, lean canvas, business model canvas, SWOT, PESTLE, Ansoff Matrix, Porter's Five Forces, and monetization.",
+  "source": {
+    "repo": "phuryn/pm-skills",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "path": "pm-product-strategy",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 12,
+    "commands": 5,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "060829f66f0e816dafd7f20193ad9049100297864ed6f8dfb47c554563f09134",
+  "omittedFiles": 0,
+  "outputHash": "d20f2e767fdf443660f1e4b2b3d7908d4c3371fee3470b3234981b187c8a967d",
+  "generator": "a3afffd92793:1",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 5
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-18T07:23:35.258Z"
+}

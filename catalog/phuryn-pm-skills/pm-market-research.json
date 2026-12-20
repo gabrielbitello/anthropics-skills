@@ -1,0 +1,47 @@
+{
+  "id": "phuryn-pm-skills/pm-market-research",
+  "sourceId": "phuryn-pm-skills",
+  "name": "pm-market-research",
+  "version": "2.3.0",
+  "upstreamVersion": "2.3.0",
+  "category": "productivity",
+  "description": "Market research skills for PMs: user personas, market segmentation, sentiment analysis, competitive analysis, and survey design.",
+  "source": {
+    "repo": "phuryn/pm-skills",
+    "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "path": "pm-market-research",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 8,
+    "commands": 3,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d08302cb971d11c0e587c68199a5eb9f1a29848a4bc840fb22533a6baf12d7b7",
+  "omittedFiles": 0,
+  "outputHash": "073d47ce7c0f5cbcec54fb18519be9a56768c8519601e4816161f9424f3d43a7",
+  "generator": "a3afffd92793:1",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-18T07:23:35.360Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "voltagent-awesome-claude-code-subagents/design-bridge",
+  "sourceId": "voltagent-awesome-claude-code-subagents",
+  "name": "design-bridge",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this agent when you need to translate a DESIGN.md from the VoltAgent/awesome-design-md repository into polished Claude Code instructions for building user interfaces that faithfully match the chos",
+  "source": {
+    "repo": "VoltAgent/awesome-claude-code-subagents",
+    "commit": "d58092ecba03def44ffe690bd7deeecef6f01a07",
+    "path": "categories/01-core-development/design-bridge.md",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/VoltAgent/awesome-claude-code-subagents/tree/d58092ecba03def44ffe690bd7deeecef6f01a07/categories/01-core-development/design-bridge.md",
+  "author": {
+    "name": "VoltAgent",
+    "url": "https://github.com/VoltAgent"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "50eb3e087d3fbbcac8db4d857627edca66fbad5e61363954d69e10e45bbeb2dc",
+  "omittedFiles": 0,
+  "outputHash": "13a73d834cdf58032f5ca8a44ffb071cd764a197126e8fcb2cccb3f2a7943322",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/design-bridge.md",
+      "line": 78,
+      "detail": ".claude/design"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/design-bridge.md",
+      "line": 102,
+      "detail": ".claude/design"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/design-bridge.md",
+      "line": 120,
+      "detail": ".claude/design"
+    }
+  ],
+  "compatWarningsTotal": 3,
+  "harvestedAt": "2026-12-19T18:57:20.272Z"
+}
