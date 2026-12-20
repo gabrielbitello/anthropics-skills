@@ -1,0 +1,77 @@
+{
+  "id": "pegasi-ai-reins/reins",
+  "sourceId": "pegasi-ai-reins",
+  "name": "reins",
+  "version": "0.0.13",
+  "upstreamVersion": "0.0.13",
+  "category": "developer-tools",
+  "description": "Deterministic policy enforcement, OWASP ASI10 scanning, and audit trails for Claude Code and MCP-compatible agents.",
+  "source": {
+    "repo": "pegasi-ai/reins",
+    "commit": "4bd8a7f6f9261487628b3da80581b4107dbf3a97",
+    "path": "plugin",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/pegasi-ai/reins/tree/4bd8a7f6f9261487628b3da80581b4107dbf3a97/plugin",
+  "author": {
+    "name": "pegasi-ai",
+    "url": "https://github.com/pegasi-ai"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "bin/reins-post-hook"
+      },
+      {
+        "kind": "script",
+        "path": "bin/reins-pre-hook"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/reins/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f2c9fe7cb42e8ed5794cb9b8c4029f2db72b77c5a1f505f522c2fba47a77eddb",
+  "omittedFiles": 0,
+  "outputHash": "d0a188bde610067e0625a3432f9419583027c7f2943cbfc4edff80ce22f6f559",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/reins/SKILL.md",
+      "line": 121,
+      "detail": ".claude/settings.json"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T02:54:12.344Z"
+}
