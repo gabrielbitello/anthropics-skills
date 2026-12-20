@@ -475,6 +475,32 @@
       "icon": "https://github.com/DNYoussef.png"
     },
     {
+      "name": "byzantine-coordinator",
+      "source": "./plugins/dnyoussef-context-cascade/byzantine-coordinator",
+      "version": "0.1.0",
+      "description": "Use for coordinating under adversarial or unreliable conditions with Byzantine tolerance.",
+      "category": "other",
+      "homepage": "https://github.com/DNYoussef/context-cascade/tree/8c12bb178f0aab4a9c52b8645d3972e6de5e659b/agents/byzantine-coordinator.md",
+      "author": {
+        "name": "DNYoussef",
+        "url": "https://github.com/DNYoussef"
+      },
+      "icon": "https://github.com/DNYoussef.png"
+    },
+    {
+      "name": "cicd-engineer",
+      "source": "./plugins/dnyoussef-context-cascade/cicd-engineer",
+      "version": "0.1.0",
+      "description": "Use for improving CI/CD pipelines, automation, and release hygiene.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/DNYoussef/context-cascade/tree/8c12bb178f0aab4a9c52b8645d3972e6de5e659b/agents/cicd-engineer.md",
+      "author": {
+        "name": "DNYoussef",
+        "url": "https://github.com/DNYoussef"
+      },
+      "icon": "https://github.com/DNYoussef.png"
+    },
+    {
       "name": "dogwood",
       "source": "./plugins/dogwood-policy-dogwood/dogwood",
       "version": "1.0.0",
