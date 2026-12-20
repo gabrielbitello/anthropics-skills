@@ -384,6 +384,32 @@
       }
     },
     {
+      "name": "drift",
+      "source": "./plugins/dadbodgeoff-drift/drift",
+      "version": "0.1.0",
+      "description": "Learned conventions for Claude Code: rules before writing, advice after editing, and a block at the end of the turn for conventions you set to block.",
+      "category": "productivity",
+      "homepage": "https://github.com/dadbodgeoff/drift/tree/d6b49c1393fa8d3b8172ba8a11aa0f92c055f3c9/integrations/claude-code",
+      "author": {
+        "name": "dadbodgeoff",
+        "url": "https://github.com/dadbodgeoff"
+      },
+      "icon": "https://github.com/dadbodgeoff.png"
+    },
+    {
+      "name": "canvas",
+      "source": "./plugins/dvdsgl-claude-canvas/canvas",
+      "version": "0.1.0",
+      "description": "Spawn and control interactive terminal displays (calendars, documents, flights) with real-time IPC communication",
+      "category": "productivity",
+      "homepage": "https://github.com/dvdsgl/claude-canvas/tree/2a88ac56bc38e5ab37c5619952686f757935ab80/canvas",
+      "author": {
+        "name": "dvdsgl",
+        "url": "https://github.com/dvdsgl"
+      },
+      "icon": "https://github.com/dvdsgl.png"
+    },
+    {
       "name": "ljg-skills",
       "source": "./plugins/lijigang-ljg-skills/ljg-skills",
       "version": "1.17.126",
