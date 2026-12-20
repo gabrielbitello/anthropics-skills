@@ -581,10 +581,12 @@ async function discover(ctx, trusted) {
     });
     fromMarketplaces.sort((a, b) => (stars.get(b.repo) ?? 0) - (stars.get(a.repo) ?? 0));
   }
-  // The kinds of lead take turns, so none starves the others.
+  // The kinds of lead take turns, so none starves the others — and one a trusted marketplace
+  // vouched for goes twice: the turns run marketplace, topic, marketplace, code.
+  const vouched = [fromMarketplaces.filter((_, i) => i % 2 === 0), fromMarketplaces.filter((_, i) => i % 2 === 1)];
   const leads = [];
-  for (let i = 0; i < Math.max(fromTopics.length, fromMarketplaces.length, fromCode.length); i++) {
-    for (const feeder of [fromTopics, fromMarketplaces, fromCode]) if (feeder[i]) leads.push(feeder[i]);
+  for (let i = 0; i < Math.max(fromTopics.length, fromCode.length, vouched[0].length, vouched[1].length); i++) {
+    for (const feeder of [vouched[0], fromTopics, vouched[1], fromCode]) if (feeder[i]) leads.push(feeder[i]);
   }
 
   // A producer the marketplace already carries adds nothing new, and neither does a second

@@ -152,8 +152,9 @@ definitions.
 
 The external plugins that trusted marketplaces point at are leads too — a subdirectory of
 another repository, or a whole repository fetched by git URL — most starred first. Three
-rules keep the shelf varied: the kinds of lead take turns, so none starves the others; a
-producer the marketplace does not carry yet comes before one it does; and of a new producer
+rules keep the shelf varied: the kinds of lead take turns, so none starves the others, and a
+lead a trusted marketplace vouched for goes twice (marketplace, topic, marketplace, code);
+a producer the marketplace does not carry yet comes before one it does; and of a new producer
 only its first repository counts as new, so twelve extensions by the same company do not
 fill a run. The rest follow, and enter only when the new producers run out. A source is
 kept once it has brought something: one whose every plugin is too large, a duplicate or of
