@@ -514,6 +514,19 @@
       "icon": "https://github.com/huggingface.png"
     },
     {
+      "name": "itr-wala",
+      "source": "./plugins/karanb192-itr-wala/itr-wala",
+      "version": "1.3.6",
+      "description": "File FY 2025-26 Indian ITRs or plan FY 2026-27 advance tax: reads documents, compares regimes, reconciles TDS and plans advance tax. You always pay, submit and e-verify yourself.",
+      "category": "productivity",
+      "homepage": "https://github.com/karanb192/itr-wala/tree/653bd2b1999ffbcfb84b923fe356c0bdacaef84f",
+      "author": {
+        "name": "karanb192",
+        "url": "https://github.com/karanb192"
+      },
+      "icon": "https://github.com/karanb192.png"
+    },
+    {
       "name": "ljg-skills",
       "source": "./plugins/lijigang-ljg-skills/ljg-skills",
       "version": "1.17.126",
