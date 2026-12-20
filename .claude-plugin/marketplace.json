@@ -357,6 +357,30 @@
       }
     },
     {
+      "name": "superpowers",
+      "source": "./plugins/obra-superpowers/superpowers",
+      "version": "7.1.0",
+      "description": "Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques",
+      "category": "developer-tools",
+      "homepage": "https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195",
+      "author": {
+        "name": "obra",
+        "url": "https://github.com/obra"
+      }
+    },
+    {
+      "name": "obsidian",
+      "source": "./plugins/obsidianmd-obsidian-skills/obsidian",
+      "version": "1.2.4",
+      "description": "Work with local Obsidian vaults using the Obsidian CLI and skills for Markdown, Bases, Canvas, Sync and Publish, web extraction, and templates.",
+      "category": "productivity",
+      "homepage": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian",
+      "author": {
+        "name": "obsidianmd",
+        "url": "https://github.com/obsidianmd"
+      }
+    },
+    {
       "name": "pm-ai-shipping",
       "source": "./plugins/phuryn-pm-skills/pm-ai-shipping",
       "version": "2.3.0",
