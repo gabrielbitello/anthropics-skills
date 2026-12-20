@@ -592,6 +592,19 @@
       "icon": "https://github.com/localixai.png"
     },
     {
+      "name": "localix-loop",
+      "source": "./plugins/localixai-plugins/localix-loop",
+      "version": "0.1.0",
+      "description": "An agent loop for Claude Code where \"done\" means proven: a hook runs your checks after every change, keeps only what improves the score, and rolls back the rest.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/localixai/plugins/tree/bfb6304c04c23af95682ac134416d0c24894d7ae/plugins/localix-loop",
+      "author": {
+        "name": "localixai",
+        "url": "https://github.com/localixai"
+      },
+      "icon": "https://github.com/localixai.png"
+    },
+    {
       "name": "mattpocock-skills",
       "source": "./plugins/mattpocock-skills/mattpocock-skills",
       "version": "1.3.1",
