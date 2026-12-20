@@ -1,0 +1,520 @@
+{
+  "id": "aws-agent-toolkit-for-aws/aws-agents",
+  "sourceId": "aws-agent-toolkit-for-aws",
+  "name": "aws-agents",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "template",
+  "description": "Build, deploy, and operate AI agents on AWS. Skills for scaffolding agents with Amazon Bedrock AgentCore (Strands, LangGraph), connecting tools via Gateway and MCP, multi-agent and A2A orchestration, ",
+  "source": {
+    "repo": "aws/agent-toolkit-for-aws",
+    "commit": "0d6167ad2e6dfb858098c4162fe74d04c975532f",
+    "path": "plugins/aws-agents",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/aws/agent-toolkit-for-aws/tree/0d6167ad2e6dfb858098c4162fe74d04c975532f/plugins/aws-agents",
+  "author": {
+    "name": "aws",
+    "url": "https://github.com/aws"
+  },
+  "components": {
+    "skills": 9,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/browser.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/code-interpreter.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/integrate.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/local-vs-deployed.md",
+        "blocks": 2,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/memory.md",
+        "blocks": 12,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/migrate.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/multi-agent.md",
+        "blocks": 18,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/payments.md",
+        "blocks": 19,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/request-headers.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/teardown.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-build/references/vpc.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-build/scripts/process_payment_tool.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-build/scripts/setup_payment_user.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-connect/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-connect/references/policy.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-debug/SKILL.md",
+        "blocks": 29,
+        "langs": [
+          "bash",
+          "python",
+          "dockerfile"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-debug/references/doctor.md",
+        "blocks": 13,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-deploy/SKILL.md",
+        "blocks": 14,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-deploy/references/versioning.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-get-started/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-get-started/references/example-support-agent.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-harden/SKILL.md",
+        "blocks": 18,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-harden/references/limits.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-optimize/references/cost.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-optimize/references/evals.md",
+        "blocks": 17,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-optimize/references/observability.md",
+        "blocks": 4,
+        "langs": [
+          "dockerfile",
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-pay/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-pay/packages/openclaw/PUBLISHING.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-pay/packages/openclaw/README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/runtime/agentcore_bridge.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/scripts/stage-skill.mjs"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-pay/packages/openclaw/skills/agents-pay/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/src/bridge.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/src/config.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/src/index.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/src/payments.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/src/x402.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/test/security.test.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/test/test_agentcore_bridge.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/packages/openclaw/test/test_setup_openclaw.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-pay/references/openclaw-setup.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-pay/references/operator-guide.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-pay/references/security-model.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-pay/references/setup.md",
+        "blocks": 11,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agents-pay/references/troubleshooting.md",
+        "blocks": 14,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/scripts/agents_pay_admin.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/scripts/test_portability.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/scripts/test_resource_resolution.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/scripts/test_x402_policy.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/scripts/x402_fetch.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/scripts/x402_fetch_cli.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/agents-pay/scripts/x402_policy.py"
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/agents-debug/references/doctor.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 83,
+            "detail": "curl -lssf https://astral.sh/uv/install.sh | sh"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/agents-pay/scripts/agents_pay_admin.py",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 225,
+            "detail": "os.chmod("
+          },
+          {
+            "id": "exec-bit",
+            "line": 229,
+            "detail": "fchmod("
+          },
+          {
+            "id": "exec-bit",
+            "line": 238,
+            "detail": "os.chmod("
+          },
+          {
+            "id": "exec-bit",
+            "line": 399,
+            "detail": "chmod 700"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/agents-pay/scripts/test_x402_policy.py",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 781,
+            "detail": "chmod(0o700"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/agents-pay/scripts/x402_policy.py",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 188,
+            "detail": "chmod 700"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "6617a634b284c69433d929286bd109e6ac87034fa789320d4c4a19c23ebfa666",
+  "omittedFiles": 0,
+  "outputHash": "eae8ea3cfdb147dde93597c10b4ac29424f0d9f68b9e9a8aff66ad85af767c25",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agents-build/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agents-connect/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agents-debug/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agents-deploy/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agents-get-started/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agents-harden/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agents-optimize/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agents-pay/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agents-pay/packages/openclaw/skills/agents-pay/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 9,
+  "harvestedAt": "2026-12-20T04:46:05.690Z"
+}
