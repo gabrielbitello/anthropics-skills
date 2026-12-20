@@ -1,0 +1,1499 @@
+{
+  "id": "googlechrome-modern-web-guidance/modern-web-guidance",
+  "sourceId": "googlechrome-modern-web-guidance",
+  "name": "modern-web-guidance",
+  "version": "1.0.3",
+  "upstreamVersion": "1.0.3",
+  "category": "other",
+  "description": "Keep your coding agent up to date with the latest web best practices",
+  "source": {
+    "repo": "GoogleChrome/modern-web-guidance",
+    "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/GoogleChrome/modern-web-guidance/tree/9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+  "author": {
+    "name": "GoogleChrome",
+    "url": "https://github.com/GoogleChrome"
+  },
+  "components": {
+    "skills": 2,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 13,
+        "langs": [
+          "shell"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/SKILL.md",
+        "blocks": 14,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/api-calling.md",
+        "blocks": 2,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/auth-identity.md",
+        "blocks": 6,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/content-scripts.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/context-menus.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/csp-sandbox.md",
+        "blocks": 5,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/declarative-net-request.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/devtools.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/icons.md",
+        "blocks": 3,
+        "langs": [
+          "python",
+          "js",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/media-capture.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/message-passing.md",
+        "blocks": 8,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/omnibox.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/permissions.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/popup-ui.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/prompt-api.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/service-worker.md",
+        "blocks": 7,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/side-panel.md",
+        "blocks": 7,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/storage.md",
+        "blocks": 2,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/tab-management.md",
+        "blocks": 7,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/extensions/user-scripts.md",
+        "blocks": 10,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-extensions/references/webstore/review-checklist.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/accessibility/accessibility.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/accessibility/accessible-error-announcement.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/built-in-ai/language-detection.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/built-in-ai/language-model.md",
+        "blocks": 8,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/built-in-ai/prompt-api.md",
+        "blocks": 8,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/built-in-ai/summarizer.md",
+        "blocks": 6,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/built-in-ai/translator.md",
+        "blocks": 4,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/css/animate-to-intrinsic-sizes.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/css/atrule-support-conditionals.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/css/calculate-with-intrinsic-sizes.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/css/child-state-based-styling.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/css/content-based-styling.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/css/design-token-reactivity.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/css/dynamic-sibling-styling.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/css/style-parent-with-has.md",
+        "blocks": 3,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/animated-select-picker.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/brand-consistent-forms.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/branded-select-styling.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/custom-select-picker-layouts.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/form-fields-automatically-fit-contents.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/forms.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/ime-safe-enter-submit.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/required-field-feedback.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/rich-media-picker.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/select-menu-interaction.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/slider.md",
+        "blocks": 2,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/sms-otp-form.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/switch.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/forms/validate-input-after-interaction.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/html/accessible-web-components.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/html/custom-elements.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/html/form-associated-custom-elements.md",
+        "blocks": 2,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/html/prerendering-custom-elements.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/html/shadow-dom.md",
+        "blocks": 4,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/js/calculate-event-differentials.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/js/capture-location-agnostic-data.md",
+        "blocks": 5,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/js/coordinate-global-events.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/js/js.md",
+        "blocks": 10,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/js/sort-high-precision-timestamps.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/js/support-global-calendar-systems.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/batch-analytics-events.md",
+        "blocks": 2,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/break-up-long-tasks.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/calculate-total-foreground-time.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/conditional-async-dependencies.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/custom-ml-model-inference.md",
+        "blocks": 10,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/data-parallel-computation.md",
+        "blocks": 12,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/defer-work-until-scroll-ends.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/deprioritize-background-fetches.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/detect-initial-visibility-state.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/efficient-background-processing.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/faster-spa-view-transitions.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/flicker-free-client-side-ab-testing.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/full-session-analytics.md",
+        "blocks": 2,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/identify-heavy-scripts.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/identify-inp-causes.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/interaction-paint-timing.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/interactions-in-complex-layouts.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/large-scene-rendering.md",
+        "blocks": 9,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/lazy-load-video-and-audio.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/out-of-order-html-streaming.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/performance.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/performance/schedule-tasks-by-priority.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/privacy/privacy.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/pwa/install-web-app.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/client-side-encryption.md",
+        "blocks": 7,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/digital-signatures.md",
+        "blocks": 6,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/local-network-access.md",
+        "blocks": 4,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/passkey-authentication.md",
+        "blocks": 4,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/passkey-conditional-create.md",
+        "blocks": 4,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/passkey-management.md",
+        "blocks": 6,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/passkey-reauthentication.md",
+        "blocks": 4,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/passkey-registration.md",
+        "blocks": 4,
+        "langs": [
+          "typescript",
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/quick-sign-ins.md",
+        "blocks": 5,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/restrict-outbound-connections.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/sanitize-untrusted-html.md",
+        "blocks": 4,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/secure-external-subresources.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/security.md",
+        "blocks": 6,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/trusted-types.md",
+        "blocks": 5,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/validate-origins.md",
+        "blocks": 4,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/security/verify-email-ownership.md",
+        "blocks": 4,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-atoms/carousel-slide-effects.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-atoms/position-aware-tooltips.md",
+        "blocks": 2,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-atoms/pull-to-reveal.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-atoms/scroll-position-aware-elements.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-atoms/scrollability-affordance-hints.md",
+        "blocks": 2,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-atoms/shrinking-header-on-scroll.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-atoms/single-line-overflow.md",
+        "blocks": 2,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-atoms/state-aware-sticky-headers.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-atoms/viewport-aware-dropdowns.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/2d-panning.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/animate-element-entry-exit.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/animate-to-from-top-layer.md",
+        "blocks": 4,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/carousel-snap-highlights.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/consistent-cross-document-transitions.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/cross-document-transitions.md",
+        "blocks": 3,
+        "langs": [
+          "js",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/custom-button-actions.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/declarative-dialog-popover-control.md",
+        "blocks": 4,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/directional-navigation-transitions.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/drag.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/dynamic-sibling-animations.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/dynamic-sort.md",
+        "blocks": 4,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/group-element-transitions.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/highlight-text-ranges.md",
+        "blocks": 6,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/interactive-content-reveal.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/interest-triggered-action-previews.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/interest-triggered-tooltips.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/light-dismiss-a-dialog.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/motion.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/move-dom-element-without-losing-state.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/parallax-scroll-effects.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/persistent-top-layer-ui.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/physics-based-easing.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/same-document-transitions.md",
+        "blocks": 4,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/scoped-component-transitions.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-completion-effects.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-snap-realtime-feedback.md",
+        "blocks": 5,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-snap-state-sync.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/scroll-target-on-load.md",
+        "blocks": 2,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/scrollytelling.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/search-hidden-content.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/sortable-table.md",
+        "blocks": 5,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/swipe-to-remove.md",
+        "blocks": 5,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/swipe-to-reveal.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/accordion.md",
+        "blocks": 4,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/app-menus.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/carousel.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/checkbox.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/context-menu.md",
+        "blocks": 7,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/copy-button.md",
+        "blocks": 7,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/dialog.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/hovercard.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/menu.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/navbar.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/navigation-drawer.md",
+        "blocks": 6,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/persistent-app-tours.md",
+        "blocks": 4,
+        "langs": [
+          "javascript",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/persistent-toast-notifications.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/progress-ring.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/stack-drill-down.md",
+        "blocks": 9,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/tabs.md",
+        "blocks": 5,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/ui-components/toolbar.md",
+        "blocks": 6,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/user-experience/content-first-noise-reduction.md",
+        "blocks": 3,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/user-experience/natural-interactions.md",
+        "blocks": 2,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/visual-design/apply-webgl-shaders.md",
+        "blocks": 7,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/visual-design/equal-width-text-lines.md",
+        "blocks": 1,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/visual-design/export-html-media-from-canvas.md",
+        "blocks": 10,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/visual-design/expose-canvas-content-to-browser-features.md",
+        "blocks": 10,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/visual-design/interactive-content-in-3d-scenes.md",
+        "blocks": 12,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/wasm/cpp-on-the-web.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/webmcp/agentic-forms.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-web-guidance/guides/webmcp/agentic-javascript-tools.md",
+        "blocks": 17,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/modern-web-guidance/guides/ui-behaviors/swipe-to-remove.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 297,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 297,
+            "detail": "es root"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/modern-web-guidance/guides/wasm/cpp-on-the-web.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 8,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 29,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 163,
+            "detail": "emcc"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2f0079b01672c22eb551738ba516ee860e90b4401092aacae237e1c1dcbdd2f9",
+  "omittedFiles": 0,
+  "outputHash": "75e132feb55c9ae20ab75240b442701835789c084e738e89a7a6c0a068a4ef37",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "skills/modern-web-guidance/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:45:48.556Z"
+}
