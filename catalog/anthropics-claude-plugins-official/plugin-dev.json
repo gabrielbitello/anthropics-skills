@@ -1,0 +1,448 @@
+{
+  "id": "anthropics-claude-plugins-official/plugin-dev",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "plugin-dev",
+  "version": "0.1.2",
+  "upstreamVersion": "0.1.2",
+  "category": "developer-tools",
+  "description": "Comprehensive toolkit for developing Claude Code plugins. Includes 7 expert skills covering hooks, MCP integration, commands, agents, and best practices. AI-assisted plugin creation and validation.",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/plugin-dev",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/plugin-dev",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 7,
+    "commands": 1,
+    "agents": 3,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/plugin-dev/create-plugin.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agent-development/examples/agent-creation-prompt.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/agent-development/scripts/validate-agent.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/command-development/examples/plugin-commands.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/command-development/references/interactive-commands.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/command-development/references/testing-strategies.md",
+        "blocks": 22,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/hook-development/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/hook-development/examples/load-context.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/hook-development/examples/validate-bash.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/hook-development/examples/validate-write.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/hook-development/references/advanced.md",
+        "blocks": 22,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/hook-development/references/migration.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/hook-development/references/patterns.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/hook-development/scripts/README.md",
+        "blocks": 13,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/hook-development/scripts/hook-linter.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/hook-development/scripts/test-hook.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/hook-development/scripts/validate-hook-schema.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/mcp-integration/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/mcp-integration/references/authentication.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/mcp-integration/references/tool-usage.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/plugin-settings/SKILL.md",
+        "blocks": 16,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/plugin-settings/examples/example-settings.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/plugin-settings/examples/read-settings-hook.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/plugin-settings/references/parsing-techniques.md",
+        "blocks": 28,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/plugin-settings/references/real-world-examples.md",
+        "blocks": 14,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/plugin-settings/scripts/parse-frontmatter.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/plugin-settings/scripts/validate-settings.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/plugin-structure/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/plugin-structure/examples/standard-plugin.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/plugin-structure/references/component-patterns.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/plugin-structure/references/manifest-reference.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/skill-development/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/skill-development/references/skill-creator-original.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/hook-development/references/patterns.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 142,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/hook-development/scripts/README.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 144,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/hook-development/scripts/hook-linter.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 38,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c611425bd65fbd8c61ddd42ecb58f57e01070234a52cd4d19c27dcf8b5d594f0",
+  "omittedFiles": 0,
+  "outputHash": "d38838554a2f6694ea95f39461d6121fa5a4523d4548a01edc8db222f4961d04",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "agents/agent-creator.md",
+      "count": 3
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/command-development/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/agent-creator.md",
+      "line": 32,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/create-plugin.md",
+      "line": 250,
+      "detail": ".claude/plugin-name.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/command-development/SKILL.md",
+      "line": 9,
+      "detail": ".claude/commands"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/command-development/SKILL.md",
+      "line": 65,
+      "detail": ".claude/commands"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/command-development/SKILL.md",
+      "line": 72,
+      "detail": "~/.claude/commands"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/command-development/SKILL.md",
+      "line": 91,
+      "detail": ".claude/commands"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/command-development/SKILL.md",
+      "line": 361,
+      "detail": ".claude/commands"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/command-development/SKILL.md",
+      "line": 376,
+      "detail": ".claude/commands"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/hook-development/SKILL.md",
+      "line": 104,
+      "detail": ".claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/hook-development/SKILL.md",
+      "line": 550,
+      "detail": ".claude/plugin-config.json"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/hook-development/SKILL.md",
+      "line": 329,
+      "detail": "CLAUDE_CODE_REMOTE"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/plugin-settings/SKILL.md",
+      "line": 3,
+      "detail": ".claude/plugin-name.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/plugin-settings/SKILL.md",
+      "line": 11,
+      "detail": ".claude/plugin-name.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/plugin-settings/SKILL.md",
+      "line": 14,
+      "detail": ".claude/plugin-name.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/plugin-settings/SKILL.md",
+      "line": 44,
+      "detail": ".claude/my-plugin.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/plugin-settings/SKILL.md",
+      "line": 71,
+      "detail": ".claude/my-plugin.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/plugin-settings/SKILL.md",
+      "line": 112,
+      "detail": ".claude/my-plugin.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/plugin-settings/SKILL.md",
+      "line": 129,
+      "detail": ".claude/my-plugin.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/plugin-settings/SKILL.md",
+      "line": 181,
+      "detail": ".claude/security-scan.local.md"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/plugin-settings/SKILL.md",
+      "line": 206,
+      "detail": ".claude/multi-agent-swarm.local.md"
+    }
+  ],
+  "compatWarningsTotal": 35,
+  "harvestedAt": "2026-12-20T00:22:45.502Z"
+}
