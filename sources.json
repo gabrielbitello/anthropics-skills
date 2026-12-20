@@ -385,6 +385,54 @@
       "maxPlugins": 5,
       "discovered": true,
       "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "stripe/ai",
+      "kind": "plugin",
+      "path": "providers/claude/plugin",
+      "name": "stripe",
+      "ref": "deae744bc0cbf6034b4b6f22f51c690b71a4e779",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
+      "kind": "plugin",
+      "name": "unreal-engine-skills-for-claude-code",
+      "ref": "0e27bde2b55c5d3f6948532f4296aaa3654d8f4b",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "TAJD/economist-style-guide-plugin",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "vshulcz/deja-vu",
+      "kind": "plugin",
+      "path": "claude-plugin",
+      "name": "deja-vu",
+      "ref": "8fbf4e8d71826a28db52be416349c682298bc9cf",
+      "via": "wshobson/agents",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "DNYoussef/context-cascade",
+      "kind": "agents",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
     }
   ],
   "blocked": {
