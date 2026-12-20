@@ -1,0 +1,86 @@
+{
+  "id": "obsidianmd-obsidian-skills/obsidian",
+  "sourceId": "obsidianmd-obsidian-skills",
+  "name": "obsidian",
+  "version": "1.2.4",
+  "upstreamVersion": "1.2.4",
+  "category": "productivity",
+  "description": "Work with local Obsidian vaults using the Obsidian CLI and skills for Markdown, Bases, Canvas, Sync and Publish, web extraction, and templates.",
+  "source": {
+    "repo": "obsidianmd/obsidian-skills",
+    "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "path": "plugins/obsidian",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian",
+  "author": {
+    "name": "obsidianmd",
+    "url": "https://github.com/obsidianmd"
+  },
+  "components": {
+    "skills": 7,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/defuddle/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/knap/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/obsidian-cli/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/obsidian-headless/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/obsidian-cli/SKILL.md",
+        "hits": [
+          {
+            "id": "en-remote-instructions",
+            "line": 12,
+            "detail": "check availability. if the command is missing, explain how to turn on the cli using https://"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "7c8af64e1999a754aad8c10e5f74e54a02bdc260610421e93a16b1c2cbccd3f3",
+  "omittedFiles": 0,
+  "outputHash": "569b05d9a5b59f7dfb553d48eb974d3117a46567bd0cc92379b7a2320fac6e09",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T00:23:16.494Z"
+}
