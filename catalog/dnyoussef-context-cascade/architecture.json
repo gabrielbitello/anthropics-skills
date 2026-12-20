@@ -1,0 +1,55 @@
+{
+  "id": "dnyoussef-context-cascade/architecture",
+  "sourceId": "dnyoussef-context-cascade",
+  "name": "architecture",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Use for designing system structure, boundaries, and integration points.",
+  "source": {
+    "repo": "DNYoussef/context-cascade",
+    "commit": "8c12bb178f0aab4a9c52b8645d3972e6de5e659b",
+    "path": "agents/architecture.md",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/DNYoussef/context-cascade/tree/8c12bb178f0aab4a9c52b8645d3972e6de5e659b/agents/architecture.md",
+  "author": {
+    "name": "DNYoussef",
+    "url": "https://github.com/DNYoussef"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ac163102bce48d041c35d6e0409538f2f82831af893efe41258cc94873cba565",
+  "omittedFiles": 0,
+  "outputHash": "df3719999aaac0b8d080e89a88df837869bbf122c85395ad992a9972ba6329b8",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/architecture.md",
+      "line": 19,
+      "detail": ".claude/library"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/architecture.md",
+      "line": 20,
+      "detail": ".claude/docs"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T04:47:46.254Z"
+}
