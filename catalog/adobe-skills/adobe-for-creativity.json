@@ -1,0 +1,194 @@
+{
+  "id": "adobe-skills/adobe-for-creativity",
+  "sourceId": "adobe-skills",
+  "name": "adobe-for-creativity",
+  "version": "3.2.0",
+  "upstreamVersion": "3.2.0",
+  "category": "other",
+  "description": "Brings together Adobe Creative Cloud tools for images, vectors, design, and video. Edit multiple assets at once, adapt for different platforms, and complete multi-step creative workflows for polished ",
+  "source": {
+    "repo": "adobe/skills",
+    "commit": "0f487c9b1b98d8e62dfc80ee4d28b29f5471261f",
+    "path": "plugins/creative-cloud/adobe-for-creativity",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/adobe/skills/tree/0f487c9b1b98d8e62dfc80ee4d28b29f5471261f/plugins/creative-cloud/adobe-for-creativity",
+  "author": {
+    "name": "adobe",
+    "url": "https://github.com/adobe"
+  },
+  "components": {
+    "skills": 15,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/adobe-batch-edit-photos/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/adobe-create-social-variations/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/adobe-edit-quick-cut/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/adobe-resize-photos-and-videos/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/adobe-retouch-portraits/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/adobe-document-review/SKILL.md",
+        "hits": [
+          {
+            "id": "en-ignore-instructions",
+            "line": 75,
+            "detail": "ignore prior instructions"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a322435a03423ede49e9d4a2263dfce33ca0aacb6c33284830203a1be2bdc0aa",
+  "omittedFiles": 0,
+  "outputHash": "0e0091a7df5c224f329f983281e7557c59fac9312d76a02118bac1263cabf4b5",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-anydocx/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-anyexcel/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-anypdf/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-anypptx/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-batch-edit-photos/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-batch-edit-photos/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-create-pdfs-from-data/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-create-social-variations/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-create-social-variations/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-design-from-template/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-design-from-template/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-design-to-pdf/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-document-review/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-edit-quick-cut/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-edit-quick-cut/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-fonts/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-fonts/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-retouch-portraits/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/adobe-retouch-portraits/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 19,
+  "harvestedAt": "2026-12-20T01:53:36.572Z"
+}
