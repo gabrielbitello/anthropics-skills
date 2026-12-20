@@ -1,0 +1,69 @@
+{
+  "id": "wshobson-agents/tdd-workflows",
+  "sourceId": "wshobson-agents",
+  "name": "tdd-workflows",
+  "version": "1.3.2",
+  "upstreamVersion": "1.3.2",
+  "category": "developer-tools",
+  "description": "Test-driven development methodology with red-green-refactor cycles and code review",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/tdd-workflows",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/tdd-workflows",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 4,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/tdd-workflows/tdd-refactor.md",
+        "blocks": 2,
+        "langs": [
+          "typescript"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d07a1d6ae99382185181242ae82149d9a7613cf07a2837525d2f5569136ddb45",
+  "omittedFiles": 0,
+  "outputHash": "4d052a0d1883aba9e3b6e9d4dbe2317546dae4afe97be9cd1f613875f5d2952f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 4
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-reviewer.md",
+      "line": 4,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/tdd-orchestrator.md",
+      "line": 4,
+      "detail": "model: opus"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T00:22:52.460Z"
+}
