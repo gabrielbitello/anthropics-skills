@@ -1,0 +1,85 @@
+{
+  "id": "anthropics-claude-plugins-official/feature-dev",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "feature-dev",
+  "version": "1.0.1",
+  "upstreamVersion": "1.0.1",
+  "category": "developer-tools",
+  "description": "Comprehensive feature development workflow with specialized agents for codebase exploration, architecture design, and quality review",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/feature-dev",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/feature-dev",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 1,
+    "agents": 3,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d1b4a9a780803d08abd417c43313a28f0d8411520ee90d8b76e321a0a32bfb59",
+  "omittedFiles": 0,
+  "outputHash": "92555f9a528e07281989fc1e091029cbfce72ef445cb4e8ad37f6c2a559ef20c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "agents/code-architect.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "agents/code-reviewer.md",
+      "count": 2
+    },
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-architect.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-explorer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-reviewer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 3,
+  "harvestedAt": "2026-12-20T00:22:42.443Z"
+}
