@@ -1,0 +1,54 @@
+{
+  "id": "exa-labs-exa-mcp-server/exa",
+  "sourceId": "exa-labs-exa-mcp-server",
+  "name": "exa",
+  "version": "3.4.1",
+  "upstreamVersion": "3.4.1",
+  "category": "productivity",
+  "description": "Connect AI agents to Exa for web search, content fetching, and multi-step research.",
+  "source": {
+    "repo": "exa-labs/exa-mcp-server",
+    "commit": "15ffb50519e719dc791cdc750ce5ed1934c0a1ed",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/exa-labs/exa-mcp-server/tree/15ffb50519e719dc791cdc750ce5ed1934c0a1ed",
+  "author": {
+    "name": "exa-labs",
+    "url": "https://github.com/exa-labs"
+  },
+  "components": {
+    "skills": 2,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".claude-plugin/plugin.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "5e757649caad8a6dbb6814bba513a19ef61d707ee9e19109e1d84c75bbfd5fad",
+  "omittedFiles": 0,
+  "outputHash": "d74161037306cd25727d66f6b3de6df374cf435ae5150e053caac86bc1cd14a8",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:45:54.851Z"
+}
