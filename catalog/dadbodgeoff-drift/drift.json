@@ -1,0 +1,61 @@
+{
+  "id": "dadbodgeoff-drift/drift",
+  "sourceId": "dadbodgeoff-drift",
+  "name": "drift",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0-dev",
+  "category": "productivity",
+  "description": "Learned conventions for Claude Code: rules before writing, advice after editing, and a block at the end of the turn for conventions you set to block.",
+  "source": {
+    "repo": "dadbodgeoff/drift",
+    "commit": "d6b49c1393fa8d3b8172ba8a11aa0f92c055f3c9",
+    "path": "integrations/claude-code",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/dadbodgeoff/drift/tree/d6b49c1393fa8d3b8172ba8a11aa0f92c055f3c9/integrations/claude-code",
+  "author": {
+    "name": "dadbodgeoff",
+    "url": "https://github.com/dadbodgeoff"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c05e90b74e3c4c33387ea01464e1ff5b1b8427a24d212bc18dccbdecc1363e04",
+  "omittedFiles": 0,
+  "outputHash": "bbabe7f36dff6eb78f077887204ecd13599bb1dbd6fa42e3b1f534a85ad38775",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "hook-event-unsupported",
+      "file": "hooks/hooks.json",
+      "detail": "SessionEnd"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/drift/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T03:31:17.906Z"
+}
