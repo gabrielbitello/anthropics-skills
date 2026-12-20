@@ -693,6 +693,18 @@
       }
     },
     {
+      "name": "javascript-typescript",
+      "source": "./plugins/wshobson-agents/javascript-typescript",
+      "version": "1.2.5",
+      "description": "JavaScript and TypeScript development with ES6+, Node.js, React, and modern web frameworks",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/javascript-typescript",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
       "name": "kubernetes-operations",
       "source": "./plugins/wshobson-agents/kubernetes-operations",
       "version": "1.2.4",
