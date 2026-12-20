@@ -1,0 +1,61 @@
+{
+  "id": "phuryn-product-engineering/product",
+  "sourceId": "phuryn-product-engineering",
+  "name": "product",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Decide what to build before building it: find where the work stands, research an idea and propose hypotheses with their sources in one artifact with key screens, then competitors and segments, the val",
+  "source": {
+    "repo": "phuryn/product-engineering",
+    "commit": "1484dda9c0316d109096477793c0d376b2baa6e4",
+    "path": "product",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/product",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 8,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a5508bef8217cb683e8adffc50e54ba5dd0b3a725bcf7299093d702cc25b7257",
+  "omittedFiles": 0,
+  "outputHash": "e41a53a36d84f509b9bd0cac62e062a5e157de5bdaf78cf07e9a07322c381165",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/start-here/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/start-here/SKILL.md",
+      "detail": "disable-model-invocation"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T02:54:01.111Z"
+}
