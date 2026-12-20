@@ -1,0 +1,55 @@
+{
+  "id": "dnyoussef-context-cascade/byzantine-coordinator",
+  "sourceId": "dnyoussef-context-cascade",
+  "name": "byzantine-coordinator",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Use for coordinating under adversarial or unreliable conditions with Byzantine tolerance.",
+  "source": {
+    "repo": "DNYoussef/context-cascade",
+    "commit": "8c12bb178f0aab4a9c52b8645d3972e6de5e659b",
+    "path": "agents/byzantine-coordinator.md",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/DNYoussef/context-cascade/tree/8c12bb178f0aab4a9c52b8645d3972e6de5e659b/agents/byzantine-coordinator.md",
+  "author": {
+    "name": "DNYoussef",
+    "url": "https://github.com/DNYoussef"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "1304657af2b017f61f31b7457fe6250af9ede81947fe462dc22fc23542489812",
+  "omittedFiles": 0,
+  "outputHash": "878b787ab52f20aab3590f1d9dabca468077cfbdb80f3258d022d730b1a520c4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/byzantine-coordinator.md",
+      "line": 19,
+      "detail": ".claude/library"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/byzantine-coordinator.md",
+      "line": 20,
+      "detail": ".claude/docs"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T04:47:46.505Z"
+}
