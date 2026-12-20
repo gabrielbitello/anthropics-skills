@@ -1,0 +1,11 @@
+{
+  "name": "charcoal",
+  "version": "0.1.0",
+  "description": "Set up @charcoal-ui in an app, choose the right token for a color, text style, spacing, radius or border, and turn a Figma link into files a teammate can build from without any Figma access of their o",
+  "author": {
+    "name": "pixiv",
+    "url": "https://github.com/pixiv"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/pixiv/charcoal/tree/f36e45f45aa49e2bf86f9677f66ed7477d97bd86"
+}
