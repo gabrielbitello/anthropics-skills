@@ -1,0 +1,69 @@
+{
+  "id": "anthropics-claude-plugins-official/agent-sdk-dev",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "agent-sdk-dev",
+  "version": "1.0.1",
+  "upstreamVersion": "1.0.1",
+  "category": "developer-tools",
+  "description": "Development kit for working with the Claude Agent SDK",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/agent-sdk-dev",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/agent-sdk-dev",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 1,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "77ae1839eb27d4ec7559a6fb1d2269ea0471bb76b05d974462ae02d6ac70a889",
+  "omittedFiles": 0,
+  "outputHash": "9462055c487a10f3fff1c340841e7d0d0d52497f46a5679a1866cc77e9801dda",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/agent-sdk-verifier-py.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/agent-sdk-verifier-ts.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T00:22:36.773Z"
+}
