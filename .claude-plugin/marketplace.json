@@ -384,6 +384,19 @@
       }
     },
     {
+      "name": "aws-agents",
+      "source": "./plugins/aws-agent-toolkit-for-aws/aws-agents",
+      "version": "1.0.0",
+      "description": "Build, deploy, and operate AI agents on AWS. Skills for scaffolding agents with Amazon Bedrock AgentCore (Strands, LangGraph), connecting tools via Gateway and MCP, multi-agent and A2A orchestration, ",
+      "category": "template",
+      "homepage": "https://github.com/aws/agent-toolkit-for-aws/tree/0d6167ad2e6dfb858098c4162fe74d04c975532f/plugins/aws-agents",
+      "author": {
+        "name": "aws",
+        "url": "https://github.com/aws"
+      },
+      "icon": "https://github.com/aws.png"
+    },
+    {
       "name": "atomic-agents",
       "source": "./plugins/brainblend-ai-atomic-agents/atomic-agents",
       "version": "2.2.0",
