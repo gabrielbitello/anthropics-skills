@@ -1,0 +1,90 @@
+{
+  "id": "wshobson-agents/code-refactoring",
+  "sourceId": "wshobson-agents",
+  "name": "code-refactoring",
+  "version": "1.2.2",
+  "upstreamVersion": "1.2.2",
+  "category": "utilities",
+  "description": "Code cleanup, refactoring automation, and technical debt management with context restoration",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/code-refactoring",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/code-refactoring",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 3,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/code-refactoring/context-restore.md",
+        "blocks": 4,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/code-refactoring/refactor-clean.md",
+        "blocks": 17,
+        "langs": [
+          "python",
+          "typescript",
+          "java",
+          "go",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/code-refactoring/tech-debt.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "8c16686d2a3c982c39c0992ca344b71986bec97eaf6e088cfb76622f7ba97e3e",
+  "omittedFiles": 0,
+  "outputHash": "a6c60e9ca8b214d04bf96187fd9518b0b5b02adbd19cc774afdee555aaa3be03",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-reviewer.md",
+      "line": 4,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/legacy-modernizer.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T00:22:52.731Z"
+}
