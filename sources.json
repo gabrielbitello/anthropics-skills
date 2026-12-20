@@ -1,5 +1,5 @@
 {
-  "about": "Sources in `sources` are trusted: their prose-only plugins go straight to main. `discovery` lets the harvester admit new sources by itself (GitHub topics and the external plugins listed by trusted marketplaces); whatever it admits is marked `discovered: true` and everything it produces goes through a PR. `blocked` is never harvested.",
+  "about": "Sources in `sources` are trusted: their prose-only plugins go straight to main. `discovery` lets the harvester admit new sources by itself: GitHub topics, code search for the shape of a file (`codeSearch`, which reaches repositories no topic or list covers), and the external plugins listed by trusted marketplaces. Whatever it admits is marked `discovered: true` and everything it produces goes through a PR. `blocked` is never harvested.",
   "discovery": {
     "enabled": true,
     "topics": [
@@ -10,6 +10,12 @@
       "mcp-server",
       "model-context-protocol",
       "agent-skills"
+    ],
+    "codeSearch": [
+      "filename:marketplace.json path:.claude-plugin",
+      "filename:plugin.json path:.claude-plugin",
+      "filename:.mcp.json",
+      "filename:SKILL.md path:skills"
     ],
     "maxNewPerRun": 3,
     "maxSources": 60,

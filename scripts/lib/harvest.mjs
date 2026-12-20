@@ -56,6 +56,12 @@ const githubRemote = {
   async searchRepositories(query, sort = 'stars') {
     return (await github(`/search/repositories?q=${encodeURIComponent(query)}&sort=${sort}&order=desc&per_page=100`)).items ?? [];
   },
+  // Repositories that hold a file of a given shape, most recently indexed first: what finds
+  // the ones nobody tagged with a topic. Only the first page; discovery admits a few per run.
+  async searchCode(query) {
+    const res = await github(`/search/code?q=${encodeURIComponent(query)}&sort=indexed&order=desc&per_page=100`);
+    return [...new Set((res.items ?? []).map((item) => item.repository?.full_name).filter(Boolean))];
+  },
   download,
 };
 
@@ -76,6 +82,7 @@ function cachedRemote(remote) {
     },
     download: (repo, commit, path) => remote.download(repo, commit, path),
     searchRepositories: (query, sort) => remote.searchRepositories(query, sort),
+    searchCode: (query) => remote.searchCode(query),
     async text(repo, commit, path) {
       return decodeText(await remote.download(repo, commit, path));
     },
@@ -538,12 +545,26 @@ async function discover(ctx, trusted) {
   } catch (err) {
     ctx.report.leads.push({ repo: 'topic search', why: err.message });
   }
-  // Both kinds of lead take turns, so neither starves the other.
+  // The same without a topic: repositories that hold a file of a given shape. Nobody had to
+  // list them, so this is where the ones nobody knows come from.
+  const fromCode = [];
+  const seenCode = new Set();
+  try {
+    for (const query of settings.codeSearch ?? []) {
+      for (const repo of await ctx.remote.searchCode(query)) {
+        if (seenCode.has(repo)) continue;
+        seenCode.add(repo);
+        fromCode.push({ repo, kind: 'repo', via: `code: ${query}` });
+      }
+    }
+  } catch (err) {
+    ctx.report.leads.push({ repo: 'code search', why: err.message });
+  }
+  // The kinds of lead take turns, so none starves the others.
   const fromMarketplaces = ctx.leads.map((lead) => ({ ...lead, kind: 'plugin' }));
   const leads = [];
-  for (let i = 0; i < Math.max(fromTopics.length, fromMarketplaces.length); i++) {
-    if (fromTopics[i]) leads.push(fromTopics[i]);
-    if (fromMarketplaces[i]) leads.push(fromMarketplaces[i]);
+  for (let i = 0; i < Math.max(fromTopics.length, fromMarketplaces.length, fromCode.length); i++) {
+    for (const feeder of [fromTopics, fromMarketplaces, fromCode]) if (feeder[i]) leads.push(feeder[i]);
   }
 
   const admitted = [];

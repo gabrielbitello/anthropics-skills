@@ -384,6 +384,27 @@ test('topic discovery infers the kind of what it admits', async (t) => {
   assert.equal(report.review.filter((i) => i.forced).length, 3);
 });
 
+test('code search finds repositories no topic lists', async (t) => {
+  const world = {
+    ...fakeWorld({
+      'acme/mkt': { LICENSE: MIT, '.claude-plugin/marketplace.json': listing('known') },
+      'acme/hidden': { LICENSE: MIT, '.claude-plugin/marketplace.json': listing('secret'), ...prosePlugin('secret', 'A quiet plugin') },
+    }),
+    // the same repository comes back from two searches; a known one comes back too
+    searchCode: async (q) => (q.startsWith('filename:plugin') ? ['acme/hidden'] : ['acme/mkt', 'acme/hidden', 'acme/hidden']),
+  };
+  const root = makeRoot({
+    sources: { sources: [{ repo: 'acme/mkt', kind: 'marketplace' }], discovery: { enabled: true, codeSearch: ['filename:marketplace.json', 'filename:plugin.json'], maxNewPerRun: 3, maxPluginsPerSource: 5 } },
+  });
+  cleanup(t, root);
+
+  const report = await run(root, world);
+  assert.deepEqual(report.discoveredSources, [{ repo: 'acme/hidden', kind: 'marketplace', via: 'code: filename:marketplace.json' }]);
+  assert.deepEqual(report.review.map((i) => [i.id, i.forced]), [['acme-hidden/secret', true]]);
+  const calls = readJson(join(root, 'sources.json')).sources.at(-1);
+  assert.equal(calls.via, 'code: filename:marketplace.json');
+});
+
 test('new code in an accepted plugin sends it back to a PR with a bumped version', async (t) => {
   const repo = {
     LICENSE: MIT,

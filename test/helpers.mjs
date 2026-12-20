@@ -20,6 +20,7 @@ export function fakeWorld(repos) {
       return Buffer.from(content);
     },
     searchRepositories: async () => [],
+    searchCode: async () => [],
   };
 }
 

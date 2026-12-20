@@ -136,15 +136,27 @@ the dictionary grows.
 
 With `discovery.enabled`, every harvest admits new sources on its own, at most
 `maxNewPerRun` per run and `maxSources` in total. The hunt covers every shape a component
-takes: each topic in `discovery.topics` is searched twice — once ordered by stars (the
-famous), once by last update (the active that never trended) — and a repository joins by
-what it is, read from its tree: a marketplace, a whole-repository plugin (an MCP server
-keeps its `.mcp.json` at the root), a skills repository (`skills/<name>/SKILL.md`), or a
-wiki of agent definitions. The external plugins that trusted marketplaces point at are
-leads too. The harvest skill looks further when asked. Admitted sources are appended to
-`sources.json` with `discovered: true` and everything they produce goes through a pull
-request; the license allowlist and the gate decide the rest. Delete one, or move it to
-`blocked`, to undo; remove the flag only for a source you have come to trust.
+takes and reaches beyond the lists: each topic in `discovery.topics` is searched twice — once
+ordered by stars (the famous), once by last update (the active that never trended) — and each
+query in `discovery.codeSearch` looks for repositories by the **shape of a file**
+(`marketplace.json`, `.mcp.json`, `SKILL.md`), most recently indexed first. A topic is a
+label the owner chose to put on; a file shape is not, so code search is where repositories
+that no topic or list covers come from. Either way a repository joins by what it is, read
+from its tree: a marketplace, a whole-repository plugin (an MCP server keeps its `.mcp.json`
+at the root), a skills repository (`skills/<name>/SKILL.md`), or a wiki of agent
+definitions. The external plugins that trusted marketplaces point at are leads too, and the
+kinds of lead take turns. The harvest skill looks further when asked. Admitted sources are
+appended to `sources.json` with `discovered: true` and everything they produce goes through
+a pull request; the license allowlist and the gate decide the rest. Delete one, or move it
+to `blocked`, to undo; remove the flag only for a source you have come to trust.
+
+## Icons
+
+Each plugin in `marketplace.json` carries an `icon`, a URL ZCode shows in its store. ZCode
+fills it in by itself for a plugin whose name is in its own icon catalog — every plugin of
+`claude-plugins-official` —, so those are listed without one and keep the logo people know.
+Every other plugin shows the GitHub avatar of its author. The field is generated with the
+rest of the file; never write it by hand.
 
 ## Running by hand
 

@@ -8,6 +8,10 @@ import { skillCategory } from './lib/category.mjs';
 import { NAME_RE, parseFrontmatter, readJson } from './lib/util.mjs';
 
 const KNOWN_CATEGORIES = new Set(['productivity', 'developer-tools', 'utilities', 'finance', 'legal', 'template', 'other']);
+// ZCode fills in the icon of a plugin it knows by name, from its own catalog: every plugin of
+// claude-plugins-official is in it. Any other plugin shows the GitHub avatar of its author.
+const ICONS_FROM_ZCODE = 'anthropics/claude-plugins-official';
+const iconOf = (entry) => (entry.author?.url && entry.source?.repo !== ICONS_FROM_ZCODE ? { icon: `${entry.author.url}.png` } : {});
 
 export function buildCatalog(root) {
   const plugins = [];
@@ -68,8 +72,9 @@ export function buildCatalog(root) {
           description: entry.description,
           category: entry.category,
           homepage: entry.homepage,
-          author: entry.author,
-        });
+        author: entry.author,
+        ...iconOf(entry),
+      });
       }
     }
   }

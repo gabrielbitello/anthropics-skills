@@ -6,6 +6,16 @@
   (`stars` and `updated`, so repos that never trended still show up):
   `gh api 'search/repositories?q=topic:claude-code-marketplace+fork:false+archived:false&sort=stars&per_page=100' --jq '.items[].full_name'`
   (topics configured in `sources.json`, under `discovery.topics`).
+- **GitHub code search, by the shape of a file** — what reaches repositories that no topic or
+  list covers; the harvester runs the same queries (`discovery.codeSearch`), most recently
+  indexed first:
+  `gh api -X GET search/code -f q='filename:marketplace.json path:.claude-plugin' -f sort=indexed -f order=desc -f per_page=100 --jq '.items[].repository.full_name'`
+  (also `filename:.mcp.json`, `filename:SKILL.md path:skills`). Search rate limit is 10 calls a minute.
+- **The public MCP registry** (`https://registry.modelcontextprotocol.io/v0/servers?limit=100`)
+  lists every published MCP server, newest included. Most are remote HTTP servers without a
+  repository: they cannot be harvested as they are, because the aggregator copies what a
+  repository holds and checks its license. Report them to the user as candidates, never wrap one on your own.
+- **npm** (`https://registry.npmjs.org/-/v1/search?text=keywords:mcp&size=100`): packages with a `links.repository` are leads like any other.
 - **Leads already in the report**: `unsupported` entries are external plugins that trusted marketplaces point at; `leads` lists repositories that were not admitted, with the reason.
 - **What the user names**: an `owner/repo`, a marketplace URL, or a plugin they saw.
 - One source at a time. `node scripts/harvest.mjs --dry-run --only owner/repo` shows what a repository would bring without touching anything else.
