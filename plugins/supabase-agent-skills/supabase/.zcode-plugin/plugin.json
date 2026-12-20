@@ -1,0 +1,11 @@
+{
+  "name": "supabase",
+  "version": "0.1.0",
+  "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, ",
+  "author": {
+    "name": "supabase",
+    "url": "https://github.com/supabase"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7"
+}
