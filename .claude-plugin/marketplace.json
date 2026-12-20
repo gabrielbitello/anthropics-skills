@@ -384,6 +384,19 @@
       }
     },
     {
+      "name": "atomic-agents",
+      "source": "./plugins/brainblend-ai-atomic-agents/atomic-agents",
+      "version": "2.2.0",
+      "description": "Skills plus explorer and reviewer subagents for building, scaffolding, debugging, understanding, and auditing applications with the Atomic Agents Python framework. Progressive-disclosure references fo",
+      "category": "developer-tools",
+      "homepage": "https://github.com/BrainBlend-AI/atomic-agents/tree/33d2ec94f42d4a65393a336e35edf21ee5700303/claude-plugin/atomic-agents",
+      "author": {
+        "name": "BrainBlend-AI",
+        "url": "https://github.com/BrainBlend-AI"
+      },
+      "icon": "https://github.com/BrainBlend-AI.png"
+    },
+    {
       "name": "deepeval",
       "source": "./plugins/confident-ai-deepeval/deepeval",
       "version": "1.0.0",
@@ -410,6 +423,19 @@
       "icon": "https://github.com/dadbodgeoff.png"
     },
     {
+      "name": "dogwood",
+      "source": "./plugins/dogwood-policy-dogwood/dogwood",
+      "version": "1.0.0",
+      "description": "Dogwood policy authoring tools: the autoformalize-policies skill (natural language → validated .dw policy, CLI-checked).",
+      "category": "other",
+      "homepage": "https://github.com/dogwood-policy/dogwood/tree/eea59a031e0d3429ac5c3b6deabda386e79a0a61",
+      "author": {
+        "name": "dogwood-policy",
+        "url": "https://github.com/dogwood-policy"
+      },
+      "icon": "https://github.com/dogwood-policy.png"
+    },
+    {
       "name": "canvas",
       "source": "./plugins/dvdsgl-claude-canvas/canvas",
       "version": "0.1.0",
@@ -421,6 +447,19 @@
         "url": "https://github.com/dvdsgl"
       },
       "icon": "https://github.com/dvdsgl.png"
+    },
+    {
+      "name": "exa",
+      "source": "./plugins/exa-labs-exa-mcp-server/exa",
+      "version": "3.4.1",
+      "description": "Connect AI agents to Exa for web search, content fetching, and multi-step research.",
+      "category": "productivity",
+      "homepage": "https://github.com/exa-labs/exa-mcp-server/tree/15ffb50519e719dc791cdc750ce5ed1934c0a1ed",
+      "author": {
+        "name": "exa-labs",
+        "url": "https://github.com/exa-labs"
+      },
+      "icon": "https://github.com/exa-labs.png"
     },
     {
       "name": "hf-cli",
