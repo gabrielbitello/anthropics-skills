@@ -553,6 +553,32 @@
       "icon": "https://github.com/modelcontextprotocol.png"
     },
     {
+      "name": "dotnet-csharpier",
+      "source": "./plugins/nikiforovall-claude-code-rules/dotnet-csharpier",
+      "version": "1.0.0",
+      "description": "Automatic CSharpier formatting for C# files after Claude writes or edits them",
+      "category": "developer-tools",
+      "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/dotnet-csharpier",
+      "author": {
+        "name": "NikiforovAll",
+        "url": "https://github.com/NikiforovAll"
+      },
+      "icon": "https://github.com/NikiforovAll.png"
+    },
+    {
+      "name": "handbook-dotnet",
+      "source": "./plugins/nikiforovall-claude-code-rules/handbook-dotnet",
+      "version": "1.20.1",
+      "description": ".NET development skills: dotnet run file support, selective unit testing, coverage, API inspection, analyzers and Roslyn queries",
+      "category": "developer-tools",
+      "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/handbook-dotnet",
+      "author": {
+        "name": "NikiforovAll",
+        "url": "https://github.com/NikiforovAll"
+      },
+      "icon": "https://github.com/NikiforovAll.png"
+    },
+    {
       "name": "handbook-extras",
       "source": "./plugins/nikiforovall-claude-code-rules/handbook-extras",
       "version": "1.19.7",
