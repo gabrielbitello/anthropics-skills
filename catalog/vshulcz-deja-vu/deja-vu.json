@@ -1,0 +1,95 @@
+{
+  "id": "vshulcz-deja-vu/deja-vu",
+  "sourceId": "vshulcz-deja-vu",
+  "name": "deja-vu",
+  "version": "0.24.0",
+  "upstreamVersion": "0.24.0",
+  "category": "developer-tools",
+  "description": "deja-vu memory for Claude Code: your own past sessions, from every coding agent on the machine, recalled before you ask.",
+  "source": {
+    "repo": "vshulcz/deja-vu",
+    "commit": "8fbf4e8d71826a28db52be416349c682298bc9cf",
+    "path": "claude-plugin",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/vshulcz/deja-vu/tree/8fbf4e8d71826a28db52be416349c682298bc9cf/claude-plugin",
+  "author": {
+    "name": "vshulcz",
+    "url": "https://github.com/vshulcz"
+  },
+  "components": {
+    "skills": 2,
+    "commands": 1,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "hook",
+        "path": ".claude-plugin/plugin.json"
+      },
+      {
+        "kind": "mcp",
+        "path": ".claude-plugin/plugin.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/deja-vu/deja.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "hooks/deja.sh"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "mcp/deja-mcp.sh"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fec301eaad8b5d86bfc4e34410c81f494158ab74061137b5e87b04af7433203f",
+  "omittedFiles": 0,
+  "outputHash": "dcf240b5ed2d980b73ee690d2f682b8f8e1c81954280d976c2035c269c17d1bd",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "hook-event-unsupported",
+      "file": ".claude-plugin/plugin.json",
+      "detail": "PreCompact"
+    },
+    {
+      "detector": "hook-event-unsupported",
+      "file": ".claude-plugin/plugin.json",
+      "detail": "SessionEnd"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T04:47:43.915Z"
+}
