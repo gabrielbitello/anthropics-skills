@@ -1,0 +1,65 @@
+{
+  "id": "wshobson-agents/database-design",
+  "sourceId": "wshobson-agents",
+  "name": "database-design",
+  "version": "1.2.2",
+  "upstreamVersion": "1.2.2",
+  "category": "developer-tools",
+  "description": "Database architecture, schema design, and SQL optimization for production systems",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/database-design",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/database-design",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/postgresql-table-design/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/postgresql-table-design/references/details.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "65fca1947982be84499493e3c6ebe56add2a2f81f38ec2c89b8e99c1029bc819",
+  "omittedFiles": 0,
+  "outputHash": "676151295cab22f3090c51aa948b9fb40501f823339ba133ddc8da40bb873960",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/database-architect.md",
+      "line": 4,
+      "detail": "model: opus"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T00:22:55.746Z"
+}
