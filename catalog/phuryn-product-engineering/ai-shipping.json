@@ -1,0 +1,183 @@
+{
+  "id": "phuryn-product-engineering/ai-shipping",
+  "sourceId": "phuryn-product-engineering",
+  "name": "ai-shipping",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Ship AI-built apps: document the app, review it for correctness, security and performance, have a fresh reviewer clear every push that deploys and every release, round after round, prove it with a tes",
+  "source": {
+    "repo": "phuryn/product-engineering",
+    "commit": "1484dda9c0316d109096477793c0d376b2baa6e4",
+    "path": "ai-shipping",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/ai-shipping",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 10,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/independent-review/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/independent-review/scripts/review.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/release-gate/references/checklist.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/release-gate/references/netlify.md",
+        "blocks": 1,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ship-check/scripts/review.py"
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/independent-review/references/subject-scope.md",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 16,
+            "detail": "ignore rules"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "569b6eb83420f76f47358365a3b731b3b2c576837312d2e7fccf20ea2d16270a",
+  "omittedFiles": 0,
+  "outputHash": "a4831536909cc2ba270f675b5a9a09a752a18e5f6639092a3fdabaed8021e068",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "skills/document-app/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/ship-check/SKILL.md",
+      "count": 4
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/shipping-artifacts/SKILL.md",
+      "count": 2
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "skills/independent-review/references/reviewer-clis.md",
+      "line": 15,
+      "detail": "CLAUDE_CODE_DISABLE_AUTO_MEMORY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/independent-review/scripts/review.py",
+      "line": 165,
+      "detail": "CLAUDE_CODE_DISABLE_AUTO_MEMORY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/independent-review/scripts/review.py",
+      "line": 1196,
+      "detail": "CLAUDE_CODE_DISABLE_AUTO_MEMORY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/independent-review/scripts/review.py",
+      "line": 1197,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/ship-check/scripts/review.py",
+      "line": 165,
+      "detail": "CLAUDE_CODE_DISABLE_AUTO_MEMORY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/ship-check/scripts/review.py",
+      "line": 1196,
+      "detail": "CLAUDE_CODE_DISABLE_AUTO_MEMORY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/ship-check/scripts/review.py",
+      "line": 1197,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/derive-tests/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/document-app/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ship-check/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ship-check/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/static-audit/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/static-audit/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 13,
+  "harvestedAt": "2026-12-20T02:54:03.249Z"
+}
