@@ -1,0 +1,59 @@
+{
+  "id": "wshobson-agents/documentation-standards",
+  "sourceId": "wshobson-agents",
+  "name": "documentation-standards",
+  "version": "1.1.0",
+  "upstreamVersion": "1.1.0",
+  "category": "developer-tools",
+  "description": "HADS (Human-AI Document Standard) — semantic tagging convention for docs that work for both humans and AI models — plus the grounded-vault pattern for provenance-linked, drift-checked knowledge stores",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/documentation-standards",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/documentation-standards",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 2,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/grounded-vault/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/grounded-vault/references/details.md",
+        "blocks": 3,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "0a26669844f1327a253d6e809f80f877c09560448d8d21ff285048b01e0aa94f",
+  "omittedFiles": 0,
+  "outputHash": "bd34b8e4815f96c1b80ee4aa9527004541cd1d4c476df479c35f637ca49d1493",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T00:22:50.110Z"
+}
