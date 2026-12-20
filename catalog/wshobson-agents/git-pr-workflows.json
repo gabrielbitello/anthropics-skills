@@ -1,0 +1,63 @@
+{
+  "id": "wshobson-agents/git-pr-workflows",
+  "sourceId": "wshobson-agents",
+  "name": "git-pr-workflows",
+  "version": "1.3.2",
+  "upstreamVersion": "1.3.2",
+  "category": "developer-tools",
+  "description": "Git workflow automation, pull request enhancement, and team onboarding processes",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/git-pr-workflows",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/git-pr-workflows",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 3,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/git-pr-workflows/pr-enhance.md",
+        "blocks": 8,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "14488183abafbb27d8f8d3afaccbe828941068ac68a5685ec4fa651d6c0d0192",
+  "omittedFiles": 0,
+  "outputHash": "c016aee5bc20fc714da3eca4ac3acd4bd47917c42a0e6e67b9f9e47ed369bdf4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-reviewer.md",
+      "line": 4,
+      "detail": "model: opus"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-20T00:22:50.610Z"
+}
