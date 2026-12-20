@@ -607,6 +607,30 @@
         "name": "wshobson",
         "url": "https://github.com/wshobson"
       }
+    },
+    {
+      "name": "tdd-workflows",
+      "source": "./plugins/wshobson-agents/tdd-workflows",
+      "version": "1.3.2",
+      "description": "Test-driven development methodology with red-green-refactor cycles and code review",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/tdd-workflows",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "unit-testing",
+      "source": "./plugins/wshobson-agents/unit-testing",
+      "version": "1.2.2",
+      "description": "Unit and integration test automation for Python and JavaScript with debugging support",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/unit-testing",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
     }
   ]
 }
