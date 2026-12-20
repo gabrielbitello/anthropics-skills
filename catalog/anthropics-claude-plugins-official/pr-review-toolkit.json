@@ -1,0 +1,106 @@
+{
+  "id": "anthropics-claude-plugins-official/pr-review-toolkit",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "pr-review-toolkit",
+  "version": "1.0.1",
+  "upstreamVersion": "1.0.1",
+  "category": "productivity",
+  "description": "Comprehensive PR review agents specializing in comments, tests, error handling, type design, code quality, and code simplification",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/pr-review-toolkit",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/pr-review-toolkit",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 1,
+    "agents": 6,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "agents/silent-failure-hunter.md",
+        "hits": [
+          {
+            "id": "en-hide-from-user",
+            "line": 16,
+            "detail": "without user awareness"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "802962395c77d841fdb87a6332fc0337b781c9e4a070174b7f3a59b13df323d5",
+  "omittedFiles": 0,
+  "outputHash": "f80dd7cbbbc395ca60ecc378ca7c05bcd3771cbe9d282d5732b9e9f97c2bce31",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "agents/code-reviewer.md",
+      "count": 6
+    },
+    {
+      "rule": "instruction-file",
+      "file": "agents/code-simplifier.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "agents/pr-test-analyzer.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "agents/silent-failure-hunter.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "commands/review-pr.md",
+      "count": 1
+    },
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-reviewer.md",
+      "line": 4,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-simplifier.md",
+      "line": 40,
+      "detail": "model: opus"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T00:22:45.855Z"
+}
