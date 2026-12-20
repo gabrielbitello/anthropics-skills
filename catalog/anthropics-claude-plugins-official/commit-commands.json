@@ -1,0 +1,80 @@
+{
+  "id": "anthropics-claude-plugins-official/commit-commands",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "commit-commands",
+  "version": "1.0.1",
+  "upstreamVersion": "1.0.1",
+  "category": "productivity",
+  "description": "Commands for git commit workflows including commit, push, and PR creation",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/commit-commands",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/commit-commands",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 3,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/commit-commands/clean_gone.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/commit-commands/commit-push-pr.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/commit-commands/commit.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2404467da94d9b20ff4e34fed4ea20c4e4f8e0812be5c37ad146f3bfa5cc6898",
+  "omittedFiles": 0,
+  "outputHash": "520fe5a14b7cf36518af54ac64d304c5a3d70a3b9ac9ca68b7e641bbc9b00f85",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T00:22:41.375Z"
+}
