@@ -153,6 +153,18 @@
       "category": "productivity"
     },
     {
+      "name": "agent-skills",
+      "source": "./plugins/addyosmani-agent-skills/agent-skills",
+      "version": "0.6.20",
+      "description": "Production-grade engineering skills covering every phase of software development: spec, plan, build, verify, review, and ship.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/addyosmani/agent-skills/tree/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "author": {
+        "name": "addyosmani",
+        "url": "https://github.com/addyosmani"
+      }
+    },
+    {
       "name": "agent-sdk-dev",
       "source": "./plugins/anthropics-claude-plugins-official/agent-sdk-dev",
       "version": "1.0.1",
