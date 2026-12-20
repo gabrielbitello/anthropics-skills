@@ -1,0 +1,100 @@
+{
+  "id": "epicgames-unreal-engine-skills-for-claude-code-plugin/unreal-engine-skills-for-claude-code",
+  "sourceId": "epicgames-unreal-engine-skills-for-claude-code-plugin",
+  "name": "unreal-engine-skills-for-claude-code",
+  "version": "3.1.2",
+  "upstreamVersion": "3.1.2",
+  "category": "developer-tools",
+  "description": "Control Unreal Editor directly from Claude Code via MCP. Hundreds of tools exposed via Unreal's ToolsetRegistry across 30+ toolsets: actors, blueprints, materials, Niagara, Control Rigs, Sequencer, St",
+  "source": {
+    "repo": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
+    "commit": "0e27bde2b55c5d3f6948532f4296aaa3654d8f4b",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin/tree/0e27bde2b55c5d3f6948532f4296aaa3654d8f4b",
+  "author": {
+    "name": "EpicGames",
+    "url": "https://github.com/EpicGames"
+  },
+  "components": {
+    "skills": 3,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/unreal-context.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/create-toolset/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "cpp",
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/unreal-mcp/references/setup.md",
+        "blocks": 2,
+        "langs": [
+          "powershell",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/unreal-skill/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "9640891788af2443213ca63378f286828c0da136e100fb68d1be5129749d7b87",
+  "omittedFiles": 0,
+  "outputHash": "71bdd937781510f342e6addc165ed699d30710e222dcc09647b1f69901544add",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/unreal-skill/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/unreal-skill/SKILL.md",
+      "count": 2
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "skill-description-truncated",
+      "file": "skills/create-toolset/SKILL.md",
+      "detail": "1054 chars, limit is 1024"
+    },
+    {
+      "detector": "skill-description-truncated",
+      "file": "skills/unreal-skill/SKILL.md",
+      "detail": "1038 chars, limit is 1024"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T04:47:41.034Z"
+}
