@@ -1,0 +1,136 @@
+{
+  "id": "wshobson-agents/incident-response",
+  "sourceId": "wshobson-agents",
+  "name": "incident-response",
+  "version": "1.4.2",
+  "upstreamVersion": "1.4.2",
+  "category": "developer-tools",
+  "description": "Production incident management, triage workflows, and automated incident resolution",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+    "path": "plugins/incident-response",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/incident-response",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 2,
+    "agents": 6,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/connectivity-triage/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/connectivity-triage/references/details.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/incident-runbook-templates/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/incident-runbook-templates/references/details.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "sql"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/connectivity-triage/references/details.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 319,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 319,
+            "detail": "es root"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bf5d1c85479bace91603c3c98464f9721f8feb819d4446acadba4a561cb17342",
+  "omittedFiles": 0,
+  "outputHash": "d723cb5c9e4cb762bfb20cc7cb68380611cc21d183c584f3f59c8aefbebf0302",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 2
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-reviewer.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/debugger.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/devops-troubleshooter.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/error-detective.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/incident-responder.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/test-automator.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 6,
+  "harvestedAt": "2026-12-20T00:22:53.727Z"
+}
