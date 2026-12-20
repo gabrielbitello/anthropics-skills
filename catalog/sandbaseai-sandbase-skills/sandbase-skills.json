@@ -1,0 +1,50 @@
+{
+  "id": "sandbaseai-sandbase-skills/sandbase-skills",
+  "sourceId": "sandbaseai-sandbase-skills",
+  "name": "sandbase-skills",
+  "version": "0.3.5",
+  "upstreamVersion": "0.3.5",
+  "category": "productivity",
+  "description": "245 Agent Skills for evidence-led research, social intelligence, marketing, media generation, software engineering, data science, and business workflows.",
+  "source": {
+    "repo": "sandbaseai/sandbase-skills",
+    "commit": "13c75611335bf7ceddd1b1f9349dcaaa277ff1da",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/sandbaseai/sandbase-skills/tree/13c75611335bf7ceddd1b1f9349dcaaa277ff1da",
+  "author": {
+    "name": "sandbaseai",
+    "url": "https://github.com/sandbaseai"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "338028a199105cd1304affd2baebe292e60f75526d71304528871f541b63494a",
+  "omittedFiles": 0,
+  "outputHash": "70daaea546089b83201ba22486559a9a08f9ae313101e84ac0fd12533126b32a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:46:07.509Z"
+}
