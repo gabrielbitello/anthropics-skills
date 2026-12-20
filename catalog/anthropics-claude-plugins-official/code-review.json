@@ -1,0 +1,61 @@
+{
+  "id": "anthropics-claude-plugins-official/code-review",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "code-review",
+  "version": "1.0.1",
+  "upstreamVersion": "1.0.1",
+  "category": "productivity",
+  "description": "Automated code review for pull requests using multiple specialized agents with confidence-based scoring to filter false positives",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "plugins/code-review",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/code-review",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 1,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "206df61ad8f6cf720f1ab20f99bcd3f6cf6b2a56522ac2918064797f16050679",
+  "omittedFiles": 0,
+  "outputHash": "1b1d72d31cddf27dce6ee47bdb39f4642b8eb135cdef7a4a5ddec2f7163813d4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "commands/code-review.md",
+      "count": 17
+    },
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T00:22:40.699Z"
+}
