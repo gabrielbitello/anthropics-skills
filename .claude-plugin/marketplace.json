@@ -384,6 +384,19 @@
       }
     },
     {
+      "name": "ljg-skills",
+      "source": "./plugins/lijigang-ljg-skills/ljg-skills",
+      "version": "1.17.126",
+      "description": "LJG's personal Claude Code skills collection",
+      "category": "developer-tools",
+      "homepage": "https://github.com/lijigang/ljg-skills/tree/76b5fb9b657f420287a421737a3a9778c9e53379",
+      "author": {
+        "name": "lijigang",
+        "url": "https://github.com/lijigang"
+      },
+      "icon": "https://github.com/lijigang.png"
+    },
+    {
       "name": "superpowers",
       "source": "./plugins/obra-superpowers/superpowers",
       "version": "7.1.0",
