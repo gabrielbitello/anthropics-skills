@@ -177,6 +177,18 @@
       }
     },
     {
+      "name": "airtable",
+      "source": "./plugins/airtable-skills/airtable",
+      "version": "0.1.0",
+      "description": "Airtable is the database and operations layer for your agents — whether running product, marketing, sales, ops, HR, or a custom business app. It combines structured data with multiplayer visual surfac",
+      "category": "productivity",
+      "homepage": "https://github.com/Airtable/skills/tree/812ee67f1fd3d76fb45ff8df40afaa0448602ba8/plugins/airtable",
+      "author": {
+        "name": "Airtable",
+        "url": "https://github.com/Airtable"
+      }
+    },
+    {
       "name": "agent-sdk-dev",
       "source": "./plugins/anthropics-claude-plugins-official/agent-sdk-dev",
       "version": "1.0.1",
@@ -495,6 +507,54 @@
       "description": "PM utility skills: resume review, NDA drafting, privacy policy generation, and grammar/flow checking. Essential tools for product managers beyond core product work.",
       "category": "productivity",
       "homepage": "https://github.com/phuryn/pm-skills/tree/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-toolkit",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "agent-harness",
+      "source": "./plugins/phuryn-product-engineering/agent-harness",
+      "version": "0.1.0",
+      "description": "Make your own agent setup reliable: instruction files that are met at the moment they apply, rules held by hooks instead of prose, status that survives context compaction, the handover the next sessio",
+      "category": "developer-tools",
+      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/agent-harness",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "agent-teams",
+      "source": "./plugins/phuryn-product-engineering/agent-teams",
+      "version": "0.1.0",
+      "description": "Work with other coding agents as partners: brief any delegate with the why, and drive the Codex CLI, the Grok CLI or Claude Code headless from another agent as a peer, builder or fresh reviewer, and G",
+      "category": "developer-tools",
+      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/agent-teams",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "ai-shipping",
+      "source": "./plugins/phuryn-product-engineering/ai-shipping",
+      "version": "0.1.0",
+      "description": "Ship AI-built apps: document the app, review it for correctness, security and performance, have a fresh reviewer clear every push that deploys and every release, round after round, prove it with a tes",
+      "category": "developer-tools",
+      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/ai-shipping",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      }
+    },
+    {
+      "name": "app-stack",
+      "source": "./plugins/phuryn-product-engineering/app-stack",
+      "version": "0.1.0",
+      "description": "Build a SaaS app with coding agents on Next.js, Supabase, Clerk and Netlify: the path from idea to production, multi-tenant authorization, the production choices for Supabase and Clerk, environments a",
+      "category": "developer-tools",
+      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/app-stack",
       "author": {
         "name": "phuryn",
         "url": "https://github.com/phuryn"
