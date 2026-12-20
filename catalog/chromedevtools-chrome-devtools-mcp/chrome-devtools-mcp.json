@@ -1,0 +1,85 @@
+{
+  "id": "chromedevtools-chrome-devtools-mcp/chrome-devtools-mcp",
+  "sourceId": "chromedevtools-chrome-devtools-mcp",
+  "name": "chrome-devtools-mcp",
+  "version": "1.11.0",
+  "upstreamVersion": "1.11.0",
+  "category": "developer-tools",
+  "description": "Reliable automation, in-depth debugging, and performance analysis in Chrome using Chrome DevTools and Puppeteer",
+  "source": {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "commit": "a878bcad39584337e055778353246820deafa7c0",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/ChromeDevTools/chrome-devtools-mcp/tree/a878bcad39584337e055778353246820deafa7c0",
+  "author": {
+    "name": "ChromeDevTools",
+    "url": "https://github.com/ChromeDevTools"
+  },
+  "components": {
+    "skills": 7,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".claude-plugin/plugin.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/a11y-debugging/references/a11y-snippets.md",
+        "blocks": 4,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-devtools-cli/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "sh",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chrome-devtools-cli/references/installation.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/debug-optimize-lcp/references/lcp-snippets.md",
+        "blocks": 2,
+        "langs": [
+          "javascript"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".claude-plugin/plugin.json",
+        "server": "chrome-devtools",
+        "command": "npx"
+      }
+    ]
+  },
+  "rawHash": "2ad61f613b19cf1aa1095044cee02621f9aecb47ef87014bc3b1bccdea026b9a",
+  "omittedFiles": 0,
+  "outputHash": "262c1ee163e80a808ce8d37123a9f1c1065ad15f7a0d43df34753709cb75b4e4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:45:41.588Z"
+}
