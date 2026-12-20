@@ -1,0 +1,327 @@
+{
+  "id": "supabase-agent-skills/supabase",
+  "sourceId": "supabase-agent-skills",
+  "name": "supabase",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use when doing ANY task involving Supabase. Triggers: Supabase products (Database, Auth, Edge Functions, Realtime, Storage, Vectors, Cron, Queues); client libraries and SSR integrations (supabase-js, ",
+  "source": {
+    "repo": "supabase/agent-skills",
+    "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/supabase/agent-skills/tree/c9be0e931b7930f7d02126d04774d904c381e7d7",
+  "author": {
+    "name": "supabase",
+    "url": "https://github.com/supabase"
+  },
+  "components": {
+    "skills": 2,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/_contributing.md",
+        "blocks": 3,
+        "langs": [
+          "sql",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/_template.md",
+        "blocks": 2,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/advanced-full-text-search.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/advanced-jsonb-indexing.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/conn-idle-timeout.md",
+        "blocks": 2,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/conn-limits.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/conn-pooling.md",
+        "blocks": 2,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/conn-prepared-statements.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/data-batch-inserts.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/data-n-plus-one.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/data-pagination.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/data-upsert.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/lock-advisory.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/lock-deadlock-prevention.md",
+        "blocks": 4,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/lock-short-transactions.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/lock-skip-locked.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/monitor-explain-analyze.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/monitor-pg-stat-statements.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/monitor-vacuum-analyze.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/query-composite-indexes.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/query-covering-indexes.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/query-index-types.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/query-missing-indexes.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/query-partial-indexes.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/schema-constraints.md",
+        "blocks": 4,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/schema-data-types.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/schema-foreign-key-indexes.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/schema-lowercase-identifiers.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/schema-partitioning.md",
+        "blocks": 2,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/schema-primary-keys.md",
+        "blocks": 2,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/security-privileges.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/security-rls-basics.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-postgres-best-practices/references/security-rls-performance.md",
+        "blocks": 4,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c1eca8efe7b3fdb51b058a17eefe58b7d4bc93d1b4a3d0a82c3582d8391187f2",
+  "omittedFiles": 0,
+  "outputHash": "1176aa121da7e7e5270934505b926a987ff62d23c37ce81a19662fb220b758e4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T00:23:14.747Z"
+}
