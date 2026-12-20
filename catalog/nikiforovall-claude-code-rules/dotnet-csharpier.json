@@ -1,0 +1,62 @@
+{
+  "id": "nikiforovall-claude-code-rules/dotnet-csharpier",
+  "sourceId": "nikiforovall-claude-code-rules",
+  "name": "dotnet-csharpier",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "developer-tools",
+  "description": "Automatic CSharpier formatting for C# files after Claude writes or edits them",
+  "source": {
+    "repo": "NikiforovAll/claude-code-rules",
+    "commit": "a680d8fee4b815aecc2582fb854a3212fcffc977",
+    "path": "plugins/dotnet-csharpier",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/NikiforovAll/claude-code-rules/tree/a680d8fee4b815aecc2582fb854a3212fcffc977/plugins/dotnet-csharpier",
+  "author": {
+    "name": "NikiforovAll",
+    "url": "https://github.com/NikiforovAll"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "hooks/format-csharp.sh"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/test-format-hook.sh"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "cbc417e37c24c4e7ba9cb334c41b605aa7b8458d273d7314bf7c880d2f63cac2",
+  "omittedFiles": 0,
+  "outputHash": "1aa1ba332677246591433be13b9b825da0c6ba7bb7ad48c0d776ea891905d731",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:46:28.001Z"
+}
