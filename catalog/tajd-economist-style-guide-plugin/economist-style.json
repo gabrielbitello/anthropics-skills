@@ -1,0 +1,50 @@
+{
+  "id": "tajd-economist-style-guide-plugin/economist-style",
+  "sourceId": "tajd-economist-style-guide-plugin",
+  "name": "economist-style",
+  "version": "1.4.2",
+  "upstreamVersion": "1.4.2",
+  "category": "productivity",
+  "description": "Apply The Economist style guide - clarity, precision, brevity, dialect-aware. Unofficial; not affiliated with The Economist",
+  "source": {
+    "repo": "TAJD/economist-style-guide-plugin",
+    "commit": "cfb132d62447b959dea5a49940e28da89e1ba75b",
+    "path": "economist-style",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/TAJD/economist-style-guide-plugin/tree/cfb132d62447b959dea5a49940e28da89e1ba75b/economist-style",
+  "author": {
+    "name": "TAJD",
+    "url": "https://github.com/TAJD"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4ec3c9746f9206e116bd2ccb001d2b5387b3f16963126806062c00cda18b3fed",
+  "omittedFiles": 0,
+  "outputHash": "938350cc7ecc9e1075d58a71ec1562d4e1f84a426937dce7453aaa52da55a915",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T04:47:42.908Z"
+}
