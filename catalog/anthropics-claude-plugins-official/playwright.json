@@ -1,0 +1,46 @@
+{
+  "id": "anthropics-claude-plugins-official/playwright",
+  "sourceId": "anthropics-claude-plugins-official",
+  "name": "playwright",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Browser automation and end-to-end testing MCP server by Microsoft. Enables Claude to interact with web pages, take screenshots, fill forms, click elements, and perform automated browser testing workfl",
+  "source": {
+    "repo": "anthropics/claude-plugins-official",
+    "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "path": "external_plugins/playwright",
+    "license": "Apache-2.0"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/anthropics/claude-plugins-official/tree/c9308d8f85c0dd11919e9c9620743e5246980241/external_plugins/playwright",
+  "author": {
+    "name": "anthropics",
+    "url": "https://github.com/anthropics"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2737783b6f953a886f5e816d284a7bef873c7bcd6b4abcf070ed94652a9e1538",
+  "omittedFiles": 0,
+  "outputHash": "f47660f5f364cc3548158e24c0fd8d78207c3139d067345a290c37fb6e445e75",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-20T00:22:47.893Z"
+}
