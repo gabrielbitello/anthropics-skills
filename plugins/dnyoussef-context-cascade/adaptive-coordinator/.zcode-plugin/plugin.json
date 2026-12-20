@@ -1,0 +1,11 @@
+{
+  "name": "adaptive-coordinator",
+  "version": "0.1.0",
+  "description": "Use for adjusting swarm topology based on workload and constraints.",
+  "author": {
+    "name": "DNYoussef",
+    "url": "https://github.com/DNYoussef"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/DNYoussef/context-cascade/tree/8c12bb178f0aab4a9c52b8645d3972e6de5e659b/agents/adaptive-coordinator.md"
+}

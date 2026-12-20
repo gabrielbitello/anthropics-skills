@@ -1,0 +1,55 @@
+{
+  "id": "dnyoussef-context-cascade/adaptive-coordinator",
+  "sourceId": "dnyoussef-context-cascade",
+  "name": "adaptive-coordinator",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Use for adjusting swarm topology based on workload and constraints.",
+  "source": {
+    "repo": "DNYoussef/context-cascade",
+    "commit": "8c12bb178f0aab4a9c52b8645d3972e6de5e659b",
+    "path": "agents/adaptive-coordinator.md",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/DNYoussef/context-cascade/tree/8c12bb178f0aab4a9c52b8645d3972e6de5e659b/agents/adaptive-coordinator.md",
+  "author": {
+    "name": "DNYoussef",
+    "url": "https://github.com/DNYoussef"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "3ae9ca6dd665c9394a207fd3b7e6e81dc7bf65a066960083437630ad42f36daf",
+  "omittedFiles": 0,
+  "outputHash": "d4cb15cd2d5b5d69786e4543fb5ce02981123fef57d53e4b05677e66a6344ad0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/adaptive-coordinator.md",
+      "line": 19,
+      "detail": ".claude/library"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/adaptive-coordinator.md",
+      "line": 20,
+      "detail": ".claude/docs"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-20T04:47:46.012Z"
+}
