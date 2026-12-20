@@ -1008,6 +1008,19 @@
       "icon": "https://github.com/supabase.png"
     },
     {
+      "name": "economist-style",
+      "source": "./plugins/tajd-economist-style-guide-plugin/economist-style",
+      "version": "1.4.2",
+      "description": "Apply The Economist style guide - clarity, precision, brevity, dialect-aware. Unofficial; not affiliated with The Economist",
+      "category": "productivity",
+      "homepage": "https://github.com/TAJD/economist-style-guide-plugin/tree/cfb132d62447b959dea5a49940e28da89e1ba75b/economist-style",
+      "author": {
+        "name": "TAJD",
+        "url": "https://github.com/TAJD"
+      },
+      "icon": "https://github.com/TAJD.png"
+    },
+    {
       "name": "accessibility-tester",
       "source": "./plugins/voltagent-awesome-claude-code-subagents/accessibility-tester",
       "version": "0.1.0",
