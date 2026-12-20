@@ -1411,6 +1411,19 @@
       "icon": "https://github.com/VoltAgent.png"
     },
     {
+      "name": "deja-vu",
+      "source": "./plugins/vshulcz-deja-vu/deja-vu",
+      "version": "0.24.0",
+      "description": "deja-vu memory for Claude Code: your own past sessions, from every coding agent on the machine, recalled before you ask.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/vshulcz/deja-vu/tree/8fbf4e8d71826a28db52be416349c682298bc9cf/claude-plugin",
+      "author": {
+        "name": "vshulcz",
+        "url": "https://github.com/vshulcz"
+      },
+      "icon": "https://github.com/vshulcz.png"
+    },
+    {
       "name": "backend-development",
       "source": "./plugins/wshobson-agents/backend-development",
       "version": "1.3.4",
