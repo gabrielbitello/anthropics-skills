@@ -561,6 +561,30 @@
       }
     },
     {
+      "name": "code-refactoring",
+      "source": "./plugins/wshobson-agents/code-refactoring",
+      "version": "1.2.2",
+      "description": "Code cleanup, refactoring automation, and technical debt management with context restoration",
+      "category": "utilities",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/code-refactoring",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "context-management",
+      "source": "./plugins/wshobson-agents/context-management",
+      "version": "1.2.2",
+      "description": "Context persistence, restoration, and long-running conversation management",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/context-management",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
       "name": "debugging-toolkit",
       "source": "./plugins/wshobson-agents/debugging-toolkit",
       "version": "1.2.2",
@@ -585,6 +609,18 @@
       }
     },
     {
+      "name": "error-debugging",
+      "source": "./plugins/wshobson-agents/error-debugging",
+      "version": "1.2.2",
+      "description": "Error analysis, trace debugging, and multi-agent problem diagnosis",
+      "category": "utilities",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/error-debugging",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
       "name": "frontend-mobile-development",
       "source": "./plugins/wshobson-agents/frontend-mobile-development",
       "version": "1.2.4",
@@ -603,6 +639,18 @@
       "description": "Git workflow automation, pull request enhancement, and team onboarding processes",
       "category": "developer-tools",
       "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/git-pr-workflows",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      }
+    },
+    {
+      "name": "incident-response",
+      "source": "./plugins/wshobson-agents/incident-response",
+      "version": "1.4.2",
+      "description": "Production incident management, triage workflows, and automated incident resolution",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/incident-response",
       "author": {
         "name": "wshobson",
         "url": "https://github.com/wshobson"
