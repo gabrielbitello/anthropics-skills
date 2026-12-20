@@ -4,10 +4,15 @@
     "enabled": true,
     "topics": [
       "claude-code-marketplace",
-      "claude-plugins"
+      "claude-plugins",
+      "claude-code",
+      "claude-skills",
+      "mcp-server",
+      "model-context-protocol",
+      "agent-skills"
     ],
-    "maxNewPerRun": 2,
-    "maxSources": 40,
+    "maxNewPerRun": 3,
+    "maxSources": 60,
     "maxPluginsPerSource": 5
   },
   "sources": [

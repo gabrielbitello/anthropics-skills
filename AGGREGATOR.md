@@ -135,10 +135,15 @@ the dictionary grows.
 ## Self-expansion
 
 With `discovery.enabled`, every harvest admits new sources on its own, at most
-`maxNewPerRun` per run and `maxSources` in total: marketplaces found through GitHub topics,
-and the external plugins that trusted marketplaces point at. The harvest skill looks
-further when asked. Admitted sources are appended to `sources.json` with `discovered: true`
-and everything they produce goes through a pull request. Delete one, or move it to
+`maxNewPerRun` per run and `maxSources` in total. The hunt covers every shape a component
+takes: each topic in `discovery.topics` is searched twice — once ordered by stars (the
+famous), once by last update (the active that never trended) — and a repository joins by
+what it is, read from its tree: a marketplace, a whole-repository plugin (an MCP server
+keeps its `.mcp.json` at the root), a skills repository (`skills/<name>/SKILL.md`), or a
+wiki of agent definitions. The external plugins that trusted marketplaces point at are
+leads too. The harvest skill looks further when asked. Admitted sources are appended to
+`sources.json` with `discovered: true` and everything they produce goes through a pull
+request; the license allowlist and the gate decide the rest. Delete one, or move it to
 `blocked`, to undo; remove the flag only for a source you have come to trust.
 
 ## Running by hand

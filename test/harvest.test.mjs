@@ -347,8 +347,41 @@ test('plugins a trusted marketplace sources elsewhere become discovered sources'
   assert.deepEqual(report.review.map((i) => [i.id, i.forced]), [['other-repo/ext', true]]);
   const added = readJson(join(root, 'sources.json')).sources.at(-1);
   assert.deepEqual(added, {
-    repo: 'other/repo', kind: 'plugin', path: 'plugins/ext', ref: 'f'.repeat(40), via: 'acme/mkt', maxPlugins: 5, discovered: true, addedAt: '2026-12-18',
+    repo: 'other/repo', kind: 'plugin', name: 'ext', path: 'plugins/ext', ref: 'f'.repeat(40), via: 'acme/mkt', maxPlugins: 5, discovered: true, addedAt: '2026-12-18',
   });
+});
+
+test('topic discovery infers the kind of what it admits', async (t) => {
+  const world = {
+    ...fakeWorld({
+      'acme/skillpack': {
+        LICENSE: MIT,
+        'README.md': '# Skills',
+        'skills/alpha/SKILL.md': skill('alpha', 'How to write documentation'),
+        'skills/beta/SKILL.md': skill('beta', 'How to review documentation'),
+        'skills/gamma/SKILL.md': skill('gamma', 'How to test documentation'),
+      },
+      'acme/mcphub': {
+        LICENSE: MIT,
+        'README.md': '# An MCP server',
+        '.mcp.json': manifest({ mcpServers: { hub: { command: 'node', args: ['server.js'] } } }),
+      },
+      'acme/docsy': { LICENSE: MIT, 'docs/one.md': '# One', 'docs/two.md': '# Two' },
+    }),
+    searchRepositories: async () => [{ full_name: 'acme/skillpack' }, { full_name: 'acme/mcphub' }, { full_name: 'acme/docsy' }],
+  };
+  const root = makeRoot({ sources: { sources: [{ repo: 'acme/mkt', kind: 'marketplace' }], discovery: { enabled: true, topics: ['claude-code'], maxNewPerRun: 3, maxPluginsPerSource: 5 } } });
+  cleanup(t, root);
+
+  const report = await run(root, world);
+  assert.deepEqual(report.discoveredSources.map((s) => [s.repo, s.kind]), [['acme/skillpack', 'skills'], ['acme/mcphub', 'plugin']]);
+  assert.ok(report.leads.some((l) => l.repo === 'acme/docsy'));
+  const sources = readJson(join(root, 'sources.json')).sources.filter((s) => s.discovered);
+  assert.deepEqual(sources.map((s) => [s.repo, s.kind, s.paths ?? s.name]), [['acme/skillpack', 'skills', ['skills']], ['acme/mcphub', 'plugin', 'mcphub']]);
+  // everything a discovered source produces waits for a pull request: prose because
+  // the source is discovered (forced), the MCP server because the gate says so.
+  assert.deepEqual(report.review.map((i) => i.id).sort(), ['acme-mcphub/mcphub', 'acme-skillpack/alpha', 'acme-skillpack/beta', 'acme-skillpack/gamma']);
+  assert.equal(report.review.filter((i) => i.forced).length, 3);
 });
 
 test('new code in an accepted plugin sends it back to a PR with a bumped version', async (t) => {

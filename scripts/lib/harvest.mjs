@@ -53,8 +53,8 @@ const githubRemote = {
     if (res.truncated) throw new Error(`tree of ${repo}@${commit.slice(0, 7)} is too large to list`);
     return res.tree;
   },
-  async searchRepositories(query) {
-    return (await github(`/search/repositories?q=${encodeURIComponent(query)}&sort=stars&order=desc&per_page=30`)).items ?? [];
+  async searchRepositories(query, sort = 'stars') {
+    return (await github(`/search/repositories?q=${encodeURIComponent(query)}&sort=${sort}&order=desc&per_page=100`)).items ?? [];
   },
   download,
 };
@@ -75,7 +75,7 @@ function cachedRemote(remote) {
       return trees.get(key);
     },
     download: (repo, commit, path) => remote.download(repo, commit, path),
-    searchRepositories: (query) => remote.searchRepositories(query),
+    searchRepositories: (query, sort) => remote.searchRepositories(query, sort),
     async text(repo, commit, path) {
       return decodeText(await remote.download(repo, commit, path));
     },
@@ -363,7 +363,7 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
   const unsupported = manifest ? UNSUPPORTED_MANIFEST_KEYS.filter((k) => k in manifest) : [];
   if (unsupported.length) return skip('unsupported-manifest-keys', unsupported.join(', '));
 
-  const slug = slugify(c.entry?.name ?? manifest?.name ?? frontmatter.name ?? (c.dir ?? c.file ?? '').split('/').pop());
+  const slug = slugify(c.entry?.name ?? manifest?.name ?? frontmatter.name ?? source.name ?? (c.dir ?? c.file ?? '').split('/').pop());
   if (!slug) return skip('invalid-name');
   const id = `${sourceId}/${slug}`;
   const prior = ctx.existing.get(id);
@@ -523,10 +523,16 @@ async function discover(ctx, trusted) {
   const blocked = new Set(Object.keys(ctx.sources.blocked ?? {}));
   const budget = Math.min(settings.maxNewPerRun ?? 2, (settings.maxSources ?? 40) - known.size);
   const fromTopics = [];
+  const seenTopics = new Set();
   try {
     for (const topic of settings.topics ?? []) {
-      for (const r of await ctx.remote.searchRepositories(`topic:${topic} fork:false archived:false`)) {
-        fromTopics.push({ repo: r.full_name, kind: 'marketplace', via: `topic:${topic}` });
+      // stars = the famous; updated = the active that never trended. Both ends matter.
+      for (const sort of ['stars', 'updated']) {
+        for (const r of await ctx.remote.searchRepositories(`topic:${topic} fork:false archived:false`, sort)) {
+          if (seenTopics.has(r.full_name)) continue;
+          seenTopics.add(r.full_name);
+          fromTopics.push({ repo: r.full_name, kind: 'marketplace', via: `topic:${topic}` });
+        }
       }
     }
   } catch (err) {
@@ -545,15 +551,21 @@ async function discover(ctx, trusted) {
     if (admitted.length >= budget) break;
     const repo = parseRepo(lead.repo);
     if (!repo || known.has(repo) || blocked.has(repo) || admitted.some((a) => a.repo === repo)) continue;
-    const why = await admissionReason(ctx, lead, repo);
-    if (why) {
-      if (ctx.report.leads.length < LEADS_SHOWN) ctx.report.leads.push({ repo, why });
+    const verdict = await admissionOf(ctx, lead, repo);
+    if (verdict.why) {
+      if (ctx.report.leads.length < LEADS_SHOWN) ctx.report.leads.push({ repo, why: verdict.why });
       continue;
     }
+    const shape = verdict.shape;
     const source = {
       repo,
-      kind: lead.kind,
-      ...(lead.path ? { path: lead.path } : {}),
+      kind: shape.kind,
+      ...(shape.path ? { path: shape.path } : {}),
+      ...(shape.paths ? { paths: shape.paths } : {}),
+      // A single-plugin repository has no manifest and no directory to take a name
+      // from: the marketplace entry names plugin leads, the repository names the rest.
+      ...(shape.kind === 'plugin' && !shape.path && !lead.name ? { name: slugify(repo.split('/')[1]) } : {}),
+      ...(lead.name ? { name: lead.name } : {}),
       ...(lead.ref ? { ref: lead.ref } : {}),
       via: lead.via,
       maxPlugins: settings.maxPluginsPerSource ?? 5,
@@ -573,17 +585,46 @@ async function discover(ctx, trusted) {
   return admitted;
 }
 
-// Why a lead is not admitted yet, or null when it may join.
-async function admissionReason(ctx, lead, repo) {
+// What a repository is, read from its tree alone: a marketplace, one plugin (an MCP
+// server keeps its .mcp.json at the root), a skills repository, or a wiki of agent
+// definitions. Null when it is none of these — that is the refusal reason.
+function inferShape(tree) {
+  if (MARKETPLACE_PATHS.some((p) => tree.has(p))) return { kind: 'marketplace' };
+  // No path: the whole repository is the plugin, pruned by ROOT_PLUGIN_KEEP.
+  if (MANIFEST_PATHS.some((p) => tree.has(p)) || tree.has('.mcp.json')) return { kind: 'plugin' };
+  const underSkills = new Set();
+  const topSkills = new Set();
+  let looseMd = 0;
+  for (const path of tree.keys()) {
+    const m = path.match(/^(?:(skills\/)?([^/]+))\/SKILL\.md$/);
+    if (m) (m[1] ? underSkills : topSkills).add(m[2]);
+    else if (/\.md$/i.test(path) && !/(^|\/)(README|LICENSE|CONTRIBUTING|CODE_OF_CONDUCT|SECURITY|SUPPORT)\b/i.test(path)) looseMd++;
+  }
+  if (underSkills.size >= 3) return { kind: 'skills', paths: ['skills'] };
+  if (topSkills.size >= 3) return { kind: 'skills', paths: [...topSkills].sort() };
+  if (looseMd >= 15) return { kind: 'agents' };
+  return null;
+}
+
+// Why a lead is not admitted yet (truthy `why`), or the source shape it joins as.
+async function admissionOf(ctx, lead, repo) {
   try {
     const commit = await ctx.remote.commit(repo, lead.ref);
     const tree = await ctx.remote.tree(repo, commit);
-    if (lead.kind === 'marketplace' && !MARKETPLACE_PATHS.some((p) => tree.has(p))) return 'no marketplace.json at the root';
-    if (lead.kind === 'plugin' && ![...tree.keys()].some((p) => p.startsWith(`${normalizePath(lead.path ?? '')}/`))) return 'path not found';
+    let shape;
+    if (lead.kind === 'plugin') {
+      // A trusted marketplace pointed at a path in this repository.
+      if (![...tree.keys()].some((p) => p.startsWith(`${normalizePath(lead.path ?? '')}/`))) return { why: 'path not found' };
+      shape = { kind: 'plugin', ...(lead.path ? { path: normalizePath(lead.path) } : {}) };
+    } else {
+      shape = inferShape(tree);
+      if (!shape) return { why: 'no marketplace, plugin, skills or agents shape at the root' };
+    }
     const license = detectLicense(await rootLicenseText(ctx, repo, commit, tree));
-    return LICENSES.has(license) ? null : `license ${license ?? 'missing'}`;
+    if (!LICENSES.has(license)) return { why: `license ${license ?? 'missing'}` };
+    return { shape };
   } catch (err) {
-    return err.message;
+    return { why: err.message };
   }
 }
 
