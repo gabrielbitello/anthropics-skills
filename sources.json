@@ -299,6 +299,92 @@
       "maxPlugins": 5,
       "discovered": true,
       "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "dogwood-policy/dogwood",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "aws/agent-toolkit-for-aws",
+      "kind": "plugin",
+      "path": "plugins/aws-agents",
+      "name": "aws-agents",
+      "ref": "0d6167ad2e6dfb858098c4162fe74d04c975532f",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "sandbaseai/sandbase-skills",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "dxos/dxos",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "localixai/plugins",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "khendzel/skills-janitor",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "Protocol-zero-0/compound-memory",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "modelcontextprotocol/ext-apps",
+      "kind": "plugin",
+      "path": "plugins/mcp-apps",
+      "name": "mcp-apps",
+      "ref": "6d9bdc7babf275b759225aa722cbf5510c4c6021",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "NikiforovAll/claude-code-rules",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "pixiv/charcoal",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-20"
     }
   ],
   "blocked": {
