@@ -165,6 +165,18 @@
       }
     },
     {
+      "name": "adobe-for-creativity",
+      "source": "./plugins/adobe-skills/adobe-for-creativity",
+      "version": "3.2.0",
+      "description": "Brings together Adobe Creative Cloud tools for images, vectors, design, and video. Edit multiple assets at once, adapt for different platforms, and complete multi-step creative workflows for polished ",
+      "category": "other",
+      "homepage": "https://github.com/adobe/skills/tree/0f487c9b1b98d8e62dfc80ee4d28b29f5471261f/plugins/creative-cloud/adobe-for-creativity",
+      "author": {
+        "name": "adobe",
+        "url": "https://github.com/adobe"
+      }
+    },
+    {
       "name": "agent-sdk-dev",
       "source": "./plugins/anthropics-claude-plugins-official/agent-sdk-dev",
       "version": "1.0.1",
