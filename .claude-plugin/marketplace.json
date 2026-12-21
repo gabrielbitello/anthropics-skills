@@ -657,12 +657,51 @@
       "icon": "https://github.com/GoogleChrome.png"
     },
     {
+      "name": "game-architecture",
+      "source": "./plugins/hermeticormus-claude-code-game-development/game-architecture",
+      "version": "2.0.0",
+      "description": "Game code architecture: game loops, ECS, event buses, data resources, service locators, scene management, and state stacks.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/game-architecture",
+      "author": {
+        "name": "HermeticOrmus",
+        "url": "https://github.com/HermeticOrmus"
+      },
+      "icon": "https://github.com/HermeticOrmus.png"
+    },
+    {
       "name": "godot-development",
       "source": "./plugins/hermeticormus-claude-code-game-development/godot-development",
       "version": "2.0.0",
       "description": "Godot 4 development: Node tree and scene design, signals, resources, physics, animation, typed GDScript or C#, GDExtension, and GUT tests.",
       "category": "developer-tools",
       "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/godot-development",
+      "author": {
+        "name": "HermeticOrmus",
+        "url": "https://github.com/HermeticOrmus"
+      },
+      "icon": "https://github.com/HermeticOrmus.png"
+    },
+    {
+      "name": "unity-development",
+      "source": "./plugins/hermeticormus-claude-code-game-development/unity-development",
+      "version": "2.0.0",
+      "description": "Unity 6 development: MonoBehaviour or DOTS architecture, URP and HDRP, Addressables, the Input System, ScriptableObjects, and idiomatic C#.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/unity-development",
+      "author": {
+        "name": "HermeticOrmus",
+        "url": "https://github.com/HermeticOrmus"
+      },
+      "icon": "https://github.com/HermeticOrmus.png"
+    },
+    {
+      "name": "unreal-engine",
+      "source": "./plugins/hermeticormus-claude-code-game-development/unreal-engine",
+      "version": "2.0.0",
+      "description": "Unreal Engine 5 development: Gameplay Framework, Blueprint or C++, the Gameplay Ability System, Enhanced Input, replication, and Lumen and Nanite.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/unreal-engine",
       "author": {
         "name": "HermeticOrmus",
         "url": "https://github.com/HermeticOrmus"
