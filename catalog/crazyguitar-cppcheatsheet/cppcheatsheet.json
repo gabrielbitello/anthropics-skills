@@ -1,0 +1,76 @@
+{
+  "id": "crazyguitar-cppcheatsheet/cppcheatsheet",
+  "sourceId": "crazyguitar-cppcheatsheet",
+  "name": "cppcheatsheet",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "developer-tools",
+  "description": "Comprehensive C/C++ programming reference covering modern C11-C23, C++11-C++23, system programming, CUDA GPU computing, debugging tools, Rust interop, and advanced topics",
+  "source": {
+    "repo": "crazyguitar/cppcheatsheet",
+    "commit": "c95c71df776260a208c9604ec873ca29aebedd86",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/crazyguitar/cppcheatsheet/tree/c95c71df776260a208c9604ec873ca29aebedd86",
+  "author": {
+    "name": "crazyguitar",
+    "url": "https://github.com/crazyguitar"
+  },
+  "components": {
+    "skills": 2,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/readable-cpp/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "cpp",
+          "rust",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cpp/references/guidelines.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 120,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/readable-cpp/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 177,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "063065a19bb496d4fa3715836d2435095891908df812cc2a4bd976e09562b16e",
+  "omittedFiles": 0,
+  "outputHash": "30c07e61c4f057cf3119d183872aff07fb53a6a0d4342decbfeccb71badd68f6",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T11:17:58.802Z"
+}
