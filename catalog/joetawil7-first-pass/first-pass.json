@@ -1,0 +1,191 @@
+{
+  "id": "joetawil7-first-pass/first-pass",
+  "sourceId": "joetawil7-first-pass",
+  "name": "first-pass",
+  "version": "0.9.3",
+  "upstreamVersion": "0.9.3",
+  "category": "developer-tools",
+  "description": "Makes your coding agent look around a change: ten questions before code, a reviewer that didn't write it, proof before done, bugs fixed as a class, and your habit words mapped to real checks.",
+  "source": {
+    "repo": "joetawil7/first-pass",
+    "commit": "09925bf379bf6c2cd960dee544361e2db26921b0",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/joetawil7/first-pass/tree/09925bf379bf6c2cd960dee544361e2db26921b0",
+  "author": {
+    "name": "joetawil7",
+    "url": "https://github.com/joetawil7"
+  },
+  "components": {
+    "skills": 10,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/hulk/SKILL.md",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 19,
+            "detail": "lift the rules"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bfba00e1f69c2e8cadb1427c5861ed2f638f6ca0836f94e3f93a5d51964fc87d",
+  "omittedFiles": 0,
+  "outputHash": "0c677cedf7adeeec92b8fcf9fd306af5334235ffe99e2af129b266ebaa7f44d0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "user-instruction-file",
+      "file": "skills/habit-words/SKILL.md",
+      "count": 2
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/premortem/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "user-instruction-file",
+      "file": "skills/setup-first-pass/SKILL.md",
+      "count": 3
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/setup-first-pass/SKILL.md",
+      "count": 17
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/setup-first-pass/SKILL.md",
+      "count": 4
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/ship-check/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/habit-words/SKILL.md",
+      "line": 21,
+      "detail": "~/.claude/projects"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/setup-first-pass/SKILL.md",
+      "line": 222,
+      "detail": ".claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/setup-first-pass/SKILL.md",
+      "line": 266,
+      "detail": ".claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/setup-first-pass/SKILL.md",
+      "line": 394,
+      "detail": ".claude/cursor-rules"
+    },
+    {
+      "detector": "plugin-cli-command",
+      "file": "skills/setup-first-pass/SKILL.md",
+      "line": 465,
+      "detail": "/plugin marketplace add"
+    },
+    {
+      "detector": "plugin-cli-command",
+      "file": "skills/setup-first-pass/SKILL.md",
+      "line": 466,
+      "detail": "/plugin install"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/habit-words/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/hulk/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/hulk/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/jev/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/jev/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/quick/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/quick/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/review/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/review/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/review/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/setup-first-pass/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/sharpen/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/sharpen/SKILL.md",
+      "detail": "argument-hint"
+    }
+  ],
+  "compatWarningsTotal": 19,
+  "harvestedAt": "2026-12-21T11:18:02.207Z"
+}
