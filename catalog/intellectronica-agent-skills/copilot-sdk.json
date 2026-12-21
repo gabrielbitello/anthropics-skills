@@ -1,0 +1,104 @@
+{
+  "id": "intellectronica-agent-skills/copilot-sdk",
+  "sourceId": "intellectronica-agent-skills",
+  "name": "copilot-sdk",
+  "version": "0.1.1775555186",
+  "upstreamVersion": "0.1.1775555186",
+  "category": "developer-tools",
+  "description": "This skill helps with GitHub Copilot SDK work across Node.js/TypeScript, Python, Go, .NET, and Java. It covers setup, authentication, permissions, streaming events, custom tools, custom agents, MCP se",
+  "source": {
+    "repo": "intellectronica/agent-skills",
+    "commit": "9b0e00ad1b941165e2506545bbfddafa34cf2cb8",
+    "path": "plugins/copilot-sdk",
+    "license": "CC0-1.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/intellectronica/agent-skills/tree/9b0e00ad1b941165e2506545bbfddafa34cf2cb8/plugins/copilot-sdk",
+  "author": {
+    "name": "intellectronica",
+    "url": "https://github.com/intellectronica"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/cli-agents-mcp.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/event-system.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "python",
+          "go",
+          "csharp",
+          "java"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/troubleshooting.md",
+        "blocks": 8,
+        "langs": [
+          "typescript",
+          "python",
+          "go",
+          "csharp",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/working-examples.md",
+        "blocks": 15,
+        "langs": [
+          "typescript",
+          "python",
+          "go",
+          "csharp",
+          "java"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "0450e9bb502bd8474409b22898752db1bab90409a39e08b5e7eb3ddd8a8bdc96",
+  "omittedFiles": 0,
+  "outputHash": "d0a551bd1c722ff7539b6c1a6f91b5c29ea504d912a9dabf02b3beca90ea73c2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:14.746Z"
+}
