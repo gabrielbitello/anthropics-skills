@@ -1,0 +1,58 @@
+{
+  "id": "intellectronica-agent-skills/context7",
+  "sourceId": "intellectronica-agent-skills",
+  "name": "intellectronica-agent-skills--context7",
+  "version": "0.1.1768935194",
+  "upstreamVersion": "0.1.1768935194",
+  "category": "developer-tools",
+  "description": "Retrieve up-to-date documentation for software libraries, frameworks, and components via the Context7 API. This skill should be used when looking up documentation for any programming library or framew",
+  "source": {
+    "repo": "intellectronica/agent-skills",
+    "commit": "9b0e00ad1b941165e2506545bbfddafa34cf2cb8",
+    "path": "plugins/context7",
+    "license": "CC0-1.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/intellectronica/agent-skills/tree/9b0e00ad1b941165e2506545bbfddafa34cf2cb8/plugins/context7",
+  "author": {
+    "name": "intellectronica",
+    "url": "https://github.com/intellectronica"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "3b7c1ff2ba7f3100061f3c7c31c401cd95000337f343116bb667a61a480ccc51",
+  "omittedFiles": 0,
+  "outputHash": "d5fd13ebf6de11f80c373be5bd02558062cbed8f2b18758b9dbdf627ca00e2d4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:14.418Z"
+}
