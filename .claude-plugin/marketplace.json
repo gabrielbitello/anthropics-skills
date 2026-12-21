@@ -943,6 +943,19 @@
       "icon": "https://github.com/phuryn.png"
     },
     {
+      "name": "agent-harness",
+      "source": "./plugins/phuryn-product-engineering/agent-harness",
+      "version": "0.1.1",
+      "description": "Make your own agent setup reliable: instruction files that are met at the moment they apply, rules held by hooks instead of prose, status that survives context compaction, the handover the next sessio",
+      "category": "developer-tools",
+      "homepage": "https://github.com/phuryn/product-engineering/tree/118c17bea2bc49e8ada8c09ce96f672cac5d31f1/agent-harness",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      },
+      "icon": "https://github.com/phuryn.png"
+    },
+    {
       "name": "agent-teams",
       "source": "./plugins/phuryn-product-engineering/agent-teams",
       "version": "0.1.0",
