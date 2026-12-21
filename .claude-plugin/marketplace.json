@@ -449,6 +449,19 @@
       "icon": "https://github.com/ChromeDevTools.png"
     },
     {
+      "name": "coderabbit",
+      "source": "./plugins/coderabbitai-skills/coderabbit",
+      "version": "1.3.0",
+      "description": "CodeRabbit is the governance and control layer for agentic software development helping developers trust AI written code.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/coderabbitai/skills/tree/45bd1ae2c471cd861b8b6903f7dcab7c57aa0e59",
+      "author": {
+        "name": "coderabbitai",
+        "url": "https://github.com/coderabbitai"
+      },
+      "icon": "https://github.com/coderabbitai.png"
+    },
+    {
       "name": "deepeval",
       "source": "./plugins/confident-ai-deepeval/deepeval",
       "version": "1.0.0",
@@ -2111,6 +2124,19 @@
         "url": "https://github.com/wshobson"
       },
       "icon": "https://github.com/wshobson.png"
+    },
+    {
+      "name": "zapier",
+      "source": "./plugins/zapier-zapier-mcp/zapier",
+      "version": "1.0.0",
+      "description": "Connect 9,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions directly from your client.",
+      "category": "other",
+      "homepage": "https://github.com/zapier/zapier-mcp/tree/54a12277a12c60df51ec16cf4e4ef0b27b166649/plugins/zapier",
+      "author": {
+        "name": "zapier",
+        "url": "https://github.com/zapier"
+      },
+      "icon": "https://github.com/zapier.png"
     }
   ]
 }
