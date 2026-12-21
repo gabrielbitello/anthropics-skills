@@ -1,0 +1,207 @@
+{
+  "id": "awslabs-agent-plugins/aws-amplify",
+  "sourceId": "awslabs-agent-plugins",
+  "name": "aws-amplify",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "developer-tools",
+  "description": "Build full-stack apps with AWS Amplify Gen 2 using guided workflows for authentication, data models, storage, GraphQL APIs, and Lambda functions.",
+  "source": {
+    "repo": "awslabs/agent-plugins",
+    "commit": "097fe8ad56d8a1d5e2c81d7880adf145553cf244",
+    "path": "plugins/aws-amplify",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/awslabs/agent-plugins/tree/097fe8ad56d8a1d5e2c81d7880adf145553cf244/plugins/aws-amplify",
+  "author": {
+    "name": "awslabs",
+    "url": "https://github.com/awslabs"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/advanced-features.md",
+        "blocks": 11,
+        "langs": [
+          "typescript",
+          "bash",
+          "tsx",
+          "kotlin"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/ai.md",
+        "blocks": 9,
+        "langs": [
+          "typescript",
+          "bash",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/auth-backend.md",
+        "blocks": 13,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/auth-mobile.md",
+        "blocks": 26,
+        "langs": [
+          "dart",
+          "swift",
+          "kotlin"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/auth-web.md",
+        "blocks": 3,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/core-mobile.md",
+        "blocks": 10,
+        "langs": [
+          "dart",
+          "swift",
+          "kotlin",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/core-web.md",
+        "blocks": 7,
+        "langs": [
+          "typescript",
+          "javascript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/data-backend.md",
+        "blocks": 14,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/data-mobile.md",
+        "blocks": 3,
+        "langs": [
+          "kotlin"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/data-web.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/deployment.md",
+        "blocks": 12,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/functions-and-api.md",
+        "blocks": 14,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/scaffolding.md",
+        "blocks": 14,
+        "langs": [
+          "bash",
+          "typescript",
+          "kotlin"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/storage-backend.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/storage-mobile.md",
+        "blocks": 5,
+        "langs": [
+          "dart",
+          "swift",
+          "kotlin"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/amplify-workflow/references/storage-web.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "aws-mcp",
+        "command": "uvx"
+      }
+    ]
+  },
+  "rawHash": "d4dfacf16dcd77dceaa8672cdb3db5753e3ff311175d36854275f3b1a32c2b63",
+  "omittedFiles": 0,
+  "outputHash": "fa78e986d31f5f46e3d9c05fccbf5697ae91672c0701762fa80ead564587767f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T11:18:06.019Z"
+}
