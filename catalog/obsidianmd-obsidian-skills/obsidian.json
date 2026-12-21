@@ -1,0 +1,87 @@
+{
+  "id": "obsidianmd-obsidian-skills/obsidian",
+  "sourceId": "obsidianmd-obsidian-skills",
+  "name": "obsidian",
+  "version": "1.2.5",
+  "upstreamVersion": "1.2.4",
+  "category": "productivity",
+  "description": "Work with local Obsidian vaults using the Obsidian CLI and skills for Markdown, Bases, Canvas, Sync and Publish, web extraction, and templates.",
+  "source": {
+    "repo": "obsidianmd/obsidian-skills",
+    "commit": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
+    "path": "plugins/obsidian",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian",
+  "author": {
+    "name": "obsidianmd",
+    "url": "https://github.com/obsidianmd"
+  },
+  "icon": "assets/icon.png",
+  "components": {
+    "skills": 7,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/defuddle/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/knap/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/obsidian-cli/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/obsidian-headless/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/obsidian-cli/SKILL.md",
+        "hits": [
+          {
+            "id": "en-remote-instructions",
+            "line": 12,
+            "detail": "check availability. if the command is missing, explain how to turn on the cli using https://"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "95274ed5c6abd4e5e44a469729e34ee9907a654162db796460985fe006025c3d",
+  "omittedFiles": 0,
+  "outputHash": "896b094cfa108b13504a14f856f469c12d804b6323d6853ebf92dccc01e0eaea",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T13:30:43.243Z"
+}
