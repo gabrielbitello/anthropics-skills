@@ -1060,6 +1060,19 @@
       "icon": "https://github.com/obra.png"
     },
     {
+      "name": "obsidian",
+      "source": "./plugins/obsidianmd-obsidian-skills/obsidian",
+      "version": "1.2.5",
+      "description": "Work with local Obsidian vaults using the Obsidian CLI and skills for Markdown, Bases, Canvas, Sync and Publish, web extraction, and templates.",
+      "category": "productivity",
+      "homepage": "https://github.com/obsidianmd/obsidian-skills/tree/43d0e1faa2c671b07264cfd5e2406d6f5745eba5/plugins/obsidian",
+      "author": {
+        "name": "obsidianmd",
+        "url": "https://github.com/obsidianmd"
+      },
+      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/obsidianmd-obsidian-skills/obsidian/assets/icon.png"
+    },
+    {
       "name": "reins",
       "source": "./plugins/pegasi-ai-reins/reins",
       "version": "0.0.13",
