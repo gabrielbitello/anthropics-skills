@@ -1,0 +1,173 @@
+{
+  "id": "mondaycom-mcp/monday-crm",
+  "sourceId": "mondaycom-mcp",
+  "name": "monday-crm",
+  "version": "0.6.4",
+  "upstreamVersion": "0.6.3",
+  "category": "productivity",
+  "description": "Run your sales pipeline in monday CRM from plain language. Start the day with a ranked deal briefing, build a forecast, turn meeting notes into deal updates, set up a CRM workspace from scratch, keep ",
+  "source": {
+    "repo": "mondaycom/mcp",
+    "commit": "1261f96cd447d814107ef3496341502c9486d53d",
+    "path": "plugins/monday-crm",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mondaycom/mcp/tree/1261f96cd447d814107ef3496341502c9486d53d/plugins/monday-crm",
+  "author": {
+    "name": "mondaycom",
+    "url": "https://github.com/mondaycom"
+  },
+  "icon": "assets/icon.png",
+  "components": {
+    "skills": 10,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/meeting-to-deal/examples/02-notetaker-missing.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 21,
+            "detail": "es dan"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 21,
+            "detail": "es dan"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b8976cc6710f7d0db6a70500f0f435c8f651c61286d03d340c0007dedcc132b0",
+  "omittedFiles": 0,
+  "outputHash": "907b7eb8e0cdc3f1883871bac540af3c8e8f15935c7b6f454201fb5311055a66",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/activity-insights/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/activity-insights/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/activity-insights/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/automate-crm/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/automate-crm/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/automate-crm/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/daily-briefing/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/daily-briefing/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/daily-briefing/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/data-cleanup/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/data-cleanup/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/data-cleanup/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/forecast/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/forecast/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/forecast/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/log-activity/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/log-activity/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/log-activity/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/meeting-to-deal/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/meeting-to-deal/SKILL.md",
+      "detail": "user-invocable"
+    }
+  ],
+  "compatWarningsTotal": 30,
+  "harvestedAt": "2026-12-21T13:32:17.162Z"
+}
