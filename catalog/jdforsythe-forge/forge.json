@@ -1,0 +1,65 @@
+{
+  "id": "jdforsythe-forge/forge",
+  "sourceId": "jdforsythe-forge",
+  "name": "forge",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "developer-tools",
+  "description": "Mission Planner, Agent Creator, Skill Creator, and Librarian — the complete Forge suite for science-backed AI team assembly",
+  "source": {
+    "repo": "jdforsythe/forge",
+    "commit": "b192c5c3779ec6696e4ef258c4b9b631ba61bcbb",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/jdforsythe/forge/tree/b192c5c3779ec6696e4ef258c4b9b631ba61bcbb",
+  "author": {
+    "name": "jdforsythe",
+    "url": "https://github.com/jdforsythe"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 0,
+    "agents": 3,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ef791aeba367065f8a9d8c7fc91cdab1b0c6817ed6874ba20bfc2069114cb3bb",
+  "omittedFiles": 0,
+  "outputHash": "1eeb0b3b8d9382c01d3963b5a5e0bc8f4b9dad974ccaddff4a7fe91f79afd2ab",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/agent-creator/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/mission-planner/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/mission-planner/SKILL.md",
+      "count": 2
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/mission-planner/SKILL.md",
+      "line": 214,
+      "detail": ".claude/teams"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-21T12:36:35.175Z"
+}
