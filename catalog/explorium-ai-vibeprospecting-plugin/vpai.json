@@ -1,0 +1,88 @@
+{
+  "id": "explorium-ai-vibeprospecting-plugin/vpai",
+  "sourceId": "explorium-ai-vibeprospecting-plugin",
+  "name": "vpai",
+  "version": "0.1.107",
+  "upstreamVersion": "0.1.107",
+  "category": "developer-tools",
+  "description": "Power your chat with B2B data: lead lists, company research, contact enrichment, and outreach personalization.",
+  "source": {
+    "repo": "explorium-ai/vibeprospecting-plugin",
+    "commit": "ca43f6d92395462d8915dc31364bbce6a83e4006",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/explorium-ai/vibeprospecting-plugin/tree/ca43f6d92395462d8915dc31364bbce6a83e4006",
+  "author": {
+    "name": "explorium-ai",
+    "url": "https://github.com/explorium-ai"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/vibe-prospecting/platforms/claude-code.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/vibe-prospecting/platforms/codex.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/vibe-prospecting/platforms/openclaw.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/vibe-prospecting/platforms/other.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "dd2c7753258eec9329708c15b25b19703670bef4a688f06a4b6de78243155f46",
+  "omittedFiles": 0,
+  "outputHash": "2db551b14d43b974fc857d95be40ab3386a935c879d0ca5162edb474f1eb04b5",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:12.006Z"
+}
