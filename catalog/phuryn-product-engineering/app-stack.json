@@ -1,0 +1,355 @@
+{
+  "id": "phuryn-product-engineering/app-stack",
+  "sourceId": "phuryn-product-engineering",
+  "name": "app-stack",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Build a SaaS app with coding agents on Next.js, Supabase, Clerk and Netlify: the path from idea to production, multi-tenant authorization, the production choices for Supabase and Clerk, environments a",
+  "source": {
+    "repo": "phuryn/product-engineering",
+    "commit": "118c17bea2bc49e8ada8c09ce96f672cac5d31f1",
+    "path": "app-stack",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/phuryn/product-engineering/tree/118c17bea2bc49e8ada8c09ce96f672cac5d31f1/app-stack",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 12,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 2
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/clerk-production/references/csp-and-variables.md",
+        "blocks": 1,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/embedded-agents/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/examples/agent-sdk/knowledge-agent.live.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/examples/agent-sdk/research-agent.live.test.ts"
+      },
+      {
+        "kind": "mcp",
+        "path": "skills/embedded-agents/examples/agent-sdk/research-agent/.mcp.json"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/examples/messages-api/knowledge-agent.live.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/examples/messages-api/research-agent.live.test.ts"
+      },
+      {
+        "kind": "mcp",
+        "path": "skills/embedded-agents/examples/messages-api/research-agent/.mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/embedded-agents/references/agent-sdk-playbook.md",
+        "blocks": 3,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/embedded-agents/references/agent-sdk.md",
+        "blocks": 2,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/embedded-agents/references/managed-playbook.md",
+        "blocks": 1,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/embedded-agents/references/managed.md",
+        "blocks": 2,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/embedded-agents/references/messages-api-playbook.md",
+        "blocks": 3,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/embedded-agents/references/messages-api.md",
+        "blocks": 2,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/scripts/discover-mcp-tools-agent-sdk.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/scripts/discover-mcp-tools-messages-api.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/scripts/new-agent.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/scripts/setup-managed.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/agent-card.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/agent-sdk/agent.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/agent-sdk/agent.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/agent-sdk/agents.live.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/agent-sdk/route.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/agent-sdk/specialists.live.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/managed/agent.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/managed/agent.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/managed/agents.live.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/managed/route.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/managed/specialists.live.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/messages-api/agent-mcp.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/messages-api/agent.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/messages-api/agent.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/messages-api/agents.live.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/messages-api/route.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/messages-api/specialists.live.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/proposals-route.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/proposals.contract.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/proposals.sql"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/proposals.sql.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/proposals.test.ts"
+      },
+      {
+        "kind": "script",
+        "path": "skills/embedded-agents/templates/proposals.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/environments/references/environments-and-branches.md",
+        "blocks": 2,
+        "langs": [
+          "sh",
+          "ts"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/mcp-server/scripts/check_package.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/mcp-server/scripts/test_check_package.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/saas-authorization/references/threat-model.md",
+        "blocks": 1,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-production/references/access-model.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supabase-production/references/migrations.md",
+        "blocks": 4,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/transactional-email/references/delivery.md",
+        "blocks": 3,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/ui-design/scripts/color.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ui-design/scripts/newcomer_pass.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/ui-design/scripts/test_newcomer_pass.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/uptime-monitoring/references/staygreen.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": "skills/embedded-agents/examples/agent-sdk/research-agent/.mcp.json",
+        "server": "perplexity",
+        "command": "npx"
+      },
+      {
+        "file": "skills/embedded-agents/examples/messages-api/research-agent/.mcp.json",
+        "server": "perplexity",
+        "command": "npx"
+      }
+    ]
+  },
+  "rawHash": "fc5e02d687ae3967382101b1f22cdbe6a31f3f60c5d4783fe7e943af87be862f",
+  "omittedFiles": 0,
+  "outputHash": "5f47dccdc5a650e7dcd1eb780aa138b792477dd645f1a094d60bb0e87d8b1512",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/mcp-server/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/supabase-production/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "skills/ui-design/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "skills/embedded-agents/references/agent-sdk-playbook.md",
+      "line": 180,
+      "detail": "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/ui-design/scripts/newcomer_pass.py",
+      "line": 275,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-21T11:15:20.329Z"
+}
