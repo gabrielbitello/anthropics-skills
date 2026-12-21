@@ -1,0 +1,120 @@
+{
+  "id": "testland-qa/qa-data-quality",
+  "sourceId": "testland-qa",
+  "name": "qa-data-quality",
+  "version": "1.1.7",
+  "upstreamVersion": "1.1.7",
+  "category": "developer-tools",
+  "description": "Data quality testing for analytical pipelines: dbt tests, Great Expectations, Soda checks, data contracts, and a go / no-go release gate. Extracts data contracts from data-product specs and covers too",
+  "source": {
+    "repo": "testland/qa",
+    "commit": "cfa6817f796fccdc1e7e70aecf3233a848ff83e5",
+    "path": "plugins/qa-data-quality",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-data-quality",
+  "author": {
+    "name": "testland",
+    "url": "https://github.com/testland"
+  },
+  "components": {
+    "skills": 6,
+    "commands": 0,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "agents/schema-diff-reviewer.md",
+        "blocks": 2,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/data-quality-gate/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/data-quality-gate/references/worked-example.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dbt-testing/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "sql",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dbt-testing/references/ci-integration.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dbt-testing/references/macros.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/great-expectations/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/soda-checks/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "313e499991ff10245b29a75e9574fa755615bf9d8182e6ec2ad4856dc475ea12",
+  "omittedFiles": 0,
+  "outputHash": "6df6e0e6819dee70398b52ea2427fa8ac970fb1656cff050f5e80d564f76ead6",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/data-anomaly-triager.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/schema-diff-reviewer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-21T12:36:24.042Z"
+}
