@@ -1,0 +1,85 @@
+{
+  "id": "langfuse-skills/langfuse",
+  "sourceId": "langfuse-skills",
+  "name": "langfuse",
+  "version": "1.10.0",
+  "upstreamVersion": "1.10.0",
+  "category": "developer-tools",
+  "description": "Skills for working with Langfuse, the open-source LLM engineering platform for tracing, prompt management, and evaluation.",
+  "source": {
+    "repo": "langfuse/skills",
+    "commit": "b86532b77f16f1e27c7cffa32bb632aa3cd9a352",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/langfuse/skills/tree/b86532b77f16f1e27c7cffa32bb632aa3cd9a352",
+  "author": {
+    "name": "langfuse",
+    "url": "https://github.com/langfuse"
+  },
+  "components": {
+    "skills": 2,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/langfuse/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/langfuse/references/cli.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/langfuse/references/prompt-migration.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "67cf3626a84361fc7b89397913c041c43010da4af179c73361c0eb3c5a867735",
+  "omittedFiles": 0,
+  "outputHash": "525f871688ad087e094c60c637b0b4d21bbf6d0582416528c48469e178522b17",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/langfuse/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/migrate-to-langfuse/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-21T11:18:15.539Z"
+}
