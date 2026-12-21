@@ -1,0 +1,48 @@
+{
+  "id": "hermeticormus-claude-code-game-development/input-systems",
+  "sourceId": "hermeticormus-claude-code-game-development",
+  "name": "input-systems",
+  "version": "2.0.0",
+  "upstreamVersion": "2.0.0",
+  "category": "developer-tools",
+  "description": "Game input systems: action maps, gamepad deadzones, input buffering, rebinding, touch controls, and rumble across Godot, Unity, and Unreal.",
+  "source": {
+    "repo": "HermeticOrmus/claude-code-game-development",
+    "commit": "b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c",
+    "path": "plugins/input-systems",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/input-systems",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "dedd5256d4ae9780b71c931895caca8bb47dc7c1c67788a78895126299f9adaf",
+  "omittedFiles": 0,
+  "outputHash": "2b9591840ebef3af44526f99835a61faf96f8ea61e8a67c7b185752bbce48c7a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:10.820Z"
+}
