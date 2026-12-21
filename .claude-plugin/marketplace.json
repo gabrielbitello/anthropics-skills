@@ -631,6 +631,19 @@
       "icon": "https://github.com/exa-labs.png"
     },
     {
+      "name": "vpai",
+      "source": "./plugins/explorium-ai-vibeprospecting-plugin/vpai",
+      "version": "0.1.107",
+      "description": "Power your chat with B2B data: lead lists, company research, contact enrichment, and outreach personalization.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/explorium-ai/vibeprospecting-plugin/tree/ca43f6d92395462d8915dc31364bbce6a83e4006",
+      "author": {
+        "name": "explorium-ai",
+        "url": "https://github.com/explorium-ai"
+      },
+      "icon": "https://github.com/explorium-ai.png"
+    },
+    {
       "name": "expo",
       "source": "./plugins/expo-skills/expo",
       "version": "1.13.9",
@@ -676,6 +689,19 @@
       "description": "Godot 4 development: Node tree and scene design, signals, resources, physics, animation, typed GDScript or C#, GDExtension, and GUT tests.",
       "category": "developer-tools",
       "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/godot-development",
+      "author": {
+        "name": "HermeticOrmus",
+        "url": "https://github.com/HermeticOrmus"
+      },
+      "icon": "https://github.com/HermeticOrmus.png"
+    },
+    {
+      "name": "input-systems",
+      "source": "./plugins/hermeticormus-claude-code-game-development/input-systems",
+      "version": "2.0.0",
+      "description": "Game input systems: action maps, gamepad deadzones, input buffering, rebinding, touch controls, and rumble across Godot, Unity, and Unreal.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/input-systems",
       "author": {
         "name": "HermeticOrmus",
         "url": "https://github.com/HermeticOrmus"
