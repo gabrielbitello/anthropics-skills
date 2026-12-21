@@ -1450,6 +1450,19 @@
       "icon": "https://github.com/tavily-ai.png"
     },
     {
+      "name": "qa-bug-repro",
+      "source": "./plugins/testland-qa/qa-bug-repro",
+      "version": "1.9.3",
+      "description": "Bug reproduction and triage: well-formed bug reports, minimal failing tests built from issue reports, and CI failure classification before a fix starts. Also classifies production escapes by root gap.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-bug-repro",
+      "author": {
+        "name": "testland",
+        "url": "https://github.com/testland"
+      },
+      "icon": "https://github.com/testland.png"
+    },
+    {
       "name": "qa-contract-testing",
       "source": "./plugins/testland-qa/qa-contract-testing",
       "version": "1.1.14",
@@ -1469,6 +1482,19 @@
       "description": "Data quality testing for analytical pipelines: dbt tests, Great Expectations, Soda checks, data contracts, and a go / no-go release gate. Extracts data contracts from data-product specs and covers too",
       "category": "developer-tools",
       "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-data-quality",
+      "author": {
+        "name": "testland",
+        "url": "https://github.com/testland"
+      },
+      "icon": "https://github.com/testland.png"
+    },
+    {
+      "name": "qa-flake-triage",
+      "source": "./plugins/testland-qa/qa-flake-triage",
+      "version": "1.5.9",
+      "description": "Flaky test triage: find the condition a flake depends on, quarantine it with an expiry date, fix known flake patterns, and track flake rates. Agents (e2e-flake-bisector, regression-bisector) rerun a t",
+      "category": "developer-tools",
+      "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-flake-triage",
       "author": {
         "name": "testland",
         "url": "https://github.com/testland"
