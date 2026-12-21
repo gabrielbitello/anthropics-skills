@@ -436,6 +436,19 @@
       "icon": "https://github.com/confident-ai.png"
     },
     {
+      "name": "cppcheatsheet",
+      "source": "./plugins/crazyguitar-cppcheatsheet/cppcheatsheet",
+      "version": "1.0.0",
+      "description": "Comprehensive C/C++ programming reference covering modern C11-C23, C++11-C++23, system programming, CUDA GPU computing, debugging tools, Rust interop, and advanced topics",
+      "category": "developer-tools",
+      "homepage": "https://github.com/crazyguitar/cppcheatsheet/tree/c95c71df776260a208c9604ec873ca29aebedd86",
+      "author": {
+        "name": "crazyguitar",
+        "url": "https://github.com/crazyguitar"
+      },
+      "icon": "https://github.com/crazyguitar.png"
+    },
+    {
       "name": "drift",
       "source": "./plugins/dadbodgeoff-drift/drift",
       "version": "0.1.0",
