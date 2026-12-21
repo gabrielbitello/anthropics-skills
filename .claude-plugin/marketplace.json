@@ -904,6 +904,32 @@
       "icon": "https://github.com/localixai.png"
     },
     {
+      "name": "dispatch",
+      "source": "./plugins/localixai-plugins/dispatch",
+      "version": "0.1.3",
+      "description": "Sends each task to the agent that already did the work: finds the subagent or past session that knows it, wakes it with its memory, and queues the rest by priority.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/localixai/plugins/tree/883b7af3d3b5a960c5807d4ee23272e415130d2e/plugins/dispatch",
+      "author": {
+        "name": "localixai",
+        "url": "https://github.com/localixai"
+      },
+      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/dispatch/.claude-plugin/icon.png"
+    },
+    {
+      "name": "localix-loop",
+      "source": "./plugins/localixai-plugins/localix-loop",
+      "version": "0.1.1",
+      "description": "An agent loop for Claude Code where \"done\" means proven: a hook runs your checks after every change, keeps only what improves the score, and rolls back the rest.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/localixai/plugins/tree/883b7af3d3b5a960c5807d4ee23272e415130d2e/plugins/localix-loop",
+      "author": {
+        "name": "localixai",
+        "url": "https://github.com/localixai"
+      },
+      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/localix-loop/.claude-plugin/icon.png"
+    },
+    {
       "name": "test-anything",
       "source": "./plugins/localixai-plugins/test-anything",
       "version": "0.1.0",
