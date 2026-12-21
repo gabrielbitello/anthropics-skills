@@ -1,0 +1,58 @@
+{
+  "id": "zapier-zapier-mcp/zapier",
+  "sourceId": "zapier-zapier-mcp",
+  "name": "zapier",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "other",
+  "description": "Connect 9,000+ apps to your AI workflow. Discover, enable, and execute Zapier actions directly from your client.",
+  "source": {
+    "repo": "zapier/zapier-mcp",
+    "commit": "54a12277a12c60df51ec16cf4e4ef0b27b166649",
+    "path": "plugins/zapier",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/zapier/zapier-mcp/tree/54a12277a12c60df51ec16cf4e4ef0b27b166649/plugins/zapier",
+  "author": {
+    "name": "zapier",
+    "url": "https://github.com/zapier"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a17fa35da6a5383340aa73306dd08cc034947aff067af8ed45770f15d2a9c65a",
+  "omittedFiles": 0,
+  "outputHash": "50632668e2f68e32f0f3445da55df5a8481f7d1b7b9c9955edebcb421f3047d3",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/zapier-onboard/SKILL.md",
+      "line": 179,
+      "detail": "~/.claude/mcp.json"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "agents/zapier-mcp.agent.md",
+      "detail": "target"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-21T12:36:20.607Z"
+}
