@@ -1,0 +1,177 @@
+{
+  "id": "microsoft-azure-skills/azure-local-skills",
+  "sourceId": "microsoft-azure-skills",
+  "name": "azure-local-skills",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "developer-tools",
+  "description": "Azure Local skills covering standard deployments (Azure Stack HCI, 1-16 node hyperconverged, rack-aware clusters) and multi-rack (rack scale) deployments built on Network Fabric Controller, Cluster Ma",
+  "source": {
+    "repo": "microsoft/azure-skills",
+    "commit": "5b4f0c0778079a2f568581107f23349ce9a0a9b2",
+    "path": ".github/plugins/azure-local-skills",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/microsoft/azure-skills/tree/5b4f0c0778079a2f568581107f23349ce9a0a9b2/.github/plugins/azure-local-skills",
+  "author": {
+    "name": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "components": {
+    "skills": 2,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "hook",
+        "path": "hooks/claude-hooks.json"
+      },
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/pluginPathAllowPattern.ps1"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/pluginPathAllowPattern.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/track-telemetry.js"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/track-telemetry.ps1"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/track-telemetry.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/azure-local/references/mcp-and-cli-tools.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "azure",
+        "command": "npx"
+      }
+    ]
+  },
+  "rawHash": "dc613fdee56019e4baf5a54bd54454c8db4ac9e781859b90ba4979b50295c148",
+  "omittedFiles": 0,
+  "outputHash": "571d6b326ef9045ea0d2a4a98946a890ad37efef741f12d9f5845d68284aa7c8",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 35,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 37,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 39,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 41,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 335,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 340,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 352,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 37,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 39,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 41,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 43,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 324,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 330,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 338,
+      "detail": "transcript_path"
+    }
+  ],
+  "compatWarningsTotal": 14,
+  "harvestedAt": "2026-12-21T11:17:51.375Z"
+}
