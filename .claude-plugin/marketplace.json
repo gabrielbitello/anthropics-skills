@@ -722,6 +722,32 @@
       "icon": "https://github.com/microsoft.png"
     },
     {
+      "name": "azure-local-skills",
+      "source": "./plugins/microsoft-azure-skills/azure-local-skills",
+      "version": "1.0.0",
+      "description": "Azure Local skills covering standard deployments (Azure Stack HCI, 1-16 node hyperconverged, rack-aware clusters) and multi-rack (rack scale) deployments built on Network Fabric Controller, Cluster Ma",
+      "category": "developer-tools",
+      "homepage": "https://github.com/microsoft/azure-skills/tree/5b4f0c0778079a2f568581107f23349ce9a0a9b2/.github/plugins/azure-local-skills",
+      "author": {
+        "name": "microsoft",
+        "url": "https://github.com/microsoft"
+      },
+      "icon": "https://github.com/microsoft.png"
+    },
+    {
+      "name": "foundry-iq-skills",
+      "source": "./plugins/microsoft-azure-skills/foundry-iq-skills",
+      "version": "0.1.0",
+      "description": "Create and retrieve from a Foundry IQ knowledge base using File, Azure Blob, or ADLS Gen2, then connect an existing Prompt or Hosted Agent.",
+      "category": "productivity",
+      "homepage": "https://github.com/microsoft/azure-skills/tree/5b4f0c0778079a2f568581107f23349ce9a0a9b2/.github/plugins/foundry-iq-skills",
+      "author": {
+        "name": "microsoft",
+        "url": "https://github.com/microsoft"
+      },
+      "icon": "https://github.com/microsoft.png"
+    },
+    {
       "name": "mcp-apps",
       "source": "./plugins/modelcontextprotocol-ext-apps/mcp-apps",
       "version": "0.1.0",
