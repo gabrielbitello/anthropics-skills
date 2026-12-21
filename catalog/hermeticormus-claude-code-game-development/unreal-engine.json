@@ -1,0 +1,56 @@
+{
+  "id": "hermeticormus-claude-code-game-development/unreal-engine",
+  "sourceId": "hermeticormus-claude-code-game-development",
+  "name": "unreal-engine",
+  "version": "2.0.0",
+  "upstreamVersion": "2.0.0",
+  "category": "developer-tools",
+  "description": "Unreal Engine 5 development: Gameplay Framework, Blueprint or C++, the Gameplay Ability System, Enhanced Input, replication, and Lumen and Nanite.",
+  "source": {
+    "repo": "HermeticOrmus/claude-code-game-development",
+    "commit": "b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c",
+    "path": "plugins/unreal-engine",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/unreal-engine",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/unreal-patterns/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "cpp"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "99c7074fbc8d5883abcda39b53378998fe02af946cb21aa9b7634379110b4163",
+  "omittedFiles": 0,
+  "outputHash": "126a0b7d6f940f70044f17a2aa416aae46c87f8be56f66d8dcd774e37d546e93",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:10.318Z"
+}
