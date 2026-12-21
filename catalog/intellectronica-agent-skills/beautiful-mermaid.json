@@ -1,0 +1,66 @@
+{
+  "id": "intellectronica-agent-skills/beautiful-mermaid",
+  "sourceId": "intellectronica-agent-skills",
+  "name": "beautiful-mermaid",
+  "version": "0.1.1769684732",
+  "upstreamVersion": "0.1.1769684732",
+  "category": "productivity",
+  "description": "Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid diagram.",
+  "source": {
+    "repo": "intellectronica/agent-skills",
+    "commit": "9b0e00ad1b941165e2506545bbfddafa34cf2cb8",
+    "path": "plugins/beautiful-mermaid",
+    "license": "CC0-1.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/intellectronica/agent-skills/tree/9b0e00ad1b941165e2506545bbfddafa34cf2cb8/plugins/beautiful-mermaid",
+  "author": {
+    "name": "intellectronica",
+    "url": "https://github.com/intellectronica"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "scripts/create-html.ts"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/render.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "0d35384be4e00bd0a4a0ae0263d235f81e43a6b7741c8b8305e408ac4a85fef4",
+  "omittedFiles": 0,
+  "outputHash": "97e73d7a752e93749bab1516bba4184ec04682bdf416616eb0a18950b426f9b3",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:14.143Z"
+}
