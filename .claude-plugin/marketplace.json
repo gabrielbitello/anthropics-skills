@@ -192,6 +192,19 @@
       "icon": "https://github.com/Airtable.png"
     },
     {
+      "name": "amd-skills",
+      "source": "./plugins/amd-skills/amd-skills",
+      "version": "0.1.0",
+      "description": "AMD's verified Agent Skills in one plugin: route image/audio through local AI on Ryzen AI, serve LLMs on AMD Instinct GPUs with vLLM, optimize inference throughput with Hyperloom, and analyze GPU kern",
+      "category": "developer-tools",
+      "homepage": "https://github.com/amd/skills/tree/d4417422312c82d4761d3255b69bfcd411147cf3/skills",
+      "author": {
+        "name": "amd",
+        "url": "https://github.com/amd"
+      },
+      "icon": "https://github.com/amd.png"
+    },
+    {
       "name": "agent-sdk-dev",
       "source": "./plugins/anthropics-claude-plugins-official/agent-sdk-dev",
       "version": "1.0.1",
@@ -780,6 +793,19 @@
       "description": "This skill helps with GitHub Copilot SDK work across Node.js/TypeScript, Python, Go, .NET, and Java. It covers setup, authentication, permissions, streaming events, custom tools, custom agents, MCP se",
       "category": "developer-tools",
       "homepage": "https://github.com/intellectronica/agent-skills/tree/9b0e00ad1b941165e2506545bbfddafa34cf2cb8/plugins/copilot-sdk",
+      "author": {
+        "name": "intellectronica",
+        "url": "https://github.com/intellectronica"
+      },
+      "icon": "https://github.com/intellectronica.png"
+    },
+    {
+      "name": "gog-cli",
+      "source": "./plugins/intellectronica-agent-skills/gog-cli",
+      "version": "0.1.1777131088",
+      "description": "Use this skill whenever the user wants to operate Google Workspace from the command line with gog/gogcli, including Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, Apps Script, Chat, Classroom, C",
+      "category": "productivity",
+      "homepage": "https://github.com/intellectronica/agent-skills/tree/9b0e00ad1b941165e2506545bbfddafa34cf2cb8/plugins/gog-cli",
       "author": {
         "name": "intellectronica",
         "url": "https://github.com/intellectronica"
