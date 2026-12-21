@@ -1,0 +1,72 @@
+{
+  "id": "hermeticormus-claude-code-game-development/unity-development",
+  "sourceId": "hermeticormus-claude-code-game-development",
+  "name": "unity-development",
+  "version": "2.0.0",
+  "upstreamVersion": "2.0.0",
+  "category": "developer-tools",
+  "description": "Unity 6 development: MonoBehaviour or DOTS architecture, URP and HDRP, Addressables, the Input System, ScriptableObjects, and idiomatic C#.",
+  "source": {
+    "repo": "HermeticOrmus/claude-code-game-development",
+    "commit": "b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c",
+    "path": "plugins/unity-development",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/unity-development",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "agents/unity-engineer.md",
+        "blocks": 3,
+        "langs": [
+          "csharp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/unity-development/unity.md",
+        "blocks": 2,
+        "langs": [
+          "csharp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/unity-development/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "csharp"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "279f813d2b6de1202e4524122792c57d84bef774c1a1de0cfbb9f92dee667e3e",
+  "omittedFiles": 0,
+  "outputHash": "74f0f556fde293f9717e21a3662083f02d2ea06a2657de903dcdfea06a4e81b0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:10.066Z"
+}
