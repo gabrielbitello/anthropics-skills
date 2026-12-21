@@ -1320,6 +1320,19 @@
       "icon": "https://github.com/Protocol-zero-0.png"
     },
     {
+      "name": "qdrant",
+      "source": "./plugins/qdrant-skills/qdrant",
+      "version": "1.0.0",
+      "description": "Agent skills for Qdrant vector search",
+      "category": "other",
+      "homepage": "https://github.com/qdrant/skills/tree/d2127f6e1b9c6611fff10fe939c6fb17761aaec2",
+      "author": {
+        "name": "qdrant",
+        "url": "https://github.com/qdrant"
+      },
+      "icon": "https://github.com/qdrant.png"
+    },
+    {
       "name": "railway",
       "source": "./plugins/railwayapp-railway-skills/railway",
       "version": "1.5.2",
