@@ -566,6 +566,19 @@
       "icon": "https://github.com/dogwood-policy.png"
     },
     {
+      "name": "duckdb-skills",
+      "source": "./plugins/duckdb-duckdb-skills/duckdb-skills",
+      "version": "0.2.4",
+      "description": "DuckDB-powered skills for Claude Code: read any data file, attach and query DuckDB databases, search DuckDB/DuckLake docs, search past session logs, and install/update DuckDB extensions.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/duckdb/duckdb-skills/tree/7feda8e01e22bc0886c86123f3884947e36d8c69",
+      "author": {
+        "name": "duckdb",
+        "url": "https://github.com/duckdb"
+      },
+      "icon": "https://github.com/duckdb.png"
+    },
+    {
       "name": "canvas",
       "source": "./plugins/dvdsgl-claude-canvas/canvas",
       "version": "0.1.0",
