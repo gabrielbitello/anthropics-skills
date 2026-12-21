@@ -1255,6 +1255,19 @@
       "icon": "https://github.com/tavily-ai.png"
     },
     {
+      "name": "qt-development-skills",
+      "source": "./plugins/theqtcompanyrnd-agent-skills/qt-development-skills",
+      "version": "1.7.3",
+      "description": "This plug-in contains agentic engineering skills for Qt software development, such as Qt C++/QML code review, QML coding, or Qt C++/QML code documentation skills, plus the hosted Qt Documentation MCP ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/TheQtCompanyRnD/agent-skills/tree/a784c48445e34f126760f17ba0600a25f2d19968",
+      "author": {
+        "name": "TheQtCompanyRnD",
+        "url": "https://github.com/TheQtCompanyRnD"
+      },
+      "icon": "https://github.com/TheQtCompanyRnD.png"
+    },
+    {
       "name": "accessibility-tester",
       "source": "./plugins/voltagent-awesome-claude-code-subagents/accessibility-tester",
       "version": "0.1.0",
