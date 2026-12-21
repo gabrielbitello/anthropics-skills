@@ -1,0 +1,264 @@
+{
+  "id": "duckdb-duckdb-skills/duckdb-skills",
+  "sourceId": "duckdb-duckdb-skills",
+  "name": "duckdb-skills",
+  "version": "0.2.4",
+  "upstreamVersion": "0.2.4",
+  "category": "developer-tools",
+  "description": "DuckDB-powered skills for Claude Code: read any data file, attach and query DuckDB databases, search DuckDB/DuckLake docs, search past session logs, and install/update DuckDB extensions.",
+  "source": {
+    "repo": "duckdb/duckdb-skills",
+    "commit": "7feda8e01e22bc0886c86123f3884947e36d8c69",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/duckdb/duckdb-skills/tree/7feda8e01e22bc0886c86123f3884947e36d8c69",
+  "author": {
+    "name": "duckdb",
+    "url": "https://github.com/duckdb"
+  },
+  "components": {
+    "skills": 9,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/attach-db/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/convert-file/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/duckdb-docs/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/install-duckdb/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/install-duckdb/eval.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/query/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/read-file/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/read-memories/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/s3-explore/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "sql",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/spatial/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "sql",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/spatial/references/functions.md",
+        "blocks": 7,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/spatial/references/overture.md",
+        "blocks": 5,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/install-duckdb/SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 27,
+            "detail": "curl -fssl https://install.duckdb.org | sh"
+          },
+          {
+            "id": "pipe-to-shell",
+            "line": 68,
+            "detail": "curl -fssl https://install.duckdb.org | sh"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b9e86531fd2f149da05e33d52d86a4a93c982bd56132b385779eb34c75b6491e",
+  "omittedFiles": 0,
+  "outputHash": "bee792bd43c54e8cc6a4ab4e18c523b560cfc209f1adc7997c767d36b62c2df8",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/read-memories/SKILL.md",
+      "line": 32,
+      "detail": ".claude/projects"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/read-memories/SKILL.md",
+      "line": 33,
+      "detail": ".claude/projects"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/attach-db/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/attach-db/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/convert-file/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/convert-file/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/duckdb-docs/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/duckdb-docs/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/install-duckdb/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/install-duckdb/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/query/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/query/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/read-file/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/read-file/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/read-memories/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/read-memories/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/s3-explore/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/s3-explore/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/spatial/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/spatial/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 20,
+  "harvestedAt": "2026-12-21T12:00:58.182Z"
+}
