@@ -1,0 +1,101 @@
+{
+  "id": "testland-qa/qa-bug-repro",
+  "sourceId": "testland-qa",
+  "name": "qa-bug-repro",
+  "version": "1.9.3",
+  "upstreamVersion": "1.9.3",
+  "category": "developer-tools",
+  "description": "Bug reproduction and triage: well-formed bug reports, minimal failing tests built from issue reports, and CI failure classification before a fix starts. Also classifies production escapes by root gap.",
+  "source": {
+    "repo": "testland/qa",
+    "commit": "cfa6817f796fccdc1e7e70aecf3233a848ff83e5",
+    "path": "plugins/qa-bug-repro",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-bug-repro",
+  "author": {
+    "name": "testland",
+    "url": "https://github.com/testland"
+  },
+  "components": {
+    "skills": 3,
+    "commands": 0,
+    "agents": 3,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "agents/bug-report-from-recording.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/bug-repro-builder.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/bug-report-template/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/bug-report-template/references/parsers.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/defect-escape-taxonomy/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a56b5437ebf5dc098aab037a4ef02b84542ade227d208d8fe74d4a2ca91cde20",
+  "omittedFiles": 0,
+  "outputHash": "8bc741da38992dacc9645922570b7e157fa1288237263d7d5dee95c80755dff0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/bug-report-from-recording.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/bug-repro-builder.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/defect-pipeline-runner.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 3,
+  "harvestedAt": "2026-12-21T12:36:30.010Z"
+}
