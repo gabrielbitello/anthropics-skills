@@ -1,0 +1,219 @@
+{
+  "id": "productfculty-aipm-pm-copilot-by-product-faculty/pm-copilot",
+  "sourceId": "productfculty-aipm-pm-copilot-by-product-faculty",
+  "name": "pm-copilot",
+  "version": "2.1.0",
+  "upstreamVersion": "2.1.0",
+  "category": "productivity",
+  "description": "The AI-native PM operating system — deep, framework-grounded PM skills with live MCP tool integrations, chained sub-agent workflows, and persistent user memory. Built for solo PMs and founding PMs who",
+  "source": {
+    "repo": "Productfculty-aipm/PM-Copilot-by-Product-Faculty",
+    "commit": "8a4cb73aa6ceab1128c59b6267e68bb7104c4426",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/Productfculty-aipm/PM-Copilot-by-Product-Faculty/tree/8a4cb73aa6ceab1128c59b6267e68bb7104c4426",
+  "author": {
+    "name": "Productfculty-aipm",
+    "url": "https://github.com/Productfculty-aipm"
+  },
+  "components": {
+    "skills": 65,
+    "commands": 17,
+    "agents": 8,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/llm-as-judge/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/regression-testing/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/sql-generation/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "sql"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "linear",
+        "command": "npx"
+      },
+      {
+        "file": ".mcp.json",
+        "server": "jira",
+        "command": "npx"
+      },
+      {
+        "file": ".mcp.json",
+        "server": "notion",
+        "command": "npx"
+      },
+      {
+        "file": ".mcp.json",
+        "server": "slack",
+        "command": "npx"
+      },
+      {
+        "file": ".mcp.json",
+        "server": "github",
+        "command": "npx"
+      }
+    ]
+  },
+  "rawHash": "125abc24bbabd5a444adb1eff72827febee3f4c11b556cd18dce8183295b5fe1",
+  "omittedFiles": 0,
+  "outputHash": "4a28f0a64e338a0571aa9961d8a5b1b0232e60ccedd476a8acbd87838570990d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 17
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/ai-evaluator.md",
+      "line": 31,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/discovery-researcher.md",
+      "line": 30,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/document-writer.md",
+      "line": 30,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/gtm-planner.md",
+      "line": 30,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/market-researcher.md",
+      "line": 31,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/metrics-analyst.md",
+      "line": 31,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/stakeholder-communicator.md",
+      "line": 30,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/strategy-analyst.md",
+      "line": 30,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ab-test-design/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/ai-feature-monetization/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/altitude-horizon/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/assumption-mapping/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/attitudinal-segmentation/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/audience-tailoring/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/beachhead-mapping/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/becoming-senior-pm/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/cohort-analysis/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/competitive-positioning/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/competitor-battlecards/SKILL.md",
+      "detail": "version"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/continuous-interview-synthesis/SKILL.md",
+      "detail": "version"
+    }
+  ],
+  "compatWarningsTotal": 73,
+  "harvestedAt": "2026-12-21T11:18:09.391Z"
+}
