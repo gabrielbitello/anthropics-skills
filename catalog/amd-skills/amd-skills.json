@@ -1,0 +1,1118 @@
+{
+  "id": "amd-skills/amd-skills",
+  "sourceId": "amd-skills",
+  "name": "amd-skills",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "AMD's verified Agent Skills in one plugin: route image/audio through local AI on Ryzen AI, serve LLMs on AMD Instinct GPUs with vLLM, optimize inference throughput with Hyperloom, and analyze GPU kern",
+  "source": {
+    "repo": "amd/skills",
+    "commit": "d4417422312c82d4761d3255b69bfcd411147cf3",
+    "path": "skills",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/amd/skills/tree/d4417422312c82d4761d3255b69bfcd411147cf3/skills",
+  "author": {
+    "name": "amd",
+    "url": "https://github.com/amd"
+  },
+  "components": {
+    "skills": 21,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "flydsl-kernel-authoring/SKILL.md",
+        "blocks": 18,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "flydsl-kernel-authoring/references/data-movement.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "flydsl-kernel-authoring/references/environment-and-debugging.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "flydsl-kernel-authoring/references/layout-algebra.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "flydsl-kernel-authoring/references/mfma-and-reductions.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "flydsl-kernel-authoring/references/recipes.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "flydsl-kernel-trace-analysis/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "flydsl-kernel-trace-analysis/evals/fixtures/offline/ui_output_agent_0_dispatch_3/source_0_kernel.py"
+      },
+      {
+        "kind": "script",
+        "path": "flydsl-kernel-trace-analysis/scripts/hotspot_analyzer.py"
+      },
+      {
+        "kind": "script",
+        "path": "flydsl-kernel-trace-analysis/scripts/pmc_l2_analyzer.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "hyperloom-workload-optimizer/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "lemonade-router-builder/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "lemonade-router-builder/reference.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "lemonade-router-builder/scripts/sync_schema.py"
+      },
+      {
+        "kind": "script",
+        "path": "lemonade-router-builder/scripts/validate.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "local-ai-app-integration/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "powershell",
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "local-ai-app-integration/evals/files/apikey-guard/main.py"
+      },
+      {
+        "kind": "script",
+        "path": "local-ai-app-integration/evals/files/openai-stub/main.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "local-ai-app-integration/reference.md",
+        "blocks": 2,
+        "langs": [
+          "python",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "local-ai-use/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "local-ai-use/reference.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "local-ai-use/scripts/setup_local_ai.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "local-ai-use/templates/local-ai-rule.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "magpie-kernel-evaluator/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "magpie-kernel-evaluator/examples.md",
+        "blocks": 11,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "moat-cuda-to-rocm/assets/hip_link_win.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "quark-install/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "quark-torch-llm-ptq/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "quark-torch-llm-ptq/references/environment.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "quark-torch-llm-ptq/references/model-intake.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "quark-torch-llm-ptq/references/quant-plan.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "quark-torch-llm-ptq/references/troubleshooting.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "rocm-doctor/evals/hooks.py"
+      },
+      {
+        "kind": "script",
+        "path": "rocm-doctor/evals/test_hooks.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "rocprofiler-pc-sampling/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "rocprofiler-pc-sampling/evals/resources/myHipProgram.hip.cpp"
+      },
+      {
+        "kind": "script",
+        "path": "rocprofiler-pc-sampling/scripts/analyze_pc_sampling.py"
+      },
+      {
+        "kind": "script",
+        "path": "rocprofiler-pc-sampling/tests/test_analyze_pc_sampling.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "rocprofiler-systems-choosing-a-profiling-preset/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "rocprofiler-systems-discovering-profiling-options/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "rocprofiler-systems-instrumenting-binaries/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "serving-llms-on-epyc/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-epyc/scripts/check_model.py"
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-epyc/scripts/cpu_tune.py"
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-epyc/scripts/detect.py"
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-epyc/scripts/estimate_memory.py"
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-epyc/scripts/validate.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "serving-llms-on-instinct/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-instinct/evals/hooks.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "serving-llms-on-instinct/reference.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-instinct/scripts/detect.py"
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-instinct/scripts/estimate_vram.py"
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-instinct/scripts/sync_recipes.py"
+      },
+      {
+        "kind": "script",
+        "path": "serving-llms-on-instinct/scripts/validate.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/convolution-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/cpu-idle-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/elementwise-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/gemm-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/generic-op-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/kernel-coherence-agent.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/kernel-fusion-analyzer.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/kernel-stem-preprocessing-agent.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/kernel-unification-agent.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/model-identification-agent.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/moe-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/multi-kernel-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/norm-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/reduce-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/roofline-augment-agent.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/sdpa-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/semantic-comparison-agent.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/agents/triton-analyzer.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/evals/README.md",
+        "blocks": 15,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_scripts/generate_ref.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_scripts/kill_eval_jobs.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_scripts/pack_test_archives.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_scripts/run_pi_analysis_in_docker.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_scripts/run_repeatability_parallel.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_utils/aggregate_repeatability.py"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_utils/compare_lca_partitions.py"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_utils/merge_results.py"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_utils/quality_scripted_evals.py"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/eval_utils/workflow_scripted_evals.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/evals/partial_tests/README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/partial_tests/eval_utils/semantic_partition_scripted_evals.py"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/partial_tests/eval_utils/semantic_purity_aggregate.py"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/partial_tests/generate_gold_ref.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/partial_tests/run_partial_tests.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/evals/skills/eval-post-processing/reference.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "tracelens-analysis-orchestrator/evals/skills/eval-post-processing/run_post_processing.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/reference.md",
+        "blocks": 19,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "tracelens-analysis-orchestrator/templates/sub_agent_spec.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "flydsl-kernel-trace-analysis/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 391,
+            "detail": "tcc"
+          },
+          {
+            "id": "build-native",
+            "line": 477,
+            "detail": "tcc"
+          },
+          {
+            "id": "exec-bit",
+            "line": 139,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "flydsl-kernel-trace-analysis/scripts/pmc_l2_analyzer.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 85,
+            "detail": "tcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "local-ai-app-integration/evals/evals.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 70,
+            "detail": "pyinstaller"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "moat-cuda-to-rocm/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 90,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 105,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 115,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 132,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 155,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "moat-cuda-to-rocm/assets/HipCxx23Shim.cmake",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 5,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "moat-cuda-to-rocm/assets/hip_link_win.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 7,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 12,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 66,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 78,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "moat-cuda-to-rocm/evals/evals.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "cmake build"
+          },
+          {
+            "id": "build-native",
+            "line": 45,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "moat-cuda-to-rocm/references/assess-existing-support.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 20,
+            "detail": "cmake build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "moat-cuda-to-rocm/references/fault-classes.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 349,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 546,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 547,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 549,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 550,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 6
+      },
+      {
+        "kind": "binary-build",
+        "path": "moat-cuda-to-rocm/references/naming.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 9,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "moat-cuda-to-rocm/references/strategy-a-cmake.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 43,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 71,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 73,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 112,
+            "detail": "g++"
+          },
+          {
+            "id": "build-native",
+            "line": 117,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "moat-cuda-to-rocm/references/validation.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 8,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 9,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 11,
+            "detail": "g++"
+          },
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 6
+      },
+      {
+        "kind": "binary-build",
+        "path": "quark-install/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 59,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 172,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "remote-code",
+        "path": "rocm-doctor/SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 93,
+            "detail": "curl -fssl https://raw.githubusercontent.com/rocm/rocm-cli/main/install.sh | sh"
+          },
+          {
+            "id": "pipe-to-shell",
+            "line": 97,
+            "detail": "| iex"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "rocm-doctor/evals/fixtures/rocm-vllm-import-error/replies.json",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 13,
+            "detail": "ctypes.cdll"
+          },
+          {
+            "id": "load-native",
+            "line": 18,
+            "detail": "ctypes.cdll"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "rocm-doctor/evals/hooks.py",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 99,
+            "detail": "stat.s_ixusr"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "rocprofiler-pc-sampling/evals/resources/myCudaProgram.cu",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 24,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "rocprofiler-systems-choosing-a-profiling-preset/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "cmake build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "serving-llms-on-epyc/scripts/validate.py",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 12,
+            "detail": "ld_preload"
+          },
+          {
+            "id": "load-native",
+            "line": 287,
+            "detail": "ld_preload"
+          },
+          {
+            "id": "load-native",
+            "line": 291,
+            "detail": "ld_preload"
+          },
+          {
+            "id": "load-native",
+            "line": 293,
+            "detail": "ld_preload"
+          },
+          {
+            "id": "load-native",
+            "line": 294,
+            "detail": "ld_preload"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "remote-code",
+        "path": "tracelens-analysis-orchestrator/evals/README.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 50,
+            "detail": "curl https://cursor.com/install -fss | bash"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "tracelens-analysis-orchestrator/evals/eval_scripts/generate_ref.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 164,
+            "detail": "chmod -r 777"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "remote-code",
+        "path": "tracelens-analysis-orchestrator/evals/eval_scripts/run_pi_analysis_in_docker.sh",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 511,
+            "detail": "curl -fssl \"https://deb.nodesource.com/setup_${node_min_major}.x\" | bash"
+          },
+          {
+            "id": "pipe-to-shell",
+            "line": 514,
+            "detail": "curl -fssl \"https://rpm.nodesource.com/setup_${node_min_major}.x\" | bash"
+          },
+          {
+            "id": "pipe-to-shell",
+            "line": 517,
+            "detail": "curl -fssl \"https://rpm.nodesource.com/setup_${node_min_major}.x\" | bash"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "tracelens-analysis-orchestrator/evals/eval_scripts/run_repeatability_parallel.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 285,
+            "detail": "chmod -r 777"
+          },
+          {
+            "id": "exec-bit",
+            "line": 286,
+            "detail": "chmod -r 777"
+          },
+          {
+            "id": "exec-bit",
+            "line": 458,
+            "detail": "chmod -r 777"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "83fc61f8ac86df4cd7e55c8302b6957abee49087d45a39b584b68950a0f6841f",
+  "omittedFiles": 0,
+  "outputHash": "939ee84ec64a069298610c1c580c813e6e5579e9729746bdd14058360315a571",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "flydsl-kernel-authoring/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "project-component-dirs",
+      "file": "hyperloom-workload-optimizer/SKILL.md",
+      "count": 2
+    },
+    {
+      "rule": "user-instruction-file",
+      "file": "local-ai-use/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "local-ai-use/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "flydsl-kernel-authoring/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "flydsl-kernel-trace-analysis/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "serving-llms-on-epyc/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "serving-llms-on-instinct/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 4,
+  "harvestedAt": "2026-12-21T12:01:21.015Z"
+}
