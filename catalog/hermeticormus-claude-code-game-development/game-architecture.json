@@ -1,0 +1,48 @@
+{
+  "id": "hermeticormus-claude-code-game-development/game-architecture",
+  "sourceId": "hermeticormus-claude-code-game-development",
+  "name": "game-architecture",
+  "version": "2.0.0",
+  "upstreamVersion": "2.0.0",
+  "category": "developer-tools",
+  "description": "Game code architecture: game loops, ECS, event buses, data resources, service locators, scene management, and state stacks.",
+  "source": {
+    "repo": "HermeticOrmus/claude-code-game-development",
+    "commit": "b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c",
+    "path": "plugins/game-architecture",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/game-architecture",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "30b5bfe7d22461515a75b8f8d4edfd2f33468f18bec14d31138327ac0ed196f5",
+  "omittedFiles": 0,
+  "outputHash": "2580df375b5ab815413fed352bc0ff1e4363490df5c59a6cdc71ffa1b63adfd9",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:10.567Z"
+}
