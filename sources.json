@@ -622,6 +622,53 @@
       "maxPlugins": 5,
       "discovered": true,
       "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "coderabbitai/skills",
+      "kind": "plugin",
+      "name": "coderabbit",
+      "ref": "45bd1ae2c471cd861b8b6903f7dcab7c57aa0e59",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "zapier/zapier-mcp",
+      "kind": "plugin",
+      "path": "plugins/zapier",
+      "name": "zapier",
+      "ref": "54a12277a12c60df51ec16cf4e4ef0b27b166649",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "testland/qa",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "resend/resend-skills",
+      "kind": "marketplace",
+      "name": "resend",
+      "ref": "fd14937dba5a99de5dba902808f70fa575513cc5",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "jdforsythe/forge",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
     }
   ],
   "blocked": {
