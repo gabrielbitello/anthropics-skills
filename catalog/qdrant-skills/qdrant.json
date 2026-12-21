@@ -1,0 +1,99 @@
+{
+  "id": "qdrant-skills/qdrant",
+  "sourceId": "qdrant-skills",
+  "name": "qdrant",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "other",
+  "description": "Agent skills for Qdrant vector search",
+  "source": {
+    "repo": "qdrant/skills",
+    "commit": "d2127f6e1b9c6611fff10fe939c6fb17761aaec2",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/qdrant/skills/tree/d2127f6e1b9c6611fff10fe939c6fb17761aaec2",
+  "author": {
+    "name": "qdrant",
+    "url": "https://github.com/qdrant"
+  },
+  "components": {
+    "skills": 32,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qdrant-clients-sdk/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "9cdfad60ce3bc2321d4039b4750abdbb32b120691b218a2450d2ff7a74012c04",
+  "omittedFiles": 0,
+  "outputHash": "3dd737a8492a99c54894b0f3eee80dba69c8d1af0446bfc9a09a07ed6619325d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qdrant-clients-sdk/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qdrant-monitoring/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qdrant-performance-optimization/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qdrant-scaling/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qdrant-scaling/scaling-data-volume/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qdrant-search-quality/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qdrant-search-quality/search-strategies/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qdrant-search-quality/search-strategies/hybrid-search/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 8,
+  "harvestedAt": "2026-12-21T12:01:25.644Z"
+}
