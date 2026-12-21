@@ -1,0 +1,478 @@
+{
+  "id": "resend-resend-skills/resend",
+  "sourceId": "resend-resend-skills",
+  "name": "resend",
+  "version": "1.0.5",
+  "upstreamVersion": "1.0.5",
+  "category": "developer-tools",
+  "description": "Send and receive emails, build with React Email, follow deliverability best practices",
+  "source": {
+    "repo": "resend/resend-skills",
+    "commit": "fd14937dba5a99de5dba902808f70fa575513cc5",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/resend/resend-skills/tree/fd14937dba5a99de5dba902808f70fa575513cc5",
+  "author": {
+    "name": "resend",
+    "url": "https://github.com/resend"
+  },
+  "components": {
+    "skills": 5,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".claude-plugin/plugin.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agent-email-inbox/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "typescript",
+          "javascript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agent-email-inbox/references/advanced-patterns.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agent-email-inbox/references/security-levels.md",
+        "blocks": 7,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/agent-email-inbox/references/webhook-setup.md",
+        "blocks": 12,
+        "langs": [
+          "typescript",
+          "python",
+          "bash",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/email-best-practices/references/compliance.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/email-best-practices/references/deliverability.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/email-best-practices/references/list-management.md",
+        "blocks": 4,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/email-best-practices/references/sending-reliability.md",
+        "blocks": 4,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/email-best-practices/references/webhooks-events.md",
+        "blocks": 7,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/react-email/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "sh",
+          "tsx",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/react-email/references/COMPONENTS.md",
+        "blocks": 18,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/react-email/references/EDITOR.md",
+        "blocks": 15,
+        "langs": [
+          "sh",
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/react-email/references/I18N.md",
+        "blocks": 17,
+        "langs": [
+          "bash",
+          "tsx",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/react-email/references/PATTERNS.md",
+        "blocks": 5,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/react-email/references/SENDING.md",
+        "blocks": 7,
+        "langs": [
+          "typescript",
+          "tsx",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/react-email/references/STYLING.md",
+        "blocks": 16,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend-cli/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend-cli/references/careers.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend-cli/references/emails.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend-cli/references/workflows.md",
+        "blocks": 13,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "typescript",
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/api-keys.md",
+        "blocks": 2,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/automations.md",
+        "blocks": 8,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/broadcasts.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/contact-properties.md",
+        "blocks": 3,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/contacts.md",
+        "blocks": 7,
+        "langs": [
+          "typescript",
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/domains.md",
+        "blocks": 7,
+        "langs": [
+          "typescript",
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/events.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/resend/references/fetch-all-templates.mjs"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/inboxes.md",
+        "blocks": 6,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/installation.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "ruby"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/logs.md",
+        "blocks": 4,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/receiving.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/segments.md",
+        "blocks": 4,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/sending/batch-email-examples.md",
+        "blocks": 10,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/sending/best-practices.md",
+        "blocks": 11,
+        "langs": [
+          "typescript",
+          "python",
+          "go",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/sending/email-management.md",
+        "blocks": 13,
+        "langs": [
+          "typescript",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/sending/overview.md",
+        "blocks": 2,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/sending/single-email-examples.md",
+        "blocks": 12,
+        "langs": [
+          "typescript",
+          "python",
+          "go",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/templates.md",
+        "blocks": 8,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/topics.md",
+        "blocks": 4,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/usage.md",
+        "blocks": 3,
+        "langs": [
+          "typescript",
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/resend/references/webhooks.md",
+        "blocks": 7,
+        "langs": [
+          "typescript",
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/agent-email-inbox/references/webhook-setup.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 159,
+            "detail": "curl -fssl https://tailscale.com/install.sh | sh"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "805865232ee3e2a3301af1ca9c1972470a04b498760e7a45fb84cf36f2e977db",
+  "omittedFiles": 0,
+  "outputHash": "90a5befd9f480ac15d077918ac29cc11bafca3033cfc08474049f54f9ffa5539",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agent-email-inbox/SKILL.md",
+      "detail": "inputs"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/agent-email-inbox/SKILL.md",
+      "detail": "references"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/resend-cli/SKILL.md",
+      "detail": "inputs"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/resend-cli/SKILL.md",
+      "detail": "references"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/resend/SKILL.md",
+      "detail": "inputs"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/resend/SKILL.md",
+      "detail": "references"
+    }
+  ],
+  "compatWarningsTotal": 6,
+  "harvestedAt": "2026-12-21T12:36:32.672Z"
+}
