@@ -709,6 +709,19 @@
       "icon": "https://github.com/mattpocock.png"
     },
     {
+      "name": "azure-kusto-graph-skills",
+      "source": "./plugins/microsoft-azure-skills/azure-kusto-graph-skills",
+      "version": "1.0.0",
+      "description": "Kusto graph analysis, IRQL security hunting pipelines, and graph visualization skills for Azure Data Explorer.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/microsoft/azure-skills/tree/5b4f0c0778079a2f568581107f23349ce9a0a9b2/.github/plugins/azure-kusto-graph-skills",
+      "author": {
+        "name": "microsoft",
+        "url": "https://github.com/microsoft"
+      },
+      "icon": "https://github.com/microsoft.png"
+    },
+    {
       "name": "mcp-apps",
       "source": "./plugins/modelcontextprotocol-ext-apps/mcp-apps",
       "version": "0.1.0",
