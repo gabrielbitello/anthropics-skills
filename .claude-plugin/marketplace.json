@@ -1125,6 +1125,19 @@
       "icon": "https://github.com/TAJD.png"
     },
     {
+      "name": "tavily",
+      "source": "./plugins/tavily-ai-skills/tavily",
+      "version": "1.0.0",
+      "description": "Build AI applications with real-time web data using Tavily's search, extract, crawl, and research APIs.",
+      "category": "other",
+      "homepage": "https://github.com/tavily-ai/skills/tree/778122e5f9c680f541eeceda5a5b36405eb7980c",
+      "author": {
+        "name": "tavily-ai",
+        "url": "https://github.com/tavily-ai"
+      },
+      "icon": "https://github.com/tavily-ai.png"
+    },
+    {
       "name": "accessibility-tester",
       "source": "./plugins/voltagent-awesome-claude-code-subagents/accessibility-tester",
       "version": "0.1.0",
