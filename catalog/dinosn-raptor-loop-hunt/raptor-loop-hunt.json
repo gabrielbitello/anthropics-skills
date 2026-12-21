@@ -1,0 +1,89 @@
+{
+  "id": "dinosn-raptor-loop-hunt/raptor-loop-hunt",
+  "sourceId": "dinosn-raptor-loop-hunt",
+  "name": "raptor-loop-hunt",
+  "version": "1.0.1",
+  "upstreamVersion": "1.0.1",
+  "category": "other",
+  "description": "Autonomous looping multi-altitude vulnerability hunt (generate -> judge -> verify).",
+  "source": {
+    "repo": "dinosn/raptor-loop-hunt",
+    "commit": "f4c419fd0315fe9203962ff28ebbfd88f74380a7",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/dinosn/raptor-loop-hunt/tree/f4c419fd0315fe9203962ff28ebbfd88f74380a7",
+  "author": {
+    "name": "dinosn",
+    "url": "https://github.com/dinosn"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 1073,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "remote-code",
+        "path": "SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 727,
+            "detail": "curl … | sh"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "db6ed0bf823278bc37ac2a75d542e4002bf9327b531bb3e49c275dba755b96fa",
+  "omittedFiles": 0,
+  "outputHash": "1f3b881dc400851bf2e48db6eda1d469ad124fe52eeed51693b86e1d7837d91c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "SKILL.md",
+      "line": 980,
+      "detail": "CLAUDECODE"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-21T11:18:04.776Z"
+}
