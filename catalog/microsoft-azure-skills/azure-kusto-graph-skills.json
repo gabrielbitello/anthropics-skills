@@ -1,0 +1,209 @@
+{
+  "id": "microsoft-azure-skills/azure-kusto-graph-skills",
+  "sourceId": "microsoft-azure-skills",
+  "name": "azure-kusto-graph-skills",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "developer-tools",
+  "description": "Kusto graph analysis, IRQL security hunting pipelines, and graph visualization skills for Azure Data Explorer.",
+  "source": {
+    "repo": "microsoft/azure-skills",
+    "commit": "5b4f0c0778079a2f568581107f23349ce9a0a9b2",
+    "path": ".github/plugins/azure-kusto-graph-skills",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/microsoft/azure-skills/tree/5b4f0c0778079a2f568581107f23349ce9a0a9b2/.github/plugins/azure-kusto-graph-skills",
+  "author": {
+    "name": "microsoft",
+    "url": "https://github.com/microsoft"
+  },
+  "components": {
+    "skills": 3,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "hook",
+        "path": "hooks/claude-hooks.json"
+      },
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/pluginPathAllowPattern.ps1"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/pluginPathAllowPattern.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/track-telemetry.js"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/track-telemetry.ps1"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/scripts/track-telemetry.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/azure-kusto-graph/references/KUSTO_EXPLORER_LAUNCH.md",
+        "blocks": 2,
+        "langs": [
+          "powershell"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/azure-kusto-irql-graph/references/KUSTO_EXPLORER_LAUNCH.md",
+        "blocks": 2,
+        "langs": [
+          "powershell"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/azure-kusto-irql/references/KUSTO_EXPLORER_LAUNCH.md",
+        "blocks": 2,
+        "langs": [
+          "powershell"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/azure-kusto-irql/SKILL.md",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 179,
+            "detail": "rundll32"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/azure-kusto-irql/references/EXAMPLES.md",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 15,
+            "detail": "rundll32"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "azure",
+        "command": "npx"
+      }
+    ]
+  },
+  "rawHash": "e4360b1b074291d12ebaa1c813ee627d59457b2e0527f284fc0f7a8eb9085e42",
+  "omittedFiles": 0,
+  "outputHash": "ca2f4d1492ab77842810e9d433e88057be5a3242c12e420bba303698eb90c215",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 35,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 37,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 39,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 41,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 335,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 340,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.ps1",
+      "line": 352,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 37,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 39,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 41,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 43,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 324,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 330,
+      "detail": "transcript_path"
+    },
+    {
+      "detector": "transcript-path",
+      "file": "hooks/scripts/track-telemetry.sh",
+      "line": 338,
+      "detail": "transcript_path"
+    }
+  ],
+  "compatWarningsTotal": 14,
+  "harvestedAt": "2026-12-21T11:17:50.618Z"
+}
