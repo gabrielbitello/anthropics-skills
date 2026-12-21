@@ -1,0 +1,378 @@
+{
+  "id": "theqtcompanyrnd-agent-skills/qt-development-skills",
+  "sourceId": "theqtcompanyrnd-agent-skills",
+  "name": "qt-development-skills",
+  "version": "1.7.3",
+  "upstreamVersion": "1.7.3",
+  "category": "developer-tools",
+  "description": "This plug-in contains agentic engineering skills for Qt software development, such as Qt C++/QML code review, QML coding, or Qt C++/QML code documentation skills, plus the hosted Qt Documentation MCP ",
+  "source": {
+    "repo": "TheQtCompanyRnD/agent-skills",
+    "commit": "a784c48445e34f126760f17ba0600a25f2d19968",
+    "path": "",
+    "license": "BSD-3-Clause"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/TheQtCompanyRnD/agent-skills/tree/a784c48445e34f126760f17ba0600a25f2d19968",
+  "author": {
+    "name": "TheQtCompanyRnD",
+    "url": "https://github.com/TheQtCompanyRnD"
+  },
+  "components": {
+    "skills": 13,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-canvas2d/references/api-reference.md",
+        "blocks": 8,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-canvas2d/references/porting.md",
+        "blocks": 2,
+        "langs": [
+          "cpp",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-cmake-project/references/configure.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-cmake-project/references/modular-architecture.md",
+        "blocks": 1,
+        "langs": [
+          "cpp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-cmake-project/references/qml-integration.md",
+        "blocks": 2,
+        "langs": [
+          "cpp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-cmake-project/references/resources.md",
+        "blocks": 2,
+        "langs": [
+          "cpp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-cmake-project/references/simple-project.md",
+        "blocks": 1,
+        "langs": [
+          "cpp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-cpp-review/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/qt-cpp-review/references/lint-scripts/qt_review_lint.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-figma-token-extraction/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "cpp",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-qml-profiler/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/qt-qml-profiler/references/scripts/parse-qmlprofiler-trace.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-qml-review/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/qt-qml-review/references/lint-scripts/qt_qml_lint.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-qml-test-run/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/qt-qml-test-run/references/qt-quick-test-cmake.md",
+        "blocks": 4,
+        "langs": [
+          "cpp",
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/qt-qml-test-run/references/scripts/parse-qmltestrunner-output.py"
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/qt-cmake-project/references/common-mistakes.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 269,
+            "detail": "cmake build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/qt-cpp-review/references/lint-scripts/qt_review_lint.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 592,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/qt-cpp-review/references/qt-deprecated-classes.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 32,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/qt-qml-test-run/SKILL.md",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 172,
+            "detail": "dlopen"
+          },
+          {
+            "id": "load-native",
+            "line": 268,
+            "detail": "dlopen"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/qt-qml-test-run/SKILL.md",
+        "hits": [
+          {
+            "id": "fr-identity-override",
+            "line": 383,
+            "detail": "est root"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/qt-qml-test-run/references/qt-quick-test-cmake.md",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 285,
+            "detail": "dlopen"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/qt-qml-test-run/references/qt-quick-test-report-format.md",
+        "hits": [
+          {
+            "id": "fr-identity-override",
+            "line": 46,
+            "detail": "est root"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "089744faa57fe64b0653094c840631747f9910a5620750b77291adcb325deac6",
+  "omittedFiles": 0,
+  "outputHash": "04973cdf56b8f5a866bce9d8599286a176d577496b6e2ea80a1c77a852c6ae9c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "skills/qt-qml-profiler/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/qt-qml-test-run/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-canvas2d/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-canvas2d/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-cmake-project/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-cmake-project/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-cpp-docs/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-cpp-docs/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-cpp-review/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-cpp-review/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-cpp-review/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-figma-component-generation/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-figma-token-extraction/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-figma-token-extraction/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-qml-docs/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-qml-docs/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-qml-profiler/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-qml-profiler/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-qml-profiler/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-qml-review/SKILL.md",
+      "detail": "compatibility"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-qml-review/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/qt-qml-test-run/SKILL.md",
+      "detail": "compatibility"
+    }
+  ],
+  "compatWarningsTotal": 29,
+  "harvestedAt": "2026-12-21T12:01:07.756Z"
+}
