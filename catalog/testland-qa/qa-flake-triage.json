@@ -1,0 +1,129 @@
+{
+  "id": "testland-qa/qa-flake-triage",
+  "sourceId": "testland-qa",
+  "name": "qa-flake-triage",
+  "version": "1.5.9",
+  "upstreamVersion": "1.5.9",
+  "category": "developer-tools",
+  "description": "Flaky test triage: find the condition a flake depends on, quarantine it with an expiry date, fix known flake patterns, and track flake rates. Agents (e2e-flake-bisector, regression-bisector) rerun a t",
+  "source": {
+    "repo": "testland/qa",
+    "commit": "cfa6817f796fccdc1e7e70aecf3233a848ff83e5",
+    "path": "plugins/qa-flake-triage",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-flake-triage",
+  "author": {
+    "name": "testland",
+    "url": "https://github.com/testland"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 0,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "agents/regression-bisector.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flake-dashboard-author/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "sql",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flake-dashboard-author/evals/flake-alert-pages-all-night/task.md",
+        "blocks": 1,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flake-pattern-reference/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flake-pattern-reference/references/environment-and-randomness-fixes.md",
+        "blocks": 5,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flake-pattern-reference/references/network-and-locator-fixes.md",
+        "blocks": 7,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flake-pattern-reference/references/timing-and-isolation-fixes.md",
+        "blocks": 9,
+        "langs": [
+          "typescript",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flaky-test-quarantine/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flaky-test-quarantine/references/ci-quarantine-report.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ba27253d50a19e51c62a4888706ab2c6e86b68a3db4d4fd1152048956c35f8df",
+  "omittedFiles": 0,
+  "outputHash": "acbb2a39797f0fe03ebd9e55b83ec2d747c65ff422d0e99ffd7e1526d02e929a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/e2e-flake-bisector.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/regression-bisector.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-21T12:36:28.578Z"
+}
