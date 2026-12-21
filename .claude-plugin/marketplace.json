@@ -1450,6 +1450,19 @@
       "icon": "https://github.com/tavily-ai.png"
     },
     {
+      "name": "qa-data-quality",
+      "source": "./plugins/testland-qa/qa-data-quality",
+      "version": "1.1.7",
+      "description": "Data quality testing for analytical pipelines: dbt tests, Great Expectations, Soda checks, data contracts, and a go / no-go release gate. Extracts data contracts from data-product specs and covers too",
+      "category": "developer-tools",
+      "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-data-quality",
+      "author": {
+        "name": "testland",
+        "url": "https://github.com/testland"
+      },
+      "icon": "https://github.com/testland.png"
+    },
+    {
       "name": "qt-development-skills",
       "source": "./plugins/theqtcompanyrnd-agent-skills/qt-development-skills",
       "version": "1.7.3",
