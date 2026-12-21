@@ -1359,6 +1359,19 @@
       "icon": "https://github.com/railwayapp.png"
     },
     {
+      "name": "resend",
+      "source": "./plugins/resend-resend-skills/resend",
+      "version": "1.0.5",
+      "description": "Send and receive emails, build with React Email, follow deliverability best practices",
+      "category": "developer-tools",
+      "homepage": "https://github.com/resend/resend-skills/tree/fd14937dba5a99de5dba902808f70fa575513cc5",
+      "author": {
+        "name": "resend",
+        "url": "https://github.com/resend"
+      },
+      "icon": "https://github.com/resend.png"
+    },
+    {
       "name": "sandbase-skills",
       "source": "./plugins/sandbaseai-sandbase-skills/sandbase-skills",
       "version": "0.3.5",
