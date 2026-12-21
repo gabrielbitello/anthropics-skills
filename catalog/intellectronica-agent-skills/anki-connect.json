@@ -1,0 +1,58 @@
+{
+  "id": "intellectronica-agent-skills/anki-connect",
+  "sourceId": "intellectronica-agent-skills",
+  "name": "anki-connect",
+  "version": "0.1.1768994658",
+  "upstreamVersion": "0.1.1768994658",
+  "category": "other",
+  "description": "This skill is for interacting with Anki through AnkiConnect, and should be used whenever a user asks to interact with Anki, including to read or modify decks, notes, cards, models, media, or sync oper",
+  "source": {
+    "repo": "intellectronica/agent-skills",
+    "commit": "9b0e00ad1b941165e2506545bbfddafa34cf2cb8",
+    "path": "plugins/anki-connect",
+    "license": "CC0-1.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/intellectronica/agent-skills/tree/9b0e00ad1b941165e2506545bbfddafa34cf2cb8/plugins/anki-connect",
+  "author": {
+    "name": "intellectronica",
+    "url": "https://github.com/intellectronica"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "0ab41a40515a8879f0494355542bbe5ee20bd6ecd45c16d6fc951a28930756d1",
+  "omittedFiles": 0,
+  "outputHash": "73330c14b3ad6b2c094b26f0d2ff1e6f2ca6c769303aa0cbfd245fd710a741ff",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:13.875Z"
+}
