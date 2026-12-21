@@ -1,0 +1,196 @@
+{
+  "id": "testland-qa/qa-visual-regression",
+  "sourceId": "testland-qa",
+  "name": "qa-visual-regression",
+  "version": "1.4.8",
+  "upstreamVersion": "1.4.8",
+  "category": "developer-tools",
+  "description": "Visual regression testing with Percy, Chromatic, Playwright screenshots and Storybook, plus chart rendering tests for Chart.js, D3 and Vega. Covers responsive breakpoint matrices, baseline conventions",
+  "source": {
+    "repo": "testland/qa",
+    "commit": "cfa6817f796fccdc1e7e70aecf3233a848ff83e5",
+    "path": "plugins/qa-visual-regression",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-visual-regression",
+  "author": {
+    "name": "testland",
+    "url": "https://github.com/testland"
+  },
+  "components": {
+    "skills": 7,
+    "commands": 0,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/chart-render-tests/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "ts",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chart-render-tests/references/chartjs-alternative-approaches.md",
+        "blocks": 4,
+        "langs": [
+          "ts",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chart-render-tests/references/chartjs.md",
+        "blocks": 4,
+        "langs": [
+          "js",
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chart-render-tests/references/d3-advanced-tests.md",
+        "blocks": 2,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chart-render-tests/references/d3.md",
+        "blocks": 6,
+        "langs": [
+          "ts",
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chart-render-tests/references/vega-advanced-spec-tests.md",
+        "blocks": 5,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chart-render-tests/references/vega.md",
+        "blocks": 5,
+        "langs": [
+          "js"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/chromatic-visual-regression-testing/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "tsx",
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/percy-visual-regression-testing/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/playwright-snapshots/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/playwright-snapshots/evals/macbook-baselines-red-on-every-ci-run/task.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/playwright-snapshots/references/responsive-breakpoints.md",
+        "blocks": 5,
+        "langs": [
+          "typescript",
+          "bash",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/storybook-visual-regression-testing/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/visual-baseline-conventions/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/visual-baseline-gate/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/visual-baseline-gate/references/artifact-and-ci-wiring.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "0884bcfff5d48fec8f6accb92c9350daa3bf8752284779cfc33c0e933aa38d93",
+  "omittedFiles": 0,
+  "outputHash": "69f22cab9ba8595b7e69c35bef0bff98ef3ef2471da6a65697bad859e21b5fa8",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/visual-baseline-curator.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/visual-diff-classifier.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-21T12:36:25.824Z"
+}
