@@ -1,5 +1,5 @@
 {
-  "about": "Sources in `sources` are trusted: their prose-only plugins go straight to main. `discovery` lets the harvester admit new sources by itself: GitHub topics, code search for the shape of a file (`codeSearch`, which reaches repositories no topic or list covers), and the external plugins listed by trusted marketplaces, most starred first. A producer the marketplace does not carry yet comes before one it does. Whatever it admits is marked `discovered: true` and everything it produces goes through a PR. `maxSources` 41 is the 16 sources of 2026-12-20 plus the 25 new producers set as the goal. `blocked` is never harvested.",
+  "about": "Sources in `sources` are trusted: their prose-only plugins go straight to main. `discovery` lets the harvester admit new sources by itself: GitHub topics, code search for the shape of a file (`codeSearch`, which reaches repositories no topic or list covers), and the external plugins listed by trusted marketplaces, most starred first. A producer the marketplace does not carry yet comes before one it does. Whatever it admits is marked `discovered: true` and everything it produces goes through a PR. `maxSources` 66 keeps room for the vendor repositories of the official directory that are still missing — the point is diversity of what the plugins DO, not only of who made them. `blocked` is never harvested.",
   "discovery": {
     "enabled": true,
     "topics": [
@@ -18,7 +18,7 @@
       "filename:SKILL.md path:skills"
     ],
     "maxNewPerRun": 10,
-    "maxSources": 41,
+    "maxSources": 66,
     "maxPluginsPerSource": 5
   },
   "sources": [
