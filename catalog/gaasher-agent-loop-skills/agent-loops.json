@@ -1,0 +1,50 @@
+{
+  "id": "gaasher-agent-loop-skills/agent-loops",
+  "sourceId": "gaasher-agent-loop-skills",
+  "name": "agent-loops",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0",
+  "category": "productivity",
+  "description": "Drop-in agentic loop skills (autoresearch, literature & writing, data, optimization, red-team, power analysis). Skills install namespaced as agent-loops:<name>.",
+  "source": {
+    "repo": "gaasher/Agent-Loop-Skills",
+    "commit": "f1169e6db0b0f8a83ced3a18562b7c57e14a748a",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/gaasher/Agent-Loop-Skills/tree/f1169e6db0b0f8a83ced3a18562b7c57e14a748a",
+  "author": {
+    "name": "gaasher",
+    "url": "https://github.com/gaasher"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2c1fa9687e7df2ac9bc95a11dd4e75eb74af51f97d485b348f95e43b8ace742c",
+  "omittedFiles": 0,
+  "outputHash": "82d9fcdbb29a4a5e27bcce8f31ebfaaba93da6d8f5831fb080c2cc29aa7f892f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:27.651Z"
+}
