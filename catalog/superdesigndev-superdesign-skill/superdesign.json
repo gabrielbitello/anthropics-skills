@@ -1,0 +1,98 @@
+{
+  "id": "superdesigndev-superdesign-skill/superdesign",
+  "sourceId": "superdesigndev-superdesign-skill",
+  "name": "superdesign",
+  "version": "0.6.0",
+  "upstreamVersion": "0.6.0",
+  "category": "utilities",
+  "description": "Design or redesign frontend UI, presentations, and marketing graphics on the Superdesign infinite canvas. Uses approved slide outlines, project context, and branchable drafts you refine.",
+  "source": {
+    "repo": "superdesigndev/superdesign-skill",
+    "commit": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/superdesigndev/superdesign-skill/tree/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b",
+  "author": {
+    "name": "superdesigndev",
+    "url": "https://github.com/superdesigndev"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/superdesign/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/superdesign/references/ASSET_GENERATION.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/superdesign/references/COMPONENTS.md",
+        "blocks": 1,
+        "langs": [
+          "tsx"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/superdesign/references/GRAPHIC.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/superdesign/references/PRESENTATION.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/superdesign/references/design-with-your-model.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "3a15a843f94ce5996006e6a4b2909b2d56008402db9a2f05bb616e0f6d4e9eff",
+  "omittedFiles": 0,
+  "outputHash": "dbb9c0a9bb36d03af3f8a97480a8531b0474ca03b80a1fe405dbe323fe23334f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T11:18:00.036Z"
+}
