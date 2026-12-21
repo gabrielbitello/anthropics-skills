@@ -1,0 +1,130 @@
+{
+  "id": "testland-qa/qa-contract-testing",
+  "sourceId": "testland-qa",
+  "name": "qa-contract-testing",
+  "version": "1.1.14",
+  "upstreamVersion": "1.1.14",
+  "category": "legal",
+  "description": "Contract testing for microservices: Pact consumer and provider tests, OpenAPI, GraphQL and Protobuf breaking-change checks, and a combined deploy gate. The gate aggregates Pact can-i-deploy, oasdiff, ",
+  "source": {
+    "repo": "testland/qa",
+    "commit": "cfa6817f796fccdc1e7e70aecf3233a848ff83e5",
+    "path": "plugins/qa-contract-testing",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-contract-testing",
+  "author": {
+    "name": "testland",
+    "url": "https://github.com/testland"
+  },
+  "components": {
+    "skills": 5,
+    "commands": 0,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "agents/contract-test-scaffolder.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/contract-compatibility-gate/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/contract-compatibility-gate/references/gate-implementation-and-ci.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/graphql-schema-regression/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/openapi-contract-diff/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/pact-contract-testing/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/protobuf-compat-checking/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/openapi-contract-diff/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 53,
+            "detail": "go install"
+          },
+          {
+            "id": "build-native",
+            "line": 54,
+            "detail": "go install"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "0ded9a1d7f85025b0ffe87ae37dafd7cf886e21bd5b26ca62c0d0bb738eafa25",
+  "omittedFiles": 0,
+  "outputHash": "a03705006d5c7774bad9d8f38e4fb26118f55fd9d3d366191d95fa5d01338b0c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/contract-drift-investigator.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/contract-test-scaffolder.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-21T12:36:27.072Z"
+}
