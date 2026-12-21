@@ -1450,12 +1450,38 @@
       "icon": "https://github.com/tavily-ai.png"
     },
     {
+      "name": "qa-contract-testing",
+      "source": "./plugins/testland-qa/qa-contract-testing",
+      "version": "1.1.14",
+      "description": "Contract testing for microservices: Pact consumer and provider tests, OpenAPI, GraphQL and Protobuf breaking-change checks, and a combined deploy gate. The gate aggregates Pact can-i-deploy, oasdiff, ",
+      "category": "legal",
+      "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-contract-testing",
+      "author": {
+        "name": "testland",
+        "url": "https://github.com/testland"
+      },
+      "icon": "https://github.com/testland.png"
+    },
+    {
       "name": "qa-data-quality",
       "source": "./plugins/testland-qa/qa-data-quality",
       "version": "1.1.7",
       "description": "Data quality testing for analytical pipelines: dbt tests, Great Expectations, Soda checks, data contracts, and a go / no-go release gate. Extracts data contracts from data-product specs and covers too",
       "category": "developer-tools",
       "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-data-quality",
+      "author": {
+        "name": "testland",
+        "url": "https://github.com/testland"
+      },
+      "icon": "https://github.com/testland.png"
+    },
+    {
+      "name": "qa-visual-regression",
+      "source": "./plugins/testland-qa/qa-visual-regression",
+      "version": "1.4.8",
+      "description": "Visual regression testing with Percy, Chromatic, Playwright screenshots and Storybook, plus chart rendering tests for Chart.js, D3 and Vega. Covers responsive breakpoint matrices, baseline conventions",
+      "category": "developer-tools",
+      "homepage": "https://github.com/testland/qa/tree/cfa6817f796fccdc1e7e70aecf3233a848ff83e5/plugins/qa-visual-regression",
       "author": {
         "name": "testland",
         "url": "https://github.com/testland"
