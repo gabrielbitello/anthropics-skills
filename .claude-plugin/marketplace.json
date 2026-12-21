@@ -657,6 +657,19 @@
       "icon": "https://github.com/GoogleChrome.png"
     },
     {
+      "name": "godot-development",
+      "source": "./plugins/hermeticormus-claude-code-game-development/godot-development",
+      "version": "2.0.0",
+      "description": "Godot 4 development: Node tree and scene design, signals, resources, physics, animation, typed GDScript or C#, GDExtension, and GUT tests.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/godot-development",
+      "author": {
+        "name": "HermeticOrmus",
+        "url": "https://github.com/HermeticOrmus"
+      },
+      "icon": "https://github.com/HermeticOrmus.png"
+    },
+    {
       "name": "hf-cli",
       "source": "./plugins/huggingface-skills/hf-cli",
       "version": "0.1.0",
