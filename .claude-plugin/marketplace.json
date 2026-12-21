@@ -1099,6 +1099,19 @@
       "icon": "https://github.com/pixiv.png"
     },
     {
+      "name": "pm-copilot",
+      "source": "./plugins/productfculty-aipm-pm-copilot-by-product-faculty/pm-copilot",
+      "version": "2.1.0",
+      "description": "The AI-native PM operating system — deep, framework-grounded PM skills with live MCP tool integrations, chained sub-agent workflows, and persistent user memory. Built for solo PMs and founding PMs who",
+      "category": "productivity",
+      "homepage": "https://github.com/Productfculty-aipm/PM-Copilot-by-Product-Faculty/tree/8a4cb73aa6ceab1128c59b6267e68bb7104c4426",
+      "author": {
+        "name": "Productfculty-aipm",
+        "url": "https://github.com/Productfculty-aipm"
+      },
+      "icon": "https://github.com/Productfculty-aipm.png"
+    },
+    {
       "name": "compound-memory",
       "source": "./plugins/protocol-zero-0-compound-memory/compound-memory",
       "version": "0.1.0",
