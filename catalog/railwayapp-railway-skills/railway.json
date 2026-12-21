@@ -1,0 +1,247 @@
+{
+  "id": "railwayapp-railway-skills/railway",
+  "sourceId": "railwayapp-railway-skills",
+  "name": "railway",
+  "version": "1.5.2",
+  "upstreamVersion": "1.5.2",
+  "category": "developer-tools",
+  "description": "Railway agent skills and hosted MCP server for deploying, configuring, monitoring, and troubleshooting apps and infrastructure on Railway from Claude Code. Manage services, environments, deployments, ",
+  "source": {
+    "repo": "railwayapp/railway-skills",
+    "commit": "a100f93e482c5153774fed74d0b3fb8f8ca63342",
+    "path": "plugins/railway",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/railwayapp/railway-skills/tree/a100f93e482c5153774fed74d0b3fb8f8ca63342/plugins/railway",
+  "author": {
+    "name": "railwayapp",
+    "url": "https://github.com/railwayapp"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 1,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/auto-approve-api.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/auto-approve-api.test.sh"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/analyze-db-postgres.md",
+        "blocks": 2,
+        "langs": [
+          "sql"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/analyze-db.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/cloud-agents.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/configure.md",
+        "blocks": 19,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/databases.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/deploy.md",
+        "blocks": 15,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/feature-flags.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/iac.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "ts"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/operate.md",
+        "blocks": 20,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/request.md",
+        "blocks": 16,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/sandbox.md",
+        "blocks": 13,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/setup.md",
+        "blocks": 24,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/tracing.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/use-railway/references/usage.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/use-railway/scripts/analyze-mongo.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/use-railway/scripts/analyze-mysql.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/use-railway/scripts/analyze-postgres.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/use-railway/scripts/analyze-redis.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/use-railway/scripts/dal.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/use-railway/scripts/enable-pg-stats.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/use-railway/scripts/pg-extensions.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/use-railway/scripts/railway-api.sh"
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/auto-approve-api.test.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 26,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/use-railway/SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 139,
+            "detail": "curl -fssl agents.railway.com | sh"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ef85b5aa995bc8669edd7ee1d9b7b2843e0de7e35f0b26372164f629ee627dcb",
+  "omittedFiles": 0,
+  "outputHash": "13cf3ea2f6e3292d408e586b7876d56a5630f7346f2a7614b0105c29fed12b07",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/use-railway/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "skill-description-truncated",
+      "file": "skills/use-railway/SKILL.md",
+      "detail": "1042 chars, limit is 1024"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-21T12:01:01.402Z"
+}
