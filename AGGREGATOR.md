@@ -110,7 +110,8 @@ review leaves the label in place, but the approval no longer matches: `merge` re
   description counts. The same name for different content keeps both, the newcomer prefixed
   with its source (`<source>--<name>`).
 - **Not shipped**: test suites, eval fixtures, images and video outside the component
-  directories, files over 1 MiB, and anything from a `blocked` repository.
+  directories — except the one logo a plugin's manifest declares as its `icon` — files over
+  1 MiB, and anything from a `blocked` repository.
 - **Not harvested**: plugins that need `lspServers`, `channels`, `outputStyles` or
   `settings`, and sources of a kind ZCode cannot install (`npm`, `pip`, zip archives). A
   plugin a marketplace fetches from a git URL is not harvested as that entry either: its
@@ -171,11 +172,13 @@ to `blocked`, to undo; remove the flag only for a source you have come to trust.
 
 ## Icons
 
-Each plugin in `marketplace.json` carries an `icon`, a URL ZCode shows in its store. ZCode
-fills it in by itself for a plugin whose name is in its own icon catalog — every plugin of
-`claude-plugins-official` —, so those are listed without one and keep the logo people know.
-Every other plugin shows the GitHub avatar of its author. The field is generated with the
-rest of the file; never write it by hand.
+Each plugin in `marketplace.json` carries an `icon`, a URL ZCode shows in its store. The
+plugin's own logo comes first: an `icon` URL in its manifest, or an icon file it ships,
+which the aggregator hosts and points at. Without one, the plugin shows the GitHub avatar
+of its author. ZCode fills the field in by itself for a plugin whose name is in its own
+icon catalog — every plugin of `claude-plugins-official` —, so those are listed without one
+and keep the logo people know. The field is generated with the rest of the file; never
+write it by hand.
 
 ## Running by hand
 

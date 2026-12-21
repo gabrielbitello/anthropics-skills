@@ -463,6 +463,32 @@ test('code search finds repositories no topic lists', async (t) => {
   assert.equal(calls.via, 'code: filename:marketplace.json');
 });
 
+test('a plugin that ships its own logo keeps the file and records the icon', async (t) => {
+  const png = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0x00, 0x00]);
+  const world = fakeWorld({ 'acme/mkt': {
+    LICENSE: MIT,
+    '.claude-plugin/marketplace.json': listing('writer', 'branded'),
+    'plugins/writer/.claude-plugin/plugin.json': manifest({ name: 'writer', version: '1.0.0', description: 'How to write documentation', icon: './assets/logo.png' }),
+    'plugins/writer/skills/writer/SKILL.md': skill('writer', 'How to write documentation', 'Explain how to write the documentation.'),
+    'plugins/writer/assets/logo.png': png,
+    'plugins/writer/assets/other.png': png,
+    'plugins/branded/.claude-plugin/plugin.json': manifest({ name: 'branded', version: '1.0.0', description: 'A branded plugin', icon: 'https://cdn.example.com/logo.png' }),
+    'plugins/branded/skills/branded/SKILL.md': skill('branded', 'A branded plugin', 'Explain the thing.'),
+  } });
+  const root = makeRoot({ sources: { sources: [{ repo: 'acme/mkt', kind: 'marketplace' }], discovery: noDiscovery } });
+  cleanup(t, root);
+
+  await run(root, world);
+  const writer = readJson(join(root, 'catalog/acme-mkt/writer.json'));
+  assert.equal(writer.icon, 'assets/logo.png');
+  assert.equal(readFileSync(join(root, 'plugins/acme-mkt/writer/assets/logo.png'))[0], 0x89);
+  // only the declared icon ships; the other README decorations stay out
+  assert.equal(existsSync(join(root, 'plugins/acme-mkt/writer/assets/other.png')), false);
+  const branded = readJson(join(root, 'catalog/acme-mkt/branded.json'));
+  assert.equal(branded.icon, 'https://cdn.example.com/logo.png');
+  assert.equal(existsSync(join(root, 'plugins/acme-mkt/branded/assets')), false);
+});
+
 test('new code in an accepted plugin sends it back to a PR with a bumped version', async (t) => {
   const repo = {
     LICENSE: MIT,

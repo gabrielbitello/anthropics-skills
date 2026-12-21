@@ -171,7 +171,19 @@ function componentsOf(files) {
 
 async function readPlugin(ctx, repo, commit, tree, dir) {
   const prefix = dir ? `${dir}/` : '';
-  const keep = (path) => !NOISE.test(path) && !NOT_SHIPPED.test(path) && !(MEDIA.test(path) && !COMPONENT_DIR.test(path))
+  // A plugin can carry its own logo: an `icon` in its manifest either is a URL, recorded as
+  // it is, or names a media file that ships with the plugin (the media rule would drop it).
+  let icon = null;
+  const manifestPath = MANIFEST_PATHS.map((p) => `${prefix}${p}`).find((p) => tree.has(p));
+  if (manifestPath) {
+    try {
+      const declared = String(parseJson(await ctx.remote.download(repo, commit, manifestPath))?.icon ?? '').trim();
+      if (/^https:\/\/\S+$/i.test(declared) && declared.length <= 300) icon = declared;
+      else if (declared && isSafeRelPath(normalizePath(declared)) && MEDIA.test(normalizePath(declared))) icon = normalizePath(declared);
+    } catch { /* a manifest that cannot be read has no icon */ }
+  }
+  const iconRel = icon && !icon.startsWith('https://') ? icon : null;
+  const keep = (path) => !NOISE.test(path) && !NOT_SHIPPED.test(path) && !(MEDIA.test(path) && !COMPONENT_DIR.test(path) && path !== iconRel)
     && (dir ? true : ROOT_PLUGIN_KEEP.test(path));
   const picked = [...tree.values()].filter((e) => e.type === 'blob' && e.mode !== '120000'
     && e.path.startsWith(prefix) && keep(e.path.slice(prefix.length)) && isSafeRelPath(e.path.slice(prefix.length)));
@@ -187,6 +199,7 @@ async function readPlugin(ctx, repo, commit, tree, dir) {
     files,
     rawHash: sha256(kept.map((e) => `${e.path.slice(prefix.length)}:${e.sha}`).join('\n')),
     omitted: picked.length - kept.length,
+    icon,
   };
 }
 
@@ -390,6 +403,10 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
 
   const md = [...files].filter(([p]) => /\.(md|mdx)$/i.test(p));
   const description = truncate(c.entry?.description ?? manifest?.description ?? frontmatter.description ?? '');
+  // The plugin's own logo: the manifest's icon first, an icon URL on the marketplace entry second.
+  const entryIcon = /^https:\/\/\S+$/i.test(String(c.entry?.icon ?? '').trim()) && String(c.entry?.icon ?? '').trim().length <= 300
+    ? String(c.entry.icon).trim() : null;
+  const icon = read.icon ?? entryIcon;
   const decision = decide(ctx.index, {
     id, sourceId, name: slug, normalizedName: normalizeName(slug), description, body: bodyOf(md), contentKey: contentKey(md),
     files: md.map(([path, content]) => [path, String(content)]),
@@ -459,6 +476,7 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
     discovered: Boolean(source.discovered),
     homepage,
     author: { name: owner, url: `https://github.com/${owner}` },
+    ...(icon ? { icon } : {}),
     components: componentsOf(output),
     gate: { decision: gate.decision, ...(forced ? { forced: 'discovered' } : {}), reasons: gate.reasons, runtimeFetchers: runtimeFetchers(output) },
     rawHash: read.rawHash,

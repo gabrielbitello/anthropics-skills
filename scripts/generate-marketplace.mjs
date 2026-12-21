@@ -1,6 +1,7 @@
 // Regenerates .claude-plugin/marketplace.json from skills/*/SKILL.md and catalog/**.json,
 // and creates a .zcode-plugin/plugin.json for any skill dir missing one.
 // Run from repo root: node scripts/generate-marketplace.mjs
+import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,11 +10,26 @@ import { NAME_RE, parseFrontmatter, readJson } from './lib/util.mjs';
 
 const KNOWN_CATEGORIES = new Set(['productivity', 'developer-tools', 'utilities', 'finance', 'legal', 'template', 'other']);
 // ZCode fills in the icon of a plugin it knows by name, from its own catalog: every plugin of
-// claude-plugins-official is in it. Any other plugin shows the GitHub avatar of its author.
+// claude-plugins-official is in it. Other plugins show their own logo when the author shipped
+// one — an icon URL in the manifest, or an icon file the aggregator hosts — and the GitHub
+// avatar of the author otherwise.
 const ICONS_FROM_ZCODE = 'anthropics/claude-plugins-official';
-const iconOf = (entry) => (entry.author?.url && entry.source?.repo !== ICONS_FROM_ZCODE ? { icon: `${entry.author.url}.png` } : {});
+// This repository on GitHub, from origin: where the plugins and their icon files live.
+const repoOf = (root) => {
+  try {
+    const url = execFileSync('git', ['remote', 'get-url', 'origin'], { cwd: root, encoding: 'utf8' }).trim();
+    return url.match(/github\.com[:/](.+?)(?:\.git)?$/)?.[1] ?? null;
+  } catch { return null; }
+};
+const iconOf = (entry, repo) => {
+  if (entry.source?.repo === ICONS_FROM_ZCODE) return {};
+  if (entry.icon?.startsWith('https://')) return { icon: entry.icon };
+  if (entry.icon && repo) return { icon: `https://raw.githubusercontent.com/${repo}/main/plugins/${entry.sourceId}/${entry.name}/${entry.icon}` };
+  return entry.author?.url ? { icon: `${entry.author.url}.png` } : {};
+};
 
 export function buildCatalog(root) {
+  const repo = repoOf(root);
   const plugins = [];
   const skillsDir = join(root, 'skills');
   if (existsSync(skillsDir)) {
@@ -73,7 +89,7 @@ export function buildCatalog(root) {
           category: entry.category,
           homepage: entry.homepage,
         author: entry.author,
-        ...iconOf(entry),
+        ...iconOf(entry, repo),
       });
       }
     }
