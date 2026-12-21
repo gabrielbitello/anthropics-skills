@@ -1,0 +1,227 @@
+{
+  "id": "tavily-ai-skills/tavily",
+  "sourceId": "tavily-ai-skills",
+  "name": "tavily",
+  "version": "1.0.0",
+  "upstreamVersion": "1.0.0",
+  "category": "other",
+  "description": "Build AI applications with real-time web data using Tavily's search, extract, crawl, and research APIs.",
+  "source": {
+    "repo": "tavily-ai/skills",
+    "commit": "778122e5f9c680f541eeceda5a5b36405eb7980c",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tavily-ai/skills/tree/778122e5f9c680f541eeceda5a5b36405eb7980c",
+  "author": {
+    "name": "tavily-ai",
+    "url": "https://github.com/tavily-ai"
+  },
+  "components": {
+    "skills": 8,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-best-practices/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-best-practices/references/crawl.md",
+        "blocks": 12,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-best-practices/references/extract.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-best-practices/references/integrations.md",
+        "blocks": 36,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-best-practices/references/research.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-best-practices/references/sdk.md",
+        "blocks": 21,
+        "langs": [
+          "bash",
+          "python",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-best-practices/references/search.md",
+        "blocks": 12,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-cli/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-crawl/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-dynamic-search/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-extract/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-map/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-research/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tavily-search/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "remote-code",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 12,
+            "detail": "curl -fssl https://cli.tavily.com/install.sh | bash"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/tavily-cli/SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 22,
+            "detail": "curl -fssl https://cli.tavily.com/install.sh | bash"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "7ad2eaa67948d65b3f0473d8daf30e2dae9f16e7660f694d2d93b011565f107c",
+  "omittedFiles": 0,
+  "outputHash": "f79a6a1971a36cfefcb8c078e2fe7d255d25c37c59a3b1ee8f29918773614ad8",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/tavily-cli/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/tavily-crawl/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/tavily-dynamic-search/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/tavily-extract/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/tavily-map/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/tavily-research/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/tavily-search/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 7,
+  "harvestedAt": "2026-12-21T11:17:56.802Z"
+}
