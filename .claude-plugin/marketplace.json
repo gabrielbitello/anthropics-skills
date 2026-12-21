@@ -1125,6 +1125,19 @@
       "icon": "https://github.com/supabase.png"
     },
     {
+      "name": "superdesign",
+      "source": "./plugins/superdesigndev-superdesign-skill/superdesign",
+      "version": "0.6.0",
+      "description": "Design or redesign frontend UI, presentations, and marketing graphics on the Superdesign infinite canvas. Uses approved slide outlines, project context, and branchable drafts you refine.",
+      "category": "utilities",
+      "homepage": "https://github.com/superdesigndev/superdesign-skill/tree/f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b",
+      "author": {
+        "name": "superdesigndev",
+        "url": "https://github.com/superdesigndev"
+      },
+      "icon": "https://github.com/superdesigndev.png"
+    },
+    {
       "name": "economist-style",
       "source": "./plugins/tajd-economist-style-guide-plugin/economist-style",
       "version": "1.4.2",
