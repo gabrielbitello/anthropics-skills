@@ -943,19 +943,6 @@
       "icon": "https://github.com/phuryn.png"
     },
     {
-      "name": "agent-harness",
-      "source": "./plugins/phuryn-product-engineering/agent-harness",
-      "version": "0.1.0",
-      "description": "Make your own agent setup reliable: instruction files that are met at the moment they apply, rules held by hooks instead of prose, status that survives context compaction, the handover the next sessio",
-      "category": "developer-tools",
-      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/agent-harness",
-      "author": {
-        "name": "phuryn",
-        "url": "https://github.com/phuryn"
-      },
-      "icon": "https://github.com/phuryn.png"
-    },
-    {
       "name": "agent-teams",
       "source": "./plugins/phuryn-product-engineering/agent-teams",
       "version": "0.1.0",
@@ -975,32 +962,6 @@
       "description": "Ship AI-built apps: document the app, review it for correctness, security and performance, have a fresh reviewer clear every push that deploys and every release, round after round, prove it with a tes",
       "category": "developer-tools",
       "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/ai-shipping",
-      "author": {
-        "name": "phuryn",
-        "url": "https://github.com/phuryn"
-      },
-      "icon": "https://github.com/phuryn.png"
-    },
-    {
-      "name": "app-stack",
-      "source": "./plugins/phuryn-product-engineering/app-stack",
-      "version": "0.1.0",
-      "description": "Build a SaaS app with coding agents on Next.js, Supabase, Clerk and Netlify: the path from idea to production, multi-tenant authorization, the production choices for Supabase and Clerk, environments a",
-      "category": "developer-tools",
-      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/app-stack",
-      "author": {
-        "name": "phuryn",
-        "url": "https://github.com/phuryn"
-      },
-      "icon": "https://github.com/phuryn.png"
-    },
-    {
-      "name": "product",
-      "source": "./plugins/phuryn-product-engineering/product",
-      "version": "0.1.0",
-      "description": "Decide what to build before building it: find where the work stands, research an idea and propose hypotheses with their sources in one artifact with key screens, then competitors and segments, the val",
-      "category": "productivity",
-      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/product",
       "author": {
         "name": "phuryn",
         "url": "https://github.com/phuryn"
