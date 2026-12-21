@@ -670,6 +670,19 @@
       "icon": "https://github.com/karanb192.png"
     },
     {
+      "name": "langfuse",
+      "source": "./plugins/langfuse-skills/langfuse",
+      "version": "1.10.0",
+      "description": "Skills for working with Langfuse, the open-source LLM engineering platform for tracing, prompt management, and evaluation.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/langfuse/skills/tree/b86532b77f16f1e27c7cffa32bb632aa3cd9a352",
+      "author": {
+        "name": "langfuse",
+        "url": "https://github.com/langfuse"
+      },
+      "icon": "https://github.com/langfuse.png"
+    },
+    {
       "name": "ljg-skills",
       "source": "./plugins/lijigang-ljg-skills/ljg-skills",
       "version": "1.17.126",
