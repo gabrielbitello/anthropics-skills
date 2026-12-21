@@ -1,0 +1,48 @@
+{
+  "id": "hermeticormus-claude-code-game-development/godot-development",
+  "sourceId": "hermeticormus-claude-code-game-development",
+  "name": "godot-development",
+  "version": "2.0.0",
+  "upstreamVersion": "2.0.0",
+  "category": "developer-tools",
+  "description": "Godot 4 development: Node tree and scene design, signals, resources, physics, animation, typed GDScript or C#, GDExtension, and GUT tests.",
+  "source": {
+    "repo": "HermeticOrmus/claude-code-game-development",
+    "commit": "b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c",
+    "path": "plugins/godot-development",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/godot-development",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d92b6fdbcc54264e44e8d9b0ae4c47dff0450521109b763683666a3b4e4509f6",
+  "omittedFiles": 0,
+  "outputHash": "1b62522ab447c6e34c09eb2af7241b092ef9cbee95ec8600a2013fb346aaab59",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:09.790Z"
+}
