@@ -433,6 +433,101 @@
       "maxPlugins": 5,
       "discovered": true,
       "addedAt": "2026-12-20"
+    },
+    {
+      "repo": "microsoft/azure-skills",
+      "kind": "marketplace",
+      "name": "azure",
+      "ref": "5b4f0c0778079a2f568581107f23349ce9a0a9b2",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "tavily-ai/skills",
+      "kind": "marketplace",
+      "name": "tavily",
+      "ref": "778122e5f9c680f541eeceda5a5b36405eb7980c",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "crazyguitar/cppcheatsheet",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "superdesigndev/superdesign-skill",
+      "kind": "marketplace",
+      "name": "superdesign",
+      "ref": "f9f05cd988c247dce6c072eaf9ac6b162f2ffc4b",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "joetawil7/first-pass",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "dinosn/raptor-loop-hunt",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "awslabs/agent-plugins",
+      "kind": "plugin",
+      "path": "plugins/aws-amplify",
+      "name": "aws-amplify",
+      "ref": "097fe8ad56d8a1d5e2c81d7880adf145553cf244",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "Productfculty-aipm/PM-Copilot-by-Product-Faculty",
+      "kind": "plugin",
+      "name": "pm-copilot-by-product-faculty",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "mondaycom/mcp",
+      "kind": "plugin",
+      "path": "plugins/monday-crm",
+      "name": "monday-crm",
+      "ref": "1261f96cd447d814107ef3496341502c9486d53d",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "langfuse/skills",
+      "kind": "plugin",
+      "name": "langfuse",
+      "ref": "b86532b77f16f1e27c7cffa32bb632aa3cd9a352",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
     }
   ],
   "blocked": {
