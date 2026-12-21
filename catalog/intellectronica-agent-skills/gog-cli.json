@@ -1,0 +1,114 @@
+{
+  "id": "intellectronica-agent-skills/gog-cli",
+  "sourceId": "intellectronica-agent-skills",
+  "name": "gog-cli",
+  "version": "0.1.1777131088",
+  "upstreamVersion": "0.1.1777131088",
+  "category": "productivity",
+  "description": "Use this skill whenever the user wants to operate Google Workspace from the command line with gog/gogcli, including Gmail, Calendar, Drive, Docs, Sheets, Slides, Forms, Apps Script, Chat, Classroom, C",
+  "source": {
+    "repo": "intellectronica/agent-skills",
+    "commit": "9b0e00ad1b941165e2506545bbfddafa34cf2cb8",
+    "path": "plugins/gog-cli",
+    "license": "CC0-1.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/intellectronica/agent-skills/tree/9b0e00ad1b941165e2506545bbfddafa34cf2cb8/plugins/gog-cli",
+  "author": {
+    "name": "intellectronica",
+    "url": "https://github.com/intellectronica"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/authentication.md",
+        "blocks": 19,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/calendar.md",
+        "blocks": 20,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/configuration.md",
+        "blocks": 15,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/drive-docs.md",
+        "blocks": 27,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/gmail.md",
+        "blocks": 25,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/other-services.md",
+        "blocks": 24,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/references/sedmat.md",
+        "blocks": 31,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "00ad563d4131a428c9b7ef253b6555009dc098881ee28720d4bf1f142d1cf21f",
+  "omittedFiles": 0,
+  "outputHash": "65a2803ed2453d51a6b8b2932cefa7d143ef68b053182936a503d8856861abf0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-21T12:01:15.050Z"
+}
