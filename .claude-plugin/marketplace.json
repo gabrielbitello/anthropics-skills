@@ -462,6 +462,19 @@
       "icon": "https://github.com/dadbodgeoff.png"
     },
     {
+      "name": "raptor-loop-hunt",
+      "source": "./plugins/dinosn-raptor-loop-hunt/raptor-loop-hunt",
+      "version": "1.0.1",
+      "description": "Autonomous looping multi-altitude vulnerability hunt (generate -> judge -> verify).",
+      "category": "other",
+      "homepage": "https://github.com/dinosn/raptor-loop-hunt/tree/f4c419fd0315fe9203962ff28ebbfd88f74380a7",
+      "author": {
+        "name": "dinosn",
+        "url": "https://github.com/dinosn"
+      },
+      "icon": "https://github.com/dinosn.png"
+    },
+    {
       "name": "adaptive-coordinator",
       "source": "./plugins/dnyoussef-context-cascade/adaptive-coordinator",
       "version": "0.1.0",
