@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { harvest, summarize } from '../scripts/lib/harvest.mjs';
-import { readJson } from '../scripts/lib/util.mjs';
+import { readJson, writeJson } from '../scripts/lib/util.mjs';
 import { MIT, NOW, cleanup, fakeWorld, makeRoot, manifest, marketplace, skill } from './helpers.mjs';
 
 const noDiscovery = { enabled: false };
@@ -487,6 +487,33 @@ test('a plugin that ships its own logo keeps the file and records the icon', asy
   const branded = readJson(join(root, 'catalog/acme-mkt/branded.json'));
   assert.equal(branded.icon, 'https://cdn.example.com/logo.png');
   assert.equal(existsSync(join(root, 'plugins/acme-mkt/branded/assets')), false);
+});
+
+test('a reviewed plugin whose shipped set changes goes back to a PR, upstream or not', async (t) => {
+  const plugin = (withIcon) => ({
+    LICENSE: MIT,
+    '.claude-plugin/marketplace.json': listing('runner'),
+    'plugins/runner/.claude-plugin/plugin.json': manifest({ name: 'runner', version: '1.0.0', description: 'Runs the tests', ...(withIcon ? { icon: './icon.png' } : {}) }),
+    'plugins/runner/skills/runner/SKILL.md': skill('runner', 'Runs the tests', 'Run the tests.\n\n```bash\nnpm test\n```'),
+    ...(withIcon ? { 'plugins/runner/icon.png': Buffer.from([0x89, 0x50, 0x4e, 0x47]) } : {}),
+  });
+  const world = fakeWorld({ 'acme/mkt': { LICENSE: MIT, '.claude-plugin/marketplace.json': listing('runner'), ...plugin(false) } });
+  const root = makeRoot({ sources: { sources: [{ repo: 'acme/mkt', kind: 'marketplace' }], discovery: noDiscovery } });
+  cleanup(t, root);
+
+  await run(root, world);
+  // merge the pull request as the reviewer would: the entry and files land in the tree
+  const staged = readJson(join(root, '.harvest/review/acme-mkt/runner.json'));
+  writeJson(join(root, 'catalog/acme-mkt/runner.json'), staged);
+  rmSync(join(root, '.harvest/review'), { recursive: true, force: true });
+
+  // the author adds a logo, and nothing else changes in the plugin
+  const world2 = fakeWorld({ 'acme/mkt': { LICENSE: MIT, '.claude-plugin/marketplace.json': listing('runner'), ...plugin(true) } });
+  const report = await run(root, world2);
+  assert.deepEqual(report.direct, []);
+  assert.equal(report.review[0].id, 'acme-mkt/runner');
+  assert.equal(report.review[0].update, true);
+  assert.equal(readJson(join(root, '.harvest/review/acme-mkt/runner.json')).icon, 'icon.png');
 });
 
 test('new code in an accepted plugin sends it back to a PR with a bumped version', async (t) => {

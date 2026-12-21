@@ -459,8 +459,13 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
   // A plugin that already went through a review only comes back when its upstream code
   // changes. One that never did goes now, even if the only new thing is a stricter rule.
   const reviewed = prior?.gate?.decision === 'review' || Boolean(prior?.gate?.forced);
-  const lane = gate.decision === 'direct' && !forced ? 'direct' : reviewed && !upstreamChanged ? 'direct' : 'review';
   const outputHash = hashOutput(output);
+  // A reviewed plugin stays direct while nothing changes at its upstream commit AND what we
+  // ship is the same set of files: a change in the shipped set — like a logo the manifest
+  // declares and the harvester starts carrying — is a new pull request, even without
+  // upstream movement.
+  const lane = gate.decision === 'direct' && !forced ? 'direct'
+    : reviewed && !upstreamChanged && prior.outputHash === outputHash ? 'direct' : 'review';
   if (lane === 'direct' && prior && prior.outputHash === outputHash) return { kind: 'unchanged' };
 
   const version = prior ? nextVersion(prior, upstreamVersion) : normalizeVersion(upstreamVersion) ?? '0.1.0';
