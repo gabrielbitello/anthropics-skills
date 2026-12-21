@@ -982,6 +982,19 @@
       "icon": "https://github.com/phuryn.png"
     },
     {
+      "name": "app-stack",
+      "source": "./plugins/phuryn-product-engineering/app-stack",
+      "version": "0.1.1",
+      "description": "Build a SaaS app with coding agents on Next.js, Supabase, Clerk and Netlify: the path from idea to production, multi-tenant authorization, the production choices for Supabase and Clerk, environments a",
+      "category": "developer-tools",
+      "homepage": "https://github.com/phuryn/product-engineering/tree/118c17bea2bc49e8ada8c09ce96f672cac5d31f1/app-stack",
+      "author": {
+        "name": "phuryn",
+        "url": "https://github.com/phuryn"
+      },
+      "icon": "https://github.com/phuryn.png"
+    },
+    {
       "name": "product",
       "source": "./plugins/phuryn-product-engineering/product",
       "version": "0.1.1",
