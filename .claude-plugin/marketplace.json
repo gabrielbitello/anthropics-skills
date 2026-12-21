@@ -748,6 +748,32 @@
       "icon": "https://github.com/huggingface.png"
     },
     {
+      "name": "anki-connect",
+      "source": "./plugins/intellectronica-agent-skills/anki-connect",
+      "version": "0.1.1768994658",
+      "description": "This skill is for interacting with Anki through AnkiConnect, and should be used whenever a user asks to interact with Anki, including to read or modify decks, notes, cards, models, media, or sync oper",
+      "category": "other",
+      "homepage": "https://github.com/intellectronica/agent-skills/tree/9b0e00ad1b941165e2506545bbfddafa34cf2cb8/plugins/anki-connect",
+      "author": {
+        "name": "intellectronica",
+        "url": "https://github.com/intellectronica"
+      },
+      "icon": "https://github.com/intellectronica.png"
+    },
+    {
+      "name": "beautiful-mermaid",
+      "source": "./plugins/intellectronica-agent-skills/beautiful-mermaid",
+      "version": "0.1.1769684732",
+      "description": "Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid diagram.",
+      "category": "productivity",
+      "homepage": "https://github.com/intellectronica/agent-skills/tree/9b0e00ad1b941165e2506545bbfddafa34cf2cb8/plugins/beautiful-mermaid",
+      "author": {
+        "name": "intellectronica",
+        "url": "https://github.com/intellectronica"
+      },
+      "icon": "https://github.com/intellectronica.png"
+    },
+    {
       "name": "itr-wala",
       "source": "./plugins/karanb192-itr-wala/itr-wala",
       "version": "1.3.6",
