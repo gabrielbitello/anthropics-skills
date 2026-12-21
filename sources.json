@@ -528,6 +528,100 @@
       "maxPlugins": 5,
       "discovered": true,
       "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "duckdb/duckdb-skills",
+      "kind": "marketplace",
+      "name": "duckdb-skills",
+      "ref": "7feda8e01e22bc0886c86123f3884947e36d8c69",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "railwayapp/railway-skills",
+      "kind": "plugin",
+      "path": "plugins/railway",
+      "name": "railway",
+      "ref": "a100f93e482c5153774fed74d0b3fb8f8ca63342",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "TheQtCompanyRnD/agent-skills",
+      "kind": "marketplace",
+      "name": "qt-development-skills",
+      "ref": "a784c48445e34f126760f17ba0600a25f2d19968",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "HermeticOrmus/claude-code-game-development",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "explorium-ai/vibeprospecting-plugin",
+      "kind": "marketplace",
+      "name": "vibe-prospecting",
+      "ref": "ca43f6d92395462d8915dc31364bbce6a83e4006",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "intellectronica/agent-skills",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "amd/skills",
+      "kind": "plugin",
+      "path": "skills",
+      "name": "amd-skills",
+      "ref": "d4417422312c82d4761d3255b69bfcd411147cf3",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "sneg55/agent-starter",
+      "kind": "marketplace",
+      "via": "topic:claude-code-marketplace",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "qdrant/skills",
+      "kind": "marketplace",
+      "name": "qdrant-skills",
+      "ref": "d2127f6e1b9c6611fff10fe939c6fb17761aaec2",
+      "via": "anthropics/claude-plugins-official",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "gaasher/Agent-Loop-Skills",
+      "kind": "marketplace",
+      "via": "code: filename:marketplace.json path:.claude-plugin",
+      "maxPlugins": 5,
+      "discovered": true,
+      "addedAt": "2026-12-21"
     }
   ],
   "blocked": {
