@@ -839,6 +839,19 @@
       "icon": "https://github.com/intellectronica.png"
     },
     {
+      "name": "forge",
+      "source": "./plugins/jdforsythe-forge/forge",
+      "version": "1.0.0",
+      "description": "Mission Planner, Agent Creator, Skill Creator, and Librarian — the complete Forge suite for science-backed AI team assembly",
+      "category": "developer-tools",
+      "homepage": "https://github.com/jdforsythe/forge/tree/b192c5c3779ec6696e4ef258c4b9b631ba61bcbb",
+      "author": {
+        "name": "jdforsythe",
+        "url": "https://github.com/jdforsythe"
+      },
+      "icon": "https://github.com/jdforsythe.png"
+    },
+    {
       "name": "itr-wala",
       "source": "./plugins/karanb192-itr-wala/itr-wala",
       "version": "1.3.6",
