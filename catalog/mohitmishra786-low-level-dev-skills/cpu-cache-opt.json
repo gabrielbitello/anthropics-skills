@@ -1,0 +1,77 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cpu-cache-opt",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cpu-cache-opt",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "CPU cache optimization skill for C/C++ and Rust. Use when diagnosing cache misses, improving data layout for cache efficiency, using perf stat cache counters, understanding false sharing, prefetching,",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/low-level-programming/cpu-cache-opt",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/cpu-cache-opt",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cpu-cache-opt/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cpu-cache-opt/references/cache-counters.md",
+        "blocks": 9,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cpu-cache-opt/references/cache-counters.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 114,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 115,
+            "detail": "gcc"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "32065dc4e6b37c83a6a87d18631d0d3b960e49c2d0df46ada656c7e45f21d55b",
+  "omittedFiles": 0,
+  "outputHash": "a28541767a5d6fac5cd91538553c508ac35df908d1f3927c502875ae600f59a1",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:52.659Z"
+}
