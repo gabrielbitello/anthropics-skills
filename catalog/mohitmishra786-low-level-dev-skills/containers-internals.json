@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/containers-internals",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "containers-internals",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Linux containers internals skill for namespaces, cgroups, and OCI. Use when understanding clone/unshare namespaces, cgroups v2 limits, overlayfs, runc, seccomp profiles, capabilities, or escape mitiga",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/virtualization/containers-internals",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/virtualization/containers-internals",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/containers-internals/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "912902ca99f4c64772d43fe8254830e30416e6f9b6c001439873895d76fb05ce",
+  "omittedFiles": 0,
+  "outputHash": "5d1e0345577eb2ab45075593be0811df47767e719f3411bee7c2f3dfe5f2d0ad",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:15.388Z"
+}
