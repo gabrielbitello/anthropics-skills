@@ -1,0 +1,63 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rdma-verbs",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rdma-verbs",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "RDMA verbs skill for InfiniBand and RoCE programming. Use when using libibverbs API, creating queue pairs, RDMA read/write operations, or benchmarking with perftest. Activates on queries about libibve",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/hpc/rdma-verbs",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/hpc/rdma-verbs",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rdma-verbs/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rdma-verbs/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 107,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "43816dd76be0755143fe24cb4907e6787fd1067c93f8a299208120ce7fb34e07",
+  "omittedFiles": 0,
+  "outputHash": "aca712989b27de947f4edd16e0557b9dbdf02592300a1717f77fd6429b05e17a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:18.334Z"
+}
