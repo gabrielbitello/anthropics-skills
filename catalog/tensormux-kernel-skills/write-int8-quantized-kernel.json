@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/write-int8-quantized-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-int8-quantized-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/quantization/write-int8-quantized-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/quantization/write-int8-quantized-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b703e78cefa319276ea3a62201887c936d1c6510084fe03b07d1b8cf99d011b8",
+  "omittedFiles": 0,
+  "outputHash": "f0db36bc9b0e78213f0939f3914c436122cb7657a6856d99b0e162741c55cc32",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:28.365Z"
+}
