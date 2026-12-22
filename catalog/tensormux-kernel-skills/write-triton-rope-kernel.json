@@ -1,0 +1,50 @@
+{
+  "id": "tensormux-kernel-skills/write-triton-rope-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-triton-rope-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/inference/write-triton-rope-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-rope-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/write-triton-rope-kernel/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d524cbb25f0d8eefb0306a018604276d10af12f38e2d55595c25fd5d925cf39e",
+  "omittedFiles": 0,
+  "outputHash": "2944ce9dbf9d4613cd54e10783b38f15b675d5cace7cfd4e5eec40cb0d75b4df",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:22.719Z"
+}
