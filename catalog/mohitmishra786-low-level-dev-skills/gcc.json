@@ -1,0 +1,186 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/gcc",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "gcc",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "GCC compiler skill for C/C++ projects. Use when selecting optimization levels, warning flags, debug builds, LTO, sanitizer instrumentation, or diagnosing compilation errors with GCC. Covers flag selec",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compilers/gcc",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/gcc",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/gcc/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/gcc/references/examples.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/gcc/references/flags.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 2,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "gcc"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/gcc/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 2,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 6,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 15,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/gcc/references/examples.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 1,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 17,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 23,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 58,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/gcc/references/flags.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 1,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 5,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "819649fc4e59fd1f3a6b03ad6eda9ea3980dd231f8e593c8fc5a68c4e39b9f96",
+  "omittedFiles": 0,
+  "outputHash": "2b8f8eaf9e85c4406dd5b056db253afb40008ad434a7ac73d4e96aa6750a4438",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:57.037Z"
+}
