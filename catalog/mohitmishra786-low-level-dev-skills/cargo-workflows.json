@@ -1,0 +1,134 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cargo-workflows",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cargo-workflows",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Cargo workflow skill for Rust projects. Use when managing workspaces, feature flags, build scripts, cargo cache, incremental builds, dependency auditing, or CI configuration with Cargo. Activates on q",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/cargo-workflows",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/cargo-workflows",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cargo-workflows/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cargo-workflows/references/workspace-patterns.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cargo-workflows/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 109,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 112,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 115,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 198,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 209,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cargo-workflows/references/workspace-patterns.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 100,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 101,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 110,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 113,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 194,
+            "detail": "cargo publish"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "11abdb5c2f432922131d8d7c2f9bf794ab1d3321b5cf0dd5b2ac99ca4ee9007f",
+  "omittedFiles": 0,
+  "outputHash": "8946586f818a3ca57a19cfcdeb870b6b7c66a851e66042b0f8403cb790875e07",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/cargo-workflows/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/cargo-workflows/SKILL.md",
+      "detail": "triggers"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-22T06:50:49.074Z"
+}
