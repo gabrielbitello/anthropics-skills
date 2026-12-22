@@ -1,0 +1,76 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-ffi",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-ffi",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Rust FFI skill for C interoperability. Use when calling C libraries from Rust, generating Rust bindings with bindgen, exporting Rust functions to C with cbindgen, writing safe wrappers around unsafe F",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-ffi",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-ffi",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-ffi/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-ffi/references/bindgen-cbindgen.md",
+        "blocks": 8,
+        "langs": [
+          "rust",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-ffi/references/bindgen-cbindgen.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 11,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 65,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "95f00e01f16ef2b4c50232c04f7c76b06e3578c097d36ff96dc358dba304b25f",
+  "omittedFiles": 0,
+  "outputHash": "72b8a3b62ac81ba09e139b01ba40be2aeaad0508ffadbf7ca64cf633fd3dcf4c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:50.172Z"
+}
