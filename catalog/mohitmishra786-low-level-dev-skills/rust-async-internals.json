@@ -1,0 +1,63 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-async-internals",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-async-internals",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Rust async internals skill for understanding and debugging async Rust. Use when understanding the Future trait and poll model, Pin and Unpin, tokio task scheduling, debugging async stack traces with t",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-async-internals",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-async-internals",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-async-internals/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "rust",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-async-internals/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 175,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f8c9ca6a2a0794f3d98d974551cd7f1218c3858497b97473782233061ae8a504",
+  "omittedFiles": 0,
+  "outputHash": "6fab37156710b8baad22ba9c2d77fb77df3ffa1409975fd178db6bd3c1270511",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:49.268Z"
+}
