@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/kernel-debugging",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "kernel-debugging",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Linux kernel debugging skill for kgdb, kdb, ftrace, kprobes, and crash analysis. Use when setting up kgdb over serial, using ftrace and trace-cmd, inserting kprobes, enabling dynamic debug, or analyzi",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel/kernel-debugging",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel/kernel-debugging",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/kernel-debugging/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "e5d220ad828c62bb2ca80e4af74194cb9d21b2bc5e2904bcfcad1af4afc25e65",
+  "omittedFiles": 0,
+  "outputHash": "04bba5814b436351c56adbb88803cfb845eeed2a7e46cee4f88d71f507191a6b",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:10.421Z"
+}
