@@ -1,0 +1,77 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/zig-cinterop",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "zig-cinterop",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Zig C interoperability skill. Use when calling C from Zig, calling Zig from C, translating headers with b.addTranslateC or @cImport, running translate-c on C headers, defining extern structs and packe",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/zig/zig-cinterop",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-cinterop",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/zig-cinterop/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zig-cinterop/references/translate-c-guide.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zig-cinterop/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "zig cc"
+          },
+          {
+            "id": "build-native",
+            "line": 282,
+            "detail": "zig cc"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fe8e4ffc1887327862e2109cf423ded793dbef02072d9616e9ec9076168e8ccb",
+  "omittedFiles": 0,
+  "outputHash": "1441eac03cc05e052b62ce6261a414177993a4d94f44553380d18a50e1808bd3",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:02.668Z"
+}
