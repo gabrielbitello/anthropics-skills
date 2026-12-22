@@ -1,0 +1,108 @@
+{
+  "id": "trailofbits-skills/supply-chain-risk-auditor",
+  "sourceId": "trailofbits-skills",
+  "name": "supply-chain-risk-auditor",
+  "version": "2.0.4",
+  "upstreamVersion": "2.0.4",
+  "category": "other",
+  "description": "Audit a project's npm, PyPI, and Go dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned upstreams, npm publisher concentration,",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/supply-chain-risk-auditor",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/supply-chain-risk-auditor",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/supply-chain-risk-auditor/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/supply-chain-risk-auditor/scripts/collect.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/supply-chain-risk-auditor/scripts/model.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/supply-chain-risk-auditor/scripts/render.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/supply-chain-risk-auditor/scripts/sources.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/supply-chain-risk-auditor/scripts/test_collect.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/supply-chain-risk-auditor/scripts/test_model.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/supply-chain-risk-auditor/scripts/test_render.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/supply-chain-risk-auditor/scripts/test_sources.py"
+      },
+      {
+        "kind": "binary-build",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 18,
+            "detail": "go publish"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b0ab16ee665124b8dca46eae9d195b58663f6c3c8c37ccab7644fae5a988be74",
+  "omittedFiles": 0,
+  "outputHash": "7a17084504e7f632715a518816ed0254daae000ad8a1175612e016a304a73000",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/supply-chain-risk-auditor/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-22T06:52:07.261Z"
+}
