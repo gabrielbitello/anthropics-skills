@@ -1,0 +1,161 @@
+{
+  "id": "trailofbits-skills/yara-authoring",
+  "sourceId": "trailofbits-skills",
+  "name": "yara-authoring",
+  "version": "2.2.1",
+  "upstreamVersion": "2.2.1",
+  "category": "other",
+  "description": "YARA-X detection rule authoring with linting and quality analysis",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/yara-authoring",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/yara-authoring",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/yara-rule-authoring/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/yara-rule-authoring/references/performance.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/yara-rule-authoring/references/strings.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/yara-rule-authoring/references/testing.md",
+        "blocks": 13,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/yara-rule-authoring/scripts/atom_analyzer.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/yara-rule-authoring/scripts/review.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/yara-rule-authoring/scripts/test_yara_rules.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/yara-rule-authoring/scripts/yara_lint.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/yara-rule-authoring/scripts/yara_rules.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/yara-rule-authoring/workflows/rule-development.md",
+        "blocks": 13,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 26,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/yara-rule-authoring/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 21,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/yara-rule-authoring/scripts/test_yara_rules.py",
+        "hits": [
+          {
+            "id": "write-executable",
+            "line": 270,
+            "detail": "b\"\\x4d\\x5a"
+          },
+          {
+            "id": "write-executable",
+            "line": 276,
+            "detail": "b\"\\x4d\\x5a"
+          },
+          {
+            "id": "write-executable",
+            "line": 304,
+            "detail": "b\"\\x4d\\x5a"
+          },
+          {
+            "id": "write-executable",
+            "line": 309,
+            "detail": "b\"\\x4d\\x5a"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "19130a0f25d00b24bd0666a2851cc7cfa54231b1dd4b84d0d526e46d253b47f9",
+  "omittedFiles": 0,
+  "outputHash": "1c3b3e3f77f79fc17e3fbba35a50ae9de7895533bea350d94c031f26e19cf30f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:52:08.915Z"
+}
