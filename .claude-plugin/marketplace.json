@@ -436,6 +436,45 @@
       "icon": "https://github.com/BrainBlend-AI.png"
     },
     {
+      "name": "lean4-contribute",
+      "source": "./plugins/cameronfreer-lean4-skills/lean4-contribute",
+      "version": "0.1.0",
+      "description": "Draft and submit bug reports, feature requests, and insights as GitHub issues. Commands may share Lean code snippets with GitHub — review every draft before confirming.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/cameronfreer/lean4-skills/tree/3f913c66251b8712bb58e6ce83a453fa96e3f94f/plugins/lean4-contribute",
+      "author": {
+        "name": "cameronfreer",
+        "url": "https://github.com/cameronfreer"
+      },
+      "icon": "https://github.com/cameronfreer.png"
+    },
+    {
+      "name": "lean4",
+      "source": "./plugins/cameronfreer-lean4-skills/lean4",
+      "version": "4.12.0",
+      "description": "Unified Lean 4 plugin (draft, formalize, autoformalize, prove, autoprove, disprove, checkpoint, review, refactor, golf, learn, diagnose) — LSP-first, scripts fallback",
+      "category": "developer-tools",
+      "homepage": "https://github.com/cameronfreer/lean4-skills/tree/3f913c66251b8712bb58e6ce83a453fa96e3f94f/plugins/lean4",
+      "author": {
+        "name": "cameronfreer",
+        "url": "https://github.com/cameronfreer"
+      },
+      "icon": "https://github.com/cameronfreer.png"
+    },
+    {
+      "name": "csl-core",
+      "source": "./plugins/chimera-protocol-csl-core/csl-core",
+      "version": "0.1.0",
+      "description": "Policy engine for agents whose constraints are checked by the Z3 solver.",
+      "category": "other",
+      "homepage": "https://github.com/Chimera-Protocol/csl-core/tree/0f8d27c97295d6a8b4482a32dd390211b365e701",
+      "author": {
+        "name": "Chimera-Protocol",
+        "url": "https://github.com/Chimera-Protocol"
+      },
+      "icon": "https://github.com/Chimera-Protocol.png"
+    },
+    {
       "name": "chrome-devtools-mcp",
       "source": "./plugins/chromedevtools-chrome-devtools-mcp/chrome-devtools-mcp",
       "version": "1.11.0",
@@ -488,6 +527,32 @@
       "icon": "https://github.com/crazyguitar.png"
     },
     {
+      "name": "postgres-mcp",
+      "source": "./plugins/crystaldba-postgres-mcp/postgres-mcp",
+      "version": "0.1.0",
+      "description": "Explains Postgres queries and tries hypothetical indexes; read-only unless the configuration is changed.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/crystaldba/postgres-mcp/tree/03c9b31684c178dff0a4139811626411083cebf6",
+      "author": {
+        "name": "crystaldba",
+        "url": "https://github.com/crystaldba"
+      },
+      "icon": "https://github.com/crystaldba.png"
+    },
+    {
+      "name": "reva",
+      "source": "./plugins/cyberkaida-reverse-engineering-assistant/reva",
+      "version": "0.1.0",
+      "description": "AI-assisted binary analysis and reverse engineering with Ghidra integration",
+      "category": "developer-tools",
+      "homepage": "https://github.com/cyberkaida/reverse-engineering-assistant/tree/b5cdfa5dd70e023527ed8386335f6539f0755ed2/ReVa",
+      "author": {
+        "name": "cyberkaida",
+        "url": "https://github.com/cyberkaida"
+      },
+      "icon": "https://github.com/cyberkaida.png"
+    },
+    {
       "name": "drift",
       "source": "./plugins/dadbodgeoff-drift/drift",
       "version": "0.1.0",
@@ -499,6 +564,19 @@
         "url": "https://github.com/dadbodgeoff"
       },
       "icon": "https://github.com/dadbodgeoff.png"
+    },
+    {
+      "name": "deepsleuth",
+      "source": "./plugins/deepsleuth-deepsleuth-mcp/deepsleuth",
+      "version": "0.1.0",
+      "description": "Audits MCP servers and skills before they are installed and gates their tool calls.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/DeepSleuth/deepsleuth-mcp/tree/03ba8b3c189bd566c06ec3db6dce4882830a462a",
+      "author": {
+        "name": "DeepSleuth",
+        "url": "https://github.com/DeepSleuth"
+      },
+      "icon": "https://github.com/DeepSleuth.png"
     },
     {
       "name": "raptor-loop-hunt",
@@ -644,6 +722,19 @@
       "icon": "https://github.com/EpicGames.png"
     },
     {
+      "name": "mcptrace",
+      "source": "./plugins/eunomia-bpf-mcptrace/mcptrace",
+      "version": "0.1.0",
+      "description": "Gives an agent kernel tracing through bpftrace, with a time limit on every program.",
+      "category": "other",
+      "homepage": "https://github.com/eunomia-bpf/MCPtrace/tree/5f9ad36e77568bd83d6a6245ba3a8da453ed9d52",
+      "author": {
+        "name": "eunomia-bpf",
+        "url": "https://github.com/eunomia-bpf"
+      },
+      "icon": "https://github.com/eunomia-bpf.png"
+    },
+    {
       "name": "exa",
       "source": "./plugins/exa-labs-exa-mcp-server/exa",
       "version": "3.4.1",
@@ -681,6 +772,19 @@
         "url": "https://github.com/expo"
       },
       "icon": "https://github.com/expo.png"
+    },
+    {
+      "name": "flstudio-mcp",
+      "source": "./plugins/geezoria-flstudiomcp/flstudio-mcp",
+      "version": "0.1.0",
+      "description": "Controls FL Studio from an agent: transport, mixer, piano roll, with checkpoints to roll back to.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/geezoria/FLStudioMCP/tree/fba36640415466368a8ae928b4eb1995ea950a5e",
+      "author": {
+        "name": "geezoria",
+        "url": "https://github.com/geezoria"
+      },
+      "icon": "https://github.com/geezoria.png"
     },
     {
       "name": "modern-web-guidance",
@@ -878,6 +982,19 @@
       "icon": "https://github.com/langfuse.png"
     },
     {
+      "name": "ghidra-mcp",
+      "source": "./plugins/lauriewired-ghidramcp/ghidra-mcp",
+      "version": "0.1.0",
+      "description": "MCP server for Ghidra: decompile, rename, and list the functions and imports of a binary.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/LaurieWired/GhidraMCP/tree/1e980252087b2479a21b9ca6d82d5829538651a7",
+      "author": {
+        "name": "LaurieWired",
+        "url": "https://github.com/LaurieWired"
+      },
+      "icon": "https://github.com/LaurieWired.png"
+    },
+    {
       "name": "ljg-skills",
       "source": "./plugins/lijigang-ljg-skills/ljg-skills",
       "version": "1.17.126",
@@ -889,6 +1006,45 @@
         "url": "https://github.com/lijigang"
       },
       "icon": "https://github.com/lijigang.png"
+    },
+    {
+      "name": "awake",
+      "source": "./plugins/localixai-plugins/awake",
+      "version": "0.4.0",
+      "description": "Keeps the computer awake while an agent works, and lets it sleep when the agent goes quiet.",
+      "category": "productivity",
+      "homepage": "https://github.com/localixai/plugins/tree/fe734ed2ae4762b7bded3f4d93dd15408ad115cd/plugins/awake",
+      "author": {
+        "name": "localixai",
+        "url": "https://github.com/localixai"
+      },
+      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/awake/.claude-plugin/icon.png"
+    },
+    {
+      "name": "dispatch",
+      "source": "./plugins/localixai-plugins/dispatch",
+      "version": "0.2.0",
+      "description": "Sends each task to the agent that already did the work: finds the subagent or past session that knows it, wakes it with its memory, and queues the rest by priority.",
+      "category": "productivity",
+      "homepage": "https://github.com/localixai/plugins/tree/fe734ed2ae4762b7bded3f4d93dd15408ad115cd/plugins/dispatch",
+      "author": {
+        "name": "localixai",
+        "url": "https://github.com/localixai"
+      },
+      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/dispatch/.claude-plugin/icon.png"
+    },
+    {
+      "name": "localix-loop",
+      "source": "./plugins/localixai-plugins/localix-loop",
+      "version": "0.2.0",
+      "description": "An agent loop for Claude Code where \"done\" means proven: a hook runs your checks after every change, keeps only what improves the score, and rolls back the rest.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/localixai/plugins/tree/fe734ed2ae4762b7bded3f4d93dd15408ad115cd/plugins/localix-loop",
+      "author": {
+        "name": "localixai",
+        "url": "https://github.com/localixai"
+      },
+      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/localix-loop/.claude-plugin/icon.png"
     },
     {
       "name": "mattpocock-skills",
@@ -956,6 +1112,1956 @@
       "icon": "https://github.com/modelcontextprotocol.png"
     },
     {
+      "name": "abi-and-calling-conventions",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/abi-and-calling-conventions",
+      "version": "0.1.0",
+      "description": "ABI and calling conventions skill for cross-language boundaries. Use when explaining System V AMD64, ARM AAPCS, RISC-V psABI, stack frames, variadic calls, or FFI register rules. Activates on queries ",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/abi-and-calling-conventions",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "adc-dac-baremetal",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/adc-dac-baremetal",
+      "version": "0.1.0",
+      "description": "Bare-metal ADC and DAC skill. Use when configuring analog sampling, DMA-driven ADC, calibration, or DAC output on MCUs. Activates on queries about ADC bare-metal, sampling time, DMA ADC, or DAC channe",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/adc-dac-baremetal",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "af-xdp",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/af-xdp",
+      "version": "0.1.0",
+      "description": "AF_XDP skill for high-performance XDP sockets. Use when creating AF_XDP sockets, configuring UMEM and XSK rings, XDP_REDIRECT programs, copy vs zero-copy mode, or comparing with DPDK. Activates on que",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/async-io/af-xdp",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "apple-silicon",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/apple-silicon",
+      "version": "0.1.0",
+      "description": "Apple Silicon skill for M-series development and profiling. Use when leveraging unified memory, Metal Performance Shaders, Instruments profiling, sysctl hardware queries, Rosetta 2 behavior, or 16KB p",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/platform/apple-silicon",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "arm-sve",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/arm-sve",
+      "version": "0.1.0",
+      "description": "ARM SVE skill for scalable vector extension programming. Use when writing SVE intrinsics, predicate registers, VLA loops with svcnt, auto-vectorization with -march=armv9-a+sve2, or debugging SVE in GD",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/platform/arm-sve",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "assembly-arm",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/assembly-arm",
+      "version": "0.1.0",
+      "description": "AArch64 and ARM assembly skill for reading and writing ARM assembly code. Use when reading GCC/Clang output for AArch64 or ARM Thumb targets, writing inline asm in C/C++, understanding the ARM ABI (AA",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/assembly-arm",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "assembly-riscv",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/assembly-riscv",
+      "version": "0.1.0",
+      "description": "RISC-V assembly skill for RV32/RV64 programming. Use when working with the RISC-V ISA, calling conventions (psABI), inline assembly with GCC/Clang, understanding extension naming (IMAFD), compressed i",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/assembly-riscv",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "assembly-x86",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/assembly-x86",
+      "version": "0.1.0",
+      "description": "x86-64 assembly skill for reading, writing, and debugging assembly code. Use when reading GCC/Clang assembly output, writing inline asm in C/C++, understanding the System V AMD64 ABI calling conventio",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/assembly-x86",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "baremetal-startup",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/baremetal-startup",
+      "version": "0.1.0",
+      "description": "Bare-metal startup skill for reset-to-main bring-up. Use when writing startup code, vector tables, .data/.bss init, stack setup, or crt0 for Cortex-M/RISC-V. Activates on queries about reset vector, V",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/baremetal-startup",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "bazel",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/bazel",
+      "version": "0.1.0",
+      "description": "Bazel build system skill for C/C++ projects. Use when writing BUILD files with cc_library and cc_binary rules, registering toolchains, configuring remote execution, debugging sandbox issues, using que",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/bazel",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "binary-hardening",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/binary-hardening",
+      "version": "0.1.0",
+      "description": "Binary hardening skill for security-hardened C/C++ builds. Use when enabling RELRO, PIE, stack canaries, FORTIFY_SOURCE, CFI sanitizers, shadow stack, or seccomp-bpf syscall filtering. Covers checksec",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/binary-hardening",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "binutils",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/binutils",
+      "version": "0.1.0",
+      "description": "GNU binutils skill for binary manipulation and analysis. Use when using ar for static libraries, strip or objcopy for binary processing, addr2line for converting addresses to source locations, strings",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/binaries/binutils",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "bootloaders-embedded",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/bootloaders-embedded",
+      "version": "0.1.0",
+      "description": "Embedded bootloader skill for firmware update and app handoff. Use when writing a custom bootloader, jumping to application code, relocating VTOR, or implementing DFU/USB firmware update on Cortex-M. ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/bootloaders-embedded",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "branch-prediction-and-speculation",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/branch-prediction-and-speculation",
+      "version": "0.1.0",
+      "description": "Branch prediction and speculation skill for CPU security and performance. Use when explaining branch predictors, mispredict penalties, speculative execution, Spectre/Meltdown mitigations, or branchles",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/branch-prediction-and-speculation",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "build-acceleration",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/build-acceleration",
+      "version": "0.1.0",
+      "description": "Build acceleration skill for C/C++ projects. Use when reducing compilation times with ccache, sccache, distcc, unity builds, precompiled headers, split DWARF, or IWYU. Covers caching strategies, distr",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/build-acceleration",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "bus-drivers-i2c-spi",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/bus-drivers-i2c-spi",
+      "version": "0.1.0",
+      "description": "I2C and SPI bus driver skill for Linux client drivers. Use when writing i2c_driver or spi_driver, register access over bus, DMA SPI transfers, or ACPI/DT client binding. Activates on queries about i2c",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/bus-drivers-i2c-spi",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "carbon-lang",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/carbon-lang",
+      "version": "0.1.0",
+      "description": "Carbon language skill for C++ interop and toolchain. Use when evaluating Carbon syntax, bidirectional C++ interop, building carbon-toolchain, or comparing Carbon vs C++. Activates on queries about Car",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/languages/carbon-lang",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cargo-workflows",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cargo-workflows",
+      "version": "0.1.0",
+      "description": "Cargo workflow skill for Rust projects. Use when managing workspaces, feature flags, build scripts, cargo cache, incremental builds, dependency auditing, or CI configuration with Cargo. Activates on q",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/cargo-workflows",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "clang",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/clang",
+      "version": "0.1.0",
+      "description": "Clang/LLVM compiler skill for C/C++ projects. Use when working with clang or clang++ for diagnostics, sanitizer instrumentation, optimization remarks, static analysis with clang-tidy, LTO via lld, or ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/clang",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cmake",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cmake",
+      "version": "0.1.0",
+      "description": "CMake build system skill for C/C++ projects. Use when writing or refactoring CMakeLists.txt, configuring out-of-source builds, selecting generators (Ninja, Make, VS), managing targets and dependencies",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/cmake",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "code-generation-and-backends",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/code-generation-and-backends",
+      "version": "0.1.0",
+      "description": "Code generation and backends skill for LLVM targets. Use when explaining instruction selection, DAG legalization, target lowering, or adding backend support overview. Activates on queries about LLVM b",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/code-generation-and-backends",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "compiler-frontend",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/compiler-frontend",
+      "version": "0.1.0",
+      "description": "Compiler frontend skill for lexing, parsing, and type checking. Use when building a lexer/parser, designing AST nodes, implementing symbol tables, type checking, error recovery, or emitting LLVM IR. A",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/compiler-frontend",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "compiler-optimizations-deep",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/compiler-optimizations-deep",
+      "version": "0.1.0",
+      "description": "Deep compiler optimizations skill for RA, ISel, and PGO. Use when explaining register allocation, instruction selection, LICM, vectorization limits, or profile-guided optimization beyond -O3. Activate",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/compiler-optimizations-deep",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "conan-vcpkg",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/conan-vcpkg",
+      "version": "0.1.0",
+      "description": "C/C++ package manager skill covering Conan and vcpkg. Use when adding third-party library dependencies to C/C++ projects, managing binary compatibility, integrating with CMake, or choosing between Con",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/conan-vcpkg",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "concurrency-debugging",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/concurrency-debugging",
+      "version": "0.1.0",
+      "description": "Concurrency debugging skill for diagnosing data races and deadlocks. Use when reading TSan race reports, debugging deadlocks with GDB thread inspection, analyzing lock-order graphs with Helgrind, iden",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/concurrency-debugging",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "containers-internals",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/containers-internals",
+      "version": "0.1.0",
+      "description": "Linux containers internals skill for namespaces, cgroups, and OCI. Use when understanding clone/unshare namespaces, cgroups v2 limits, overlayfs, runc, seccomp profiles, capabilities, or escape mitiga",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/virtualization/containers-internals",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "core-dumps",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/core-dumps",
+      "version": "0.1.0",
+      "description": "Core dump analysis skill for production crash triage. Use when loading core files in GDB or LLDB, enabling core dump generation on Linux/macOS, mapping symbols with debuginfo or debuginfod, or extract",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/core-dumps",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cpp-coroutines",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cpp-coroutines",
+      "version": "0.1.0",
+      "description": "C++20 coroutines skill for understanding coroutine mechanics and debugging. Use when working with co_await, co_yield, co_return, implementing promise_type, understanding coroutine frame layout, debugg",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/cpp-coroutines",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cpp-modules",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cpp-modules",
+      "version": "0.1.0",
+      "description": "C++20 modules skill for modern C++ projects. Use when working with named modules, module partitions, header units, CMake MODULE_SOURCES, Clang -fmodules-ts, BMI caching issues, or migrating from heade",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/cpp-modules",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cpp-templates",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cpp-templates",
+      "version": "0.1.0",
+      "description": "C++ template skill for reading template errors and optimizing compile times. Use when deciphering template error stacks, setting -ftemplate-backtrace-limit, writing concepts and requires-clauses, unde",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/cpp-templates",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cpu-cache-opt",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cpu-cache-opt",
+      "version": "0.1.0",
+      "description": "CPU cache optimization skill for C/C++ and Rust. Use when diagnosing cache misses, improving data layout for cache efficiency, using perf stat cache counters, understanding false sharing, prefetching,",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/cpu-cache-opt",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cpu-pipelines-and-hazards",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cpu-pipelines-and-hazards",
+      "version": "0.1.0",
+      "description": "CPU pipeline skill for hazards, forwarding, and stalls. Use when explaining pipeline stages, data/control hazards, forwarding paths, or branch stalls in performance analysis. Activates on queries abou",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/cpu-pipelines-and-hazards",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cross-gcc",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cross-gcc",
+      "version": "0.1.0",
+      "description": "Cross-compilation with GCC skill for embedded and multi-architecture targets. Use when setting up cross-gcc toolchains, configuring sysroots, building for ARM/AArch64/RISC-V/MIPS from an x86-64 host, ",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/cross-gcc",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cuda-debugging",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cuda-debugging",
+      "version": "0.1.0",
+      "description": "CUDA debugging skill for GPU program correctness. Use when debugging with cuda-gdb, running NVIDIA Compute Sanitizer memcheck/racecheck, analyzing GPU core dumps, or interpreting CUDA error codes 700/",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/cuda-debugging",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cuda-profiling",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cuda-profiling",
+      "version": "0.1.0",
+      "description": "CUDA profiling skill for NVIDIA GPU performance analysis. Use when profiling kernels with Nsight Systems or Nsight Compute, interpreting roofline models, diagnosing memory-bound vs compute-bound kerne",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/cuda-profiling",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cuda-tile",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cuda-tile",
+      "version": "0.1.0",
+      "description": "CUDA Tile skill for tile-based GPU kernels with cuTile Python and the CUDA Tile C++ API. Use when writing cuTile kernels with ct.load/ct.store/ct.mma, compiling C++ tile kernels with nvcc --enable-til",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/cuda-tile",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "cuda",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/cuda",
+      "version": "0.1.0",
+      "description": "CUDA C/C++ skill for NVIDIA GPU kernel programming. Use when writing CUDA kernels, managing thread/block/grid hierarchy, optimizing memory access patterns, using streams and async copies, configuring ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/cuda",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "custom-allocators",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/custom-allocators",
+      "version": "0.1.0",
+      "description": "Custom allocator skill for memory allocation strategies. Use when implementing pool/slab/arena allocators, tuning jemalloc/mimalloc, writing Rust GlobalAlloc, or benchmarking allocator performance. Ac",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/allocators/custom-allocators",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "datasheet-and-refmanual-reading",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/datasheet-and-refmanual-reading",
+      "version": "0.1.0",
+      "description": "Datasheet and reference manual reading skill for embedded engineers. Use when extracting pinouts, electrical limits, register maps, clock trees, or timing from MCU documentation. Activates on queries ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/datasheet-and-refmanual-reading",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "debug-optimized-builds",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/debug-optimized-builds",
+      "version": "0.1.0",
+      "description": "Debugging optimized builds skill for diagnosing issues in release code. Use when debugging RelWithDebInfo builds, using -Og for debuggable optimization, working with split-DWARF, applying GDB schedule",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/debug-optimized-builds",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "device-drivers",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/device-drivers",
+      "version": "0.1.0",
+      "description": "Linux device driver skill for kernel driver development. Use when writing platform/i2c/spi drivers, char device lifecycle, IRQ handling, DMA engine API, regmap, power management, or udev rules. Activa",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel/device-drivers",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "device-tree",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/device-tree",
+      "version": "0.1.0",
+      "description": "Device tree skill for Linux hardware description. Use when writing DTS/DTSI, bindings, overlays, phandles, or debugging OF platform probe failures. Activates on queries about device tree, DTS syntax, ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/device-tree",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "dma-baremetal",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/dma-baremetal",
+      "version": "0.1.0",
+      "description": "Bare-metal DMA skill for memory-peripheral transfers. Use when configuring DMA channels, circular mode, double buffering, or DMA IRQ completion. Activates on queries about DMA bare-metal, circular buf",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/dma-baremetal",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "dpdk",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/dpdk",
+      "version": "0.1.0",
+      "description": "DPDK skill for userspace packet I/O. Use when initializing EAL, configuring PMD drivers, using mbuf pools and rte_ring, setting up huge pages, RSS, or testpmd validation. Activates on queries about DP",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/async-io/dpdk",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "dwarf-debug-format",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/dwarf-debug-format",
+      "version": "0.1.0",
+      "description": "DWARF debug format skill for understanding debug information. Use when inspecting DWARF sections with dwarfdump, working with split DWARF (.dwo files), setting up debuginfod for remote symbol resoluti",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/dwarf-debug-format",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "dynamic-linking",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/dynamic-linking",
+      "version": "0.1.0",
+      "description": "Dynamic linking skill for Linux/ELF shared libraries. Use when debugging library loading failures, configuring RPATH vs RUNPATH, understanding soname versioning, using dlopen/dlsym for plugin systems,",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/binaries/dynamic-linking",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "ebpf-rust",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/ebpf-rust",
+      "version": "0.1.0",
+      "description": "Rust eBPF skill using the Aya framework. Use when writing eBPF programs in Rust with aya-bpf and aya-log, defining BPF map types, integrating with tokio userspace, sharing maps between kernel and user",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/observability/ebpf-rust",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "ebpf",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/ebpf",
+      "version": "0.1.0",
+      "description": "eBPF skill for Linux observability and networking. Use when writing eBPF programs with libbpf or bpftrace, attaching kprobes/tracepoints/XDP hooks, debugging verifier errors, working with eBPF maps, o",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/observability/ebpf",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "elf-inspection",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/elf-inspection",
+      "version": "0.1.0",
+      "description": "ELF binary inspection skill for Linux. Use when examining ELF executables or shared libraries with readelf, objdump, nm, or ldd to understand symbol visibility, section layout, dynamic dependencies, b",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/binaries/elf-inspection",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "embedded-rust",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/embedded-rust",
+      "version": "0.1.0",
+      "description": "Embedded Rust skill for bare-metal microcontroller development. Use when using probe-rs or cargo-embed for flashing and debugging, setting up defmt logging, using the RTIC framework, configuring corte",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/embedded/embedded-rust",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "flamegraphs",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/flamegraphs",
+      "version": "0.1.0",
+      "description": "Flamegraph generation and interpretation skill. Use when converting perf, Valgrind Callgrind, or other profiler output into SVG flamegraphs using Brendan Gregg's FlameGraph tools, or when reading flam",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/flamegraphs",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "formal-verification",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/formal-verification",
+      "version": "0.1.0",
+      "description": "Formal verification skill for systems code in Rust and C. Use when proving absence of panics, overflow or out-of-bounds access, writing Kani proof harnesses or function contracts, bounded model checki",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/formal-verification",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "freertos",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/freertos",
+      "version": "0.1.0",
+      "description": "FreeRTOS skill for embedded RTOS development. Use when creating tasks, managing priorities, using queues and mutexes, detecting stack overflows, configuring FreeRTOS via FreeRTOSConfig.h, or debugging",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/embedded/freertos",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "fuzzing",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/fuzzing",
+      "version": "0.1.0",
+      "description": "Fuzzing skill for automated input-driven bug finding in C/C++. Use when setting up libFuzzer or AFL++ fuzz targets, defining fuzz entry points around parsing or I/O boundaries, integrating fuzzing int",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/fuzzing",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "gcc",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/gcc",
+      "version": "0.1.0",
+      "description": "GCC compiler skill for C/C++ projects. Use when selecting optimization levels, warning flags, debug builds, LTO, sanitizer instrumentation, or diagnosing compilation errors with GCC. Covers flag selec",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/gcc",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "gdb",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/gdb",
+      "version": "0.1.0",
+      "description": "GDB debugger skill for C/C++ programs. Use when starting a GDB session, setting breakpoints, stepping through code, inspecting variables, debugging crashes, using reverse debugging (record/replay), re",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/gdb",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "gpio-baremetal",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/gpio-baremetal",
+      "version": "0.1.0",
+      "description": "Bare-metal GPIO skill for pin configuration and interrupts. Use when configuring GPIO modes, alternate functions, pull resistors, or EXTI interrupts on STM32/nRF/ESP32-class MCUs. Activates on queries",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/gpio-baremetal",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "gpu-memory-model",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/gpu-memory-model",
+      "version": "0.1.0",
+      "description": "GPU memory model skill for SIMT execution and memory hierarchy. Use when analyzing warp divergence, memory coalescing, shared memory bank conflicts, cache behavior, atomics, or occupancy tradeoffs. Ac",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/gpu-memory-model",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "hardware-counters",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/hardware-counters",
+      "version": "0.1.0",
+      "description": "Hardware performance counter skill for low-level CPU analysis. Use when collecting PMU events with perf stat, using the PAPI library, measuring cache miss rates and branch misprediction ratios, comput",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/hardware-counters",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "hare-lang",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/hare-lang",
+      "version": "0.1.0",
+      "description": "Hare language skill for simple systems programming. Use when building with hare build/test/run, Hare stdlib, C FFI with @extern, tagged union error handling, or comparing Hare vs C/Zig. Activates on q",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/languages/hare-lang",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "heaptrack",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/heaptrack",
+      "version": "0.1.0",
+      "description": "heaptrack memory profiler skill for Linux. Use when tracking heap allocations, finding memory leaks, measuring peak heap usage, identifying allocation hotspots, or comparing allocation behaviour betwe",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/heaptrack",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "hip-rocm",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/hip-rocm",
+      "version": "0.1.0",
+      "description": "HIP and ROCm skill for AMD GPU programming. Use when writing HIP kernels with hipcc, porting CUDA code via HIPIFY, profiling with rocprof, debugging with rocgdb, or optimizing for MI300X. Activates on",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/hip-rocm",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "hypervisor-internals",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/hypervisor-internals",
+      "version": "0.1.0",
+      "description": "Hardware virtualization internals skill for Intel VT-x and AMD-V. Use when studying VMCS/VMCB, EPT/NPT page tables, VMEXIT handling, APIC virtualization, or building minimal hypervisors. Activates on ",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/virtualization/hypervisor-internals",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "include-what-you-use",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/include-what-you-use",
+      "version": "0.1.0",
+      "description": "Include What You Use (IWYU) skill for optimizing C/C++ header includes. Use when reducing compilation cascades, interpreting IWYU reports, applying mapping files, deciding between forward declarations",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/include-what-you-use",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "intel-vtune-amd-uprof",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/intel-vtune-amd-uprof",
+      "version": "0.1.0",
+      "description": "Intel VTune and AMD uProf profiling skill for microarchitecture analysis. Use when analyzing hotspots, microarchitecture bottlenecks, memory access patterns, pipeline stalls, or using the roofline mod",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/intel-vtune-amd-uprof",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "interpreters",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/interpreters",
+      "version": "0.1.0",
+      "description": "Bytecode interpreter and JIT compiler skill for implementing language runtimes in C/C++. Use when designing bytecode dispatch loops (switch, computed goto, threaded code), implementing stack-based or ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/interpreters",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "interrupts-and-exceptions-baremetal",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/interrupts-and-exceptions-baremetal",
+      "version": "0.1.0",
+      "description": "Bare-metal interrupt and exception skill for Cortex-M NVIC. Use when writing ISRs, configuring priorities, handling HardFault, or measuring interrupt latency. Activates on queries about NVIC, ISR, vec",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/interrupts-and-exceptions-baremetal",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "io-uring",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/io-uring",
+      "version": "0.1.0",
+      "description": "io_uring skill for Linux async I/O. Use when building high-performance servers with liburing, multi-shot operations, provided buffers, fixed files, zero-copy send, or tokio-uring. Activates on queries",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/async-io/io-uring",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "jit-compilation",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/jit-compilation",
+      "version": "0.1.0",
+      "description": "JIT compilation skill for runtime code generation. Use when building LLVM ORC JIT, LLJIT, Cranelift JIT, inline caches, trampolines, or Rust dynasm codegen. Activates on queries about ORC JIT, LLJIT, ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/jit-compilation",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "kernel-concurrency",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/kernel-concurrency",
+      "version": "0.1.0",
+      "description": "Kernel concurrency skill for Linux locking and synchronization. Use when choosing spinlocks vs mutexes, using RCU, seqlocks, completions, or applying memory barriers in kernel code. Activates on queri",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/kernel-concurrency",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "kernel-debugging-advanced",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/kernel-debugging-advanced",
+      "version": "0.1.0",
+      "description": "Advanced kernel debugging skill for ftrace, trace-cmd, perf, kprobes, kgdb, and crash analysis. Use when tracing kernel functions, profiling syscalls in kernel, dynamic instrumentation, or analyzing v",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/kernel-debugging-advanced",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "kernel-debugging",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/kernel-debugging",
+      "version": "0.1.0",
+      "description": "Linux kernel debugging skill for kgdb, kdb, ftrace, kprobes, and crash analysis. Use when setting up kgdb over serial, using ftrace and trace-cmd, inserting kprobes, enabling dynamic debug, or analyzi",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel/kernel-debugging",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "kernel-internals",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/kernel-internals",
+      "version": "0.1.0",
+      "description": "Linux kernel internals skill for scheduler, memory, and VFS subsystems. Use when analyzing CFS/EEVDF scheduling, buddy/SLUB allocators, page cache, memory zones, OOM killer, or interpreting /proc/memi",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel/kernel-internals",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "kernel-memory-management",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/kernel-memory-management",
+      "version": "0.1.0",
+      "description": "Kernel memory management skill for Linux mm subsystem. Use when using kmalloc, vmalloc, page allocator, SLUB, or debugging OOM and memory zones. Activates on queries about buddy allocator, kmalloc siz",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/kernel-memory-management",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "kernel-security",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/kernel-security",
+      "version": "0.1.0",
+      "description": "Linux kernel security skill for LSM, hardening, and exploit mitigations. Use when writing SELinux/AppArmor policies, seccomp-bpf filters, configuring KASLR/CET/PAC, or triaging kernel CVEs. Activates ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/security/kernel-security",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "kernel-testing",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/kernel-testing",
+      "version": "0.1.0",
+      "description": "Linux kernel testing skill for KUnit, kselftest, syzkaller, and LTP. Use when writing KUnit tests, running kselftest harness, configuring syzkaller fuzzing, or integrating KernelCI. Activates on queri",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel/kernel-testing",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "linker-scripts",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/linker-scripts",
+      "version": "0.1.0",
+      "description": "Linker script skill for embedded bare-metal targets. Use when writing or modifying GNU ld linker scripts, placing code and data in specific flash or RAM regions, understanding VMA vs LMA, configuring ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/embedded/linker-scripts",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "linkers-lto",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/linkers-lto",
+      "version": "0.1.0",
+      "description": "Linker and Link-Time Optimisation (LTO) skill. Use when configuring GNU ld, gold, or lld linker flags, diagnosing link-order issues or undefined symbols at link time, enabling LTO safely in real proje",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/binaries/linkers-lto",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "linux-kernel-architecture",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/linux-kernel-architecture",
+      "version": "0.1.0",
+      "description": "Linux kernel architecture skill for subsystem overview. Use when navigating kernel source, understanding boot flow, initcalls, or major subsystems (VFS, scheduler, MM). Activates on queries about kern",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/linux-kernel-architecture",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "linux-kernel-modules",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/linux-kernel-modules",
+      "version": "0.1.0",
+      "description": "Linux kernel module skill for writing and debugging loadable kernel modules. Use when writing LKMs with Kbuild, adding module parameters, creating /proc and sysfs entries, implementing character devic",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/linux-kernel-modules",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "linux-perf",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/linux-perf",
+      "version": "0.1.0",
+      "description": "Linux perf profiler skill for CPU performance analysis. Use when collecting sampling profiles with perf record, generating perf report, measuring hardware counters (cache misses, branch mispredicts, I",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/linux-perf",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "lldb",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/lldb",
+      "version": "0.1.0",
+      "description": "LLDB debugger skill for C/C++/Swift/Objective-C programs. Use when debugging with LLDB on macOS, FreeBSD, or Linux-clang environments, mapping GDB mental models to LLDB commands, using LLDB in Xcode o",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/lldb",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "llvm-ir-and-passes",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/llvm-ir-and-passes",
+      "version": "0.1.0",
+      "description": "LLVM IR and passes skill for reading compiler IR. Use when analyzing LLVM IR, understanding SSA, pass pipeline order, or running opt on bitcode. Activates on queries about LLVM IR, SSA form, opt passe",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/llvm-ir-and-passes",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "llvm-passes",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/llvm-passes",
+      "version": "0.1.0",
+      "description": "LLVM passes skill for writing compiler optimizations. Use when writing FunctionPass or ModulePass, registering PassPlugins, running with opt, using analysis utilities, or testing with llvm-lit. Activa",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/llvm-passes",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "llvm",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/llvm",
+      "version": "0.1.0",
+      "description": "LLVM IR and pass pipeline skill. Use when working directly with LLVM Intermediate Representation (IR), running opt passes, generating IR with llc, inspecting or writing LLVM IR for custom passes, or u",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/llvm",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "low-power-embedded",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/low-power-embedded",
+      "version": "0.1.0",
+      "description": "Low-power embedded skill for sleep modes and energy optimization. Use when configuring MCU sleep/stop/standby, peripheral clock gating, wake-up sources, or measuring firmware current draw. Activates o",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/low-power-embedded",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "make",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/make",
+      "version": "0.1.0",
+      "description": "GNU Make skill for C/C++ build systems. Use when writing or debugging Makefiles, understanding pattern rules and automatic dependency generation, managing CFLAGS/LDFLAGS, converting ad-hoc compile com",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/make",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "memory-hierarchy-and-caches",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/memory-hierarchy-and-caches",
+      "version": "0.1.0",
+      "description": "Memory hierarchy skill for caches, coherence, and locality. Use when explaining cache levels, associativity, false sharing, prefetching, or MESI coherence. Activates on queries about cache hierarchy, ",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/memory-hierarchy-and-caches",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "memory-model",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/memory-model",
+      "version": "0.1.0",
+      "description": "C++ and Rust memory model skill for concurrent programming. Use when understanding memory ordering, writing lock-free data structures, using std::atomic or Rust atomics, diagnosing data races, or sele",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/memory-model",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "memory-safe-c-cpp",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/memory-safe-c-cpp",
+      "version": "0.1.0",
+      "description": "Memory-safe C and C++ skill for hardening existing code without a rewrite. Use when choosing between -fhardened, FORTIFY, bounds annotations, library hardening, Arm MTE, hardened allocators, Fil-C or ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/security/memory-safe-c-cpp",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "meson",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/meson",
+      "version": "0.1.0",
+      "description": "Meson build system skill for C/C++ projects. Use when setting up a Meson project, configuring build options, managing dependencies with the wrap system, cross-compiling, or integrating Meson with CI. ",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/meson",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "mlir",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/mlir",
+      "version": "0.1.0",
+      "description": "MLIR skill for multi-level intermediate representation. Use when writing custom dialects, defining ops with ODS, writing lowering passes, running mlir-opt, or building ML compilers with Torch-MLIR/IRE",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/mlir",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "mmio-and-bit-manipulation",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/mmio-and-bit-manipulation",
+      "version": "0.1.0",
+      "description": "MMIO and register access skill for bare-metal firmware. Use when accessing memory-mapped peripherals with volatile, bit masks, RMW patterns, or endianness concerns. Activates on queries about MMIO, vo",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/mmio-and-bit-manipulation",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "modern-c-cpp-standards",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/modern-c-cpp-standards",
+      "version": "0.1.0",
+      "description": "Modern C and C++ standards skill for C23, C2y and C++20/26. Use when a compiler upgrade changes the default language standard, migrating code to C23 or C++20, using C23 features such as nullptr, const",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/modern-c-cpp-standards",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "mpi",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/mpi",
+      "version": "0.1.0",
+      "description": "MPI skill for distributed-memory parallel programming. Use when writing MPI_Send/Recv programs, collective operations, non-blocking communication, MPI+OpenMP hybrid, or debugging with mpirun. Activate",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/hpc/mpi",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "msvc-cl",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/msvc-cl",
+      "version": "0.1.0",
+      "description": "MSVC cl.exe and clang-cl skill for Windows C/C++ projects. Use when configuring Visual Studio builds, MSBuild, or clang-cl as a drop-in MSVC replacement. Covers translating GCC/Clang flags to MSVC equ",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/msvc-cl",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "ninja",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/ninja",
+      "version": "0.1.0",
+      "description": "Ninja build system skill. Use when diagnosing Ninja build failures, understanding Ninja's role as a low-level build executor generated by CMake or other meta-build systems, tuning parallelism, interpr",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/ninja",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "numa-programming",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/numa-programming",
+      "version": "0.1.0",
+      "description": "NUMA programming skill for multi-socket memory locality. Use when detecting NUMA topology, binding processes with numactl, using libnuma API, building NUMA-aware data structures, or measuring remote a",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/allocators/numa-programming",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "openmp",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/openmp",
+      "version": "0.1.0",
+      "description": "OpenMP skill for shared-memory parallel programming. Use when writing parallel for loops, reductions, task parallelism, SIMD directives, GPU offloading, or profiling with Score-P/TAU. Activates on que",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/hpc/openmp",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "openocd-jtag",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/openocd-jtag",
+      "version": "0.1.0",
+      "description": "OpenOCD skill for embedded hardware debugging. Use when configuring OpenOCD for JTAG or SWD targets, flashing firmware, connecting GDB to bare-metal targets, setting hardware watchpoints, or using J-L",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/embedded/openocd-jtag",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "os-dev-scratch",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/os-dev-scratch",
+      "version": "0.1.0",
+      "description": "OS development from scratch skill for bootloader through context switching. Use when building a minimal x86-64 OS, setting up GDT/IDT/page tables, writing keyboard/serial drivers, or using QEMU for ke",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel/os-dev-scratch",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "peripherals-from-datasheet",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/peripherals-from-datasheet",
+      "version": "0.1.0",
+      "description": "Peripheral driver methodology skill from MCU reference manuals. Use when reading register maps, timing diagrams, and writing drivers from vendor documentation. Activates on queries about reference man",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/peripherals-from-datasheet",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "pgo",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/pgo",
+      "version": "0.1.0",
+      "description": "Profile-guided optimisation skill for C/C++ with GCC and Clang. Use when squeezing maximum runtime performance after standard optimisation plateaus, implementing two-stage PGO builds, collecting profi",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/pgo",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "platform-device-model",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/platform-device-model",
+      "version": "0.1.0",
+      "description": "Platform device model skill for Linux driver binding. Use when implementing platform_driver probe/remove, sysfs attributes, device properties, or deferred probe. Activates on queries about platform_de",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/platform-device-model",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "protocol-analysis",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/protocol-analysis",
+      "version": "0.1.0",
+      "description": "Protocol analysis skill for serial bus debugging. Use when decoding I2C/SPI/UART with logic analyzer concepts, sigrok/PulseView, or Python capture scripts. Activates on queries about logic analyzer, s",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/qemu/protocol-analysis",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "qemu-embedded-simulation",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/qemu-embedded-simulation",
+      "version": "0.1.0",
+      "description": "QEMU embedded simulation skill for bare-metal MCU testing. Use when running ARM/RISC-V firmware in QEMU, selecting machine models, loading -kernel ELF, or GDB debugging without hardware. Activates on ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/qemu/qemu-embedded-simulation",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "qemu-for-kernel-development",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/qemu-for-kernel-development",
+      "version": "0.1.0",
+      "description": "QEMU kernel development skill for driver and kernel testing. Use when booting custom kernels in QEMU, Buildroot/Yocto rootfs, virtio devices, or NFS root for driver iteration. Activates on queries abo",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/qemu-for-kernel-development",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "qemu-kvm",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/qemu-kvm",
+      "version": "0.1.0",
+      "description": "QEMU/KVM skill for virtualization and kernel development. Use when running qemu-system-x86_64 with KVM, configuring virtio devices, VFIO passthrough, QMP monitor, libvirt, or booting custom kernels. A",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/virtualization/qemu-kvm",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rdma-verbs",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rdma-verbs",
+      "version": "0.1.0",
+      "description": "RDMA verbs skill for InfiniBand and RoCE programming. Use when using libibverbs API, creating queue pairs, RDMA read/write operations, or benchmarking with perftest. Activates on queries about libibve",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/hpc/rdma-verbs",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "resource-optimization-lowend",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/resource-optimization-lowend",
+      "version": "0.1.0",
+      "description": "Resource optimization skill for constrained embedded targets. Use when reducing flash/RAM usage, analyzing stack depth, reading linker map files, or tuning size vs speed on MCUs. Activates on queries ",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/qemu/resource-optimization-lowend",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "reverse-engineering",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/reverse-engineering",
+      "version": "0.1.0",
+      "description": "Reverse engineering skill for binary analysis. Use when decompiling with Ghidra, analyzing with radare2, scripting RE tools, triaging with strings/file/xxd, or diffing binaries. Activates on queries a",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/security/reverse-engineering",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "riscv-privileged",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/riscv-privileged",
+      "version": "0.1.0",
+      "description": "RISC-V privileged architecture skill for M/S/U modes and traps. Use when handling CSRs, trap handlers, PLIC/CLINT interrupts, OpenSBI integration, page tables Sv39/Sv48, or QEMU virt testing. Activate",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/platform/riscv-privileged",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "riscv-vector",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/riscv-vector",
+      "version": "0.1.0",
+      "description": "RISC-V Vector (RVV 1.0) skill for vector-length-agnostic SIMD on RISC-V. Use when writing RVV intrinsics or assembly, choosing SEW and LMUL, checking whether the compiler autovectorized a loop, testin",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/riscv-vector",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-async-internals",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-async-internals",
+      "version": "0.1.0",
+      "description": "Rust async internals skill for understanding and debugging async Rust. Use when understanding the Future trait and poll model, Pin and Unpin, tokio task scheduling, debugging async stack traces with t",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-async-internals",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-build-times",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-build-times",
+      "version": "0.1.0",
+      "description": "Rust build time optimization skill for reducing slow compilation. Use when using cargo-timings to profile builds, configuring sccache for Rust, using the Cranelift backend, splitting workspaces for pa",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-build-times",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-cross",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-cross",
+      "version": "0.1.0",
+      "description": "Rust cross-compilation skill. Use when building Rust binaries for a different target architecture or OS, using cross or cargo-zigbuild for hermetic cross-compilation, configuring .cargo/config.toml fo",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-cross",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-debugging",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-debugging",
+      "version": "0.1.0",
+      "description": "Rust debugging skill for systems programming. Use when debugging Rust binaries with GDB or LLDB, enabling Rust pretty-printers, interpreting panics and backtraces, debugging async/await with tokio-con",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-debugging",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-ffi",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-ffi",
+      "version": "0.1.0",
+      "description": "Rust FFI skill for C interoperability. Use when calling C libraries from Rust, generating Rust bindings with bindgen, exporting Rust functions to C with cbindgen, writing safe wrappers around unsafe F",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-ffi",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-for-linux",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-for-linux",
+      "version": "0.1.0",
+      "description": "Rust-for-Linux skill for writing Linux kernel modules and drivers in Rust. Use when setting up a kernel Rust toolchain, writing a module with the module! macro, using pin-init for locks and registrati",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/rust-for-linux",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-no-std",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-no-std",
+      "version": "0.1.0",
+      "description": "Guide no_std Rust development for embedded and bare-metal targets. Use when writing #![no_std] crates, understanding core vs alloc vs std, implementing custom global allocators, selecting panic handle",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-no-std",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-profiling",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-profiling",
+      "version": "0.1.0",
+      "description": "Rust profiling skill for performance analysis. Use when generating flamegraphs from Rust binaries, measuring monomorphization bloat with cargo-llvm-lines, analysing binary size with cargo-bloat, micro",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-profiling",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-sanitizers-miri",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-sanitizers-miri",
+      "version": "0.1.0",
+      "description": "Rust sanitizers and Miri skill for memory safety validation. Use when running AddressSanitizer or ThreadSanitizer on Rust code, interpreting sanitizer reports, using Miri to detect undefined behaviour",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-sanitizers-miri",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-security",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-security",
+      "version": "0.1.0",
+      "description": "Rust security skill for supply chain safety and memory-safe development. Use when auditing dependencies with cargo-audit, enforcing policies with cargo-deny, reviewing RUSTSEC advisories, writing memo",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-security",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rust-unsafe",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rust-unsafe",
+      "version": "0.1.0",
+      "description": "Rust unsafe code skill for systems programming. Use when writing or reviewing unsafe Rust, understanding what operations require unsafe, implementing safe abstractions over unsafe code, auditing unsaf",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-unsafe",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "rustc-basics",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/rustc-basics",
+      "version": "0.1.0",
+      "description": "Rust compiler skill for systems programming. Use when selecting RUSTFLAGS, configuring Cargo profiles, tuning release builds, reading assembly or MIR output, understanding monomorphization, or diagnos",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rustc-basics",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "sanitizers",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/sanitizers",
+      "version": "0.1.0",
+      "description": "Compiler sanitizer skill for runtime bug detection in C/C++. Use when enabling and interpreting AddressSanitizer (ASan), UndefinedBehaviorSanitizer (UBSan), ThreadSanitizer (TSan), MemorySanitizer (MS",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/sanitizers",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "sched-ext",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/sched-ext",
+      "version": "0.1.0",
+      "description": "sched_ext skill for Linux CPU schedulers written in BPF. Use when enabling CONFIG_SCHED_CLASS_EXT, running scx schedulers such as scx_lavd or scx_bpfland, writing a custom BPF scheduler with dispatch ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/observability/sched-ext",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "simd-intrinsics",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/simd-intrinsics",
+      "version": "0.1.0",
+      "description": "SIMD intrinsics skill for x86 (SSE/AVX) and ARM (NEON) vectorization. Use when reading auto-vectorization reports, writing SSE2/AVX2/NEON intrinsics, checking CPU feature flags at runtime, choosing be",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/simd-intrinsics",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "spi-i2c-baremetal",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/spi-i2c-baremetal",
+      "version": "0.1.0",
+      "description": "Bare-metal SPI and I2C skill for serial peripheral buses. Use when implementing master-mode transfers, register read/write protocols, or debugging bus stalls. Activates on queries about SPI bare-metal",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/spi-i2c-baremetal",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "static-analysis",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/static-analysis",
+      "version": "0.1.0",
+      "description": "Static analysis skill for C/C++ codebases. Use when hardening code quality, triaging noisy builds, running clang-tidy, cppcheck, or scan-build, interpreting check categories, suppressing false positiv",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/static-analysis",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "stm32-baremetal",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/stm32-baremetal",
+      "version": "0.1.0",
+      "description": "STM32 bare-metal skill for CMSIS-only MCU projects. Use when scaffolding STM32 firmware without HAL, configuring clocks/RCC, using CMSIS headers, or building with arm-none-eabi-gcc. Activates on queri",
+      "category": "template",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/stm32-baremetal",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "strace-ltrace",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/strace-ltrace",
+      "version": "0.1.0",
+      "description": "strace and ltrace skill for system call and library call tracing. Use when a binary behaves incorrectly without crashing, diagnosing file-not-found errors, permission failures, network issues, or unex",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/strace-ltrace",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "timers-pwm-baremetal",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/timers-pwm-baremetal",
+      "version": "0.1.0",
+      "description": "Bare-metal timer and PWM skill. Use when configuring general-purpose timers for PWM, input capture, or periodic ticks without RTOS. Activates on queries about timer prescaler, PWM duty cycle, input ca",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/timers-pwm-baremetal",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "tracing-profilers",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/tracing-profilers",
+      "version": "0.1.0",
+      "description": "Instrumentation tracing skill for Perfetto and Tracy. Use when adding trace events or zones to C/C++ code, recording a timeline of frames, requests or tasks, querying traces with SQL in Perfetto's tra",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/tracing-profilers",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "triton-lang",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/triton-lang",
+      "version": "0.1.0",
+      "description": "Triton language skill for Python GPU kernel authoring. Use when writing Triton kernels with @triton.jit, tl.load/store, masking, atomics, benchmarking with triton.testing, or integrating kernels into ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/triton-lang",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "uart-serial-baremetal",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/uart-serial-baremetal",
+      "version": "0.1.0",
+      "description": "Bare-metal UART skill for serial console and debug. Use when configuring baud rate, polling or IRQ-driven TX/RX, or integrating DMA with UART. Activates on queries about UART bare-metal, baud BRR, ser",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/uart-serial-baremetal",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "valgrind",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/valgrind",
+      "version": "0.1.0",
+      "description": "Valgrind profiler skill for memory error detection and cache profiling. Use when running Memcheck to find heap corruption, use-after-free, memory leaks, or uninitialised reads; or Cachegrind/Callgrind",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/valgrind",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "verilog-basics-for-lowlevel",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/verilog-basics-for-lowlevel",
+      "version": "0.1.0",
+      "description": "Verilog basics skill for firmware and kernel engineers. Use when reading RTL to understand hardware behavior, reset/clock domains, bus protocols, or collaborating with hardware teams. Activates on que",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/qemu/verilog-basics-for-lowlevel",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "virtual-memory-paging-and-tlb",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/virtual-memory-paging-and-tlb",
+      "version": "0.1.0",
+      "description": "Virtual memory skill for paging, page tables, and TLB. Use when explaining page faults, multi-level page tables, TLB behavior, or virtual vs physical addressing. Activates on queries about virtual mem",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/virtual-memory-paging-and-tlb",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "wasm-emscripten",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/wasm-emscripten",
+      "version": "0.1.0",
+      "description": "WebAssembly with Emscripten skill for C/C++ to WASM compilation. Use when compiling C/C++ to WebAssembly with emcc, configuring EXPORTED_FUNCTIONS, understanding the WASM memory model, using Asyncify ",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/wasm-emscripten",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "wasm-wasmtime",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/wasm-wasmtime",
+      "version": "0.1.0",
+      "description": "WebAssembly runtime skill using wasmtime. Use when running WASM modules or components with the wasmtime CLI, choosing between WASI 0.1/0.2/0.3, using the component model, embedding wasmtime in Rust ap",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/wasm-wasmtime",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "writing-char-drivers",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/writing-char-drivers",
+      "version": "0.1.0",
+      "description": "Character driver skill for Linux kernel char devices. Use when implementing file_operations, cdev, copy_to_user, ioctl, or mmap for userspace interfaces. Activates on queries about char device, cdev, ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/writing-char-drivers",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "zephyr",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/zephyr",
+      "version": "0.1.0",
+      "description": "Zephyr RTOS skill for embedded development. Use when building Zephyr applications with west, configuring boards and targets, working with Kconfig and devicetree, using the Zephyr shell and logging sub",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/embedded/zephyr",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "zig-build-system",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/zig-build-system",
+      "version": "0.1.0",
+      "description": "Zig build system skill for multi-file Zig projects. Use when writing or debugging build.zig files, adding executables or libraries, integrating C source files, configuring build-time options, running ",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-build-system",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "zig-cinterop",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/zig-cinterop",
+      "version": "0.1.0",
+      "description": "Zig C interoperability skill. Use when calling C from Zig, calling Zig from C, translating headers with b.addTranslateC or @cImport, running translate-c on C headers, defining extern structs and packe",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-cinterop",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "zig-compiler",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/zig-compiler",
+      "version": "0.1.0",
+      "description": "Zig compiler skill for systems programming. Use when compiling Zig programs, selecting optimization modes, using zig cc as a C compiler, reading Zig error messages, or understanding Zig's compilation ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-compiler",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "zig-comptime",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/zig-comptime",
+      "version": "0.1.0",
+      "description": "Zig comptime skill for compile-time evaluation and metaprogramming. Use when using comptime parameters, comptime types, generics via anytype, comptime reflection with @typeInfo, or metaprogramming pat",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-comptime",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "zig-cross",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/zig-cross",
+      "version": "0.1.0",
+      "description": "Zig cross-compilation skill. Use when cross-compiling Zig programs to different targets, using Zig's built-in cross-compilation for embedded, WASM, Windows, ARM, or using zig cc to cross-compile C cod",
+      "category": "other",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-cross",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "zig-debugging",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/zig-debugging",
+      "version": "0.1.0",
+      "description": "Zig debugging skill. Use when debugging Zig programs with GDB or LLDB, interpreting Zig runtime panics, using std.debug.print for tracing, configuring debug builds, or debugging Zig programs in VS Cod",
+      "category": "developer-tools",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-debugging",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
+      "name": "zig-testing",
+      "source": "./plugins/mohitmishra786-low-level-dev-skills/zig-testing",
+      "version": "0.1.0",
+      "description": "Zig testing skill for writing and running tests. Use when using zig build test, writing comptime tests, using test filters, working with test allocators to detect leaks, or using Zig's built-in fuzz t",
+      "category": "productivity",
+      "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-testing",
+      "author": {
+        "name": "mohitmishra786",
+        "url": "https://github.com/mohitmishra786"
+      },
+      "icon": "https://github.com/mohitmishra786.png"
+    },
+    {
       "name": "monday-crm",
       "source": "./plugins/mondaycom-mcp/monday-crm",
       "version": "0.6.4",
@@ -967,6 +3073,19 @@
         "url": "https://github.com/mondaycom"
       },
       "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/mondaycom-mcp/monday-crm/assets/icon.png"
+    },
+    {
+      "name": "context-engineering",
+      "source": "./plugins/muratcankoylan-agent-skills-for-context-engineering/context-engineering",
+      "version": "0.1.0",
+      "description": "Comprehensive context engineering and harness engineering skills for production-grade AI agent systems: fundamentals, degradation patterns, compression, optimization, self-managed context (model-contr",
+      "category": "developer-tools",
+      "homepage": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+      "author": {
+        "name": "muratcankoylan",
+        "url": "https://github.com/muratcankoylan"
+      },
+      "icon": "https://github.com/muratcankoylan.png"
     },
     {
       "name": "dotnet-csharpier",
@@ -1032,6 +3151,19 @@
         "url": "https://github.com/NikiforovAll"
       },
       "icon": "https://github.com/NikiforovAll.png"
+    },
+    {
+      "name": "dicom-hl7-mcp",
+      "source": "./plugins/nyxtoolsdev-dicom-hl7-mcp-server/dicom-hl7-mcp",
+      "version": "0.1.0",
+      "description": "Bridges DICOM, HL7 v2 and FHIR: reference lookups, PACS queries, PHI redaction.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/NyxToolsDev/dicom-hl7-mcp-server/tree/70917286f9bf34fda975272074b9495edfffc70b",
+      "author": {
+        "name": "NyxToolsDev",
+        "url": "https://github.com/NyxToolsDev"
+      },
+      "icon": "https://github.com/NyxToolsDev.png"
     },
     {
       "name": "superpowers",
@@ -1268,6 +3400,19 @@
       "icon": "https://github.com/pixiv.png"
     },
     {
+      "name": "polygraph",
+      "source": "./plugins/polygraphso-litmus/polygraph",
+      "version": "0.7.3",
+      "description": "Grade and verify MCP servers A–F with the open polygraph litmus — tool-output injection, egress, sensitive-data, and adversarial-input checks. Bundles the polygraph skill, the polygraph-litmus MCP ser",
+      "category": "developer-tools",
+      "homepage": "https://github.com/polygraphso/litmus/tree/8e9f9d523e76365695750bd5e464c690030ba934/plugins/polygraph",
+      "author": {
+        "name": "polygraphso",
+        "url": "https://github.com/polygraphso"
+      },
+      "icon": "https://github.com/polygraphso.png"
+    },
+    {
       "name": "pm-copilot",
       "source": "./plugins/productfculty-aipm-pm-copilot-by-product-faculty/pm-copilot",
       "version": "2.1.0",
@@ -1320,6 +3465,19 @@
       "icon": "https://github.com/railwayapp.png"
     },
     {
+      "name": "rde-mcp-ros2",
+      "source": "./plugins/ranch-hand-robotics-rde-mcp-ros-2/rde-mcp-ros2",
+      "version": "0.1.0",
+      "description": "Drives ROS 2 from an agent: nodes, topics, services and the system, some thirty tools.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/Ranch-Hand-Robotics/rde-mcp-ros-2/tree/a29277e7074bf2492b6ae2576704d37efde50d39",
+      "author": {
+        "name": "Ranch-Hand-Robotics",
+        "url": "https://github.com/Ranch-Hand-Robotics"
+      },
+      "icon": "https://github.com/Ranch-Hand-Robotics.png"
+    },
+    {
       "name": "resend",
       "source": "./plugins/resend-resend-skills/resend",
       "version": "1.0.5",
@@ -1344,6 +3502,19 @@
         "url": "https://github.com/sandbaseai"
       },
       "icon": "https://github.com/sandbaseai.png"
+    },
+    {
+      "name": "agent-starter",
+      "source": "./plugins/sneg55-agent-starter/agent-starter",
+      "version": "0.5.1",
+      "description": "Skills, hooks, templates, and engineering guides for bootstrapping AI-agent-friendly projects, with a per-project self-improvement loop. Bundles the /new-project and /adopt-project scaffolding skills ",
+      "category": "template",
+      "homepage": "https://github.com/sneg55/agent-starter/tree/b91e5bac52a38fd4b71acf3dfff34de2c3ba694c",
+      "author": {
+        "name": "sneg55",
+        "url": "https://github.com/sneg55"
+      },
+      "icon": "https://github.com/sneg55.png"
     },
     {
       "name": "stripe",
@@ -1409,6 +3580,461 @@
         "url": "https://github.com/tavily-ai"
       },
       "icon": "https://github.com/tavily-ai.png"
+    },
+    {
+      "name": "avoid-warp-divergence",
+      "source": "./plugins/tensormux-kernel-skills/avoid-warp-divergence",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/avoid-warp-divergence",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "choose-launch-configuration",
+      "source": "./plugins/tensormux-kernel-skills/choose-launch-configuration",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/choose-launch-configuration",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "choose-tile-size-and-work-partitioning",
+      "source": "./plugins/tensormux-kernel-skills/choose-tile-size-and-work-partitioning",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/patterns/choose-tile-size-and-work-partitioning",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "debug-cuda-kernel-correctness",
+      "source": "./plugins/tensormux-kernel-skills/debug-cuda-kernel-correctness",
+      "version": "0.1.0",
+      "description": "",
+      "category": "developer-tools",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/debug-cuda-kernel-correctness",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "debug-quantized-kernel-accuracy",
+      "source": "./plugins/tensormux-kernel-skills/debug-quantized-kernel-accuracy",
+      "version": "0.1.0",
+      "description": "",
+      "category": "developer-tools",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/quantization/debug-quantized-kernel-accuracy",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "fuse-elementwise-ops",
+      "source": "./plugins/tensormux-kernel-skills/fuse-elementwise-ops",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/patterns/fuse-elementwise-ops",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "handle-boundary-conditions",
+      "source": "./plugins/tensormux-kernel-skills/handle-boundary-conditions",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/patterns/handle-boundary-conditions",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "optimize-global-memory-access",
+      "source": "./plugins/tensormux-kernel-skills/optimize-global-memory-access",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/optimize-global-memory-access",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "optimize-prefill-vs-decode-kernels",
+      "source": "./plugins/tensormux-kernel-skills/optimize-prefill-vs-decode-kernels",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/optimize-prefill-vs-decode-kernels",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "optimize-shared-memory-tiling",
+      "source": "./plugins/tensormux-kernel-skills/optimize-shared-memory-tiling",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/optimize-shared-memory-tiling",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "optimize-triton-block-parameters",
+      "source": "./plugins/tensormux-kernel-skills/optimize-triton-block-parameters",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/triton/optimize-triton-block-parameters",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "port-cuda-kernel-to-hip",
+      "source": "./plugins/tensormux-kernel-skills/port-cuda-kernel-to-hip",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/portability/port-cuda-kernel-to-hip",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "port-cuda-kernel-to-triton",
+      "source": "./plugins/tensormux-kernel-skills/port-cuda-kernel-to-triton",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/portability/port-cuda-kernel-to-triton",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-backend-agnostic-kernel-plan",
+      "source": "./plugins/tensormux-kernel-skills/write-backend-agnostic-kernel-plan",
+      "version": "0.1.0",
+      "description": "",
+      "category": "developer-tools",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/portability/write-backend-agnostic-kernel-plan",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-cuda-gemm-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-cuda-gemm-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/write-cuda-gemm-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-cuda-layernorm-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-cuda-layernorm-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/write-cuda-layernorm-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-cuda-reduction-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-cuda-reduction-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/write-cuda-reduction-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-cuda-softmax-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-cuda-softmax-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/write-cuda-softmax-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-fp8-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-fp8-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/quantization/write-fp8-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-int8-quantized-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-int8-quantized-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/quantization/write-int8-quantized-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-kernel-test-plan",
+      "source": "./plugins/tensormux-kernel-skills/write-kernel-test-plan",
+      "version": "0.1.0",
+      "description": "",
+      "category": "developer-tools",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/patterns/write-kernel-test-plan",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-numerically-stable-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-numerically-stable-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/patterns/write-numerically-stable-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-tensorrt-plugin-integration-plan",
+      "source": "./plugins/tensormux-kernel-skills/write-tensorrt-plugin-integration-plan",
+      "version": "0.1.0",
+      "description": "",
+      "category": "developer-tools",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-tensorrt-plugin-integration-plan",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-attention-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-attention-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/triton/write-triton-attention-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-dequant-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-dequant-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-dequant-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-fused-add-rmsnorm-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-fused-add-rmsnorm-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-fused-add-rmsnorm-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-gemm-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-gemm-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/triton/write-triton-gemm-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-kv-cache-append-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-kv-cache-append-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-kv-cache-append-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-layernorm-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-layernorm-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/triton/write-triton-layernorm-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-rmsnorm-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-rmsnorm-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-rmsnorm-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-rope-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-rope-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-rope-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-sampling-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-sampling-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-sampling-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-silu-mul-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-silu-mul-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-silu-mul-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-triton-softmax-kernel",
+      "source": "./plugins/tensormux-kernel-skills/write-triton-softmax-kernel",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/triton/write-triton-softmax-kernel",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
+    },
+    {
+      "name": "write-vllm-custom-op-integration-plan",
+      "source": "./plugins/tensormux-kernel-skills/write-vllm-custom-op-integration-plan",
+      "version": "0.1.0",
+      "description": "",
+      "category": "other",
+      "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-vllm-custom-op-integration-plan",
+      "author": {
+        "name": "tensormux",
+        "url": "https://github.com/tensormux"
+      },
+      "icon": "https://github.com/tensormux.png"
     },
     {
       "name": "qa-bug-repro",
@@ -1487,6 +4113,227 @@
         "url": "https://github.com/TheQtCompanyRnD"
       },
       "icon": "https://github.com/TheQtCompanyRnD.png"
+    },
+    {
+      "name": "building-secure-contracts",
+      "source": "./plugins/trailofbits-skills/building-secure-contracts",
+      "version": "1.2.2",
+      "description": "Comprehensive smart contract security toolkit based on Trail of Bits' Building Secure Contracts framework. Includes vulnerability scanners for 6 blockchains and 5 development guideline assistants.",
+      "category": "legal",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/building-secure-contracts",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "burpsuite-project-parser",
+      "source": "./plugins/trailofbits-skills/burpsuite-project-parser",
+      "version": "1.1.2",
+      "description": "Search and extract data from Burp Suite project files (.burp) for security analysis",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/burpsuite-project-parser",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "constant-time-analysis",
+      "source": "./plugins/trailofbits-skills/constant-time-analysis",
+      "version": "0.2.6",
+      "description": "Detect compiler-induced timing side-channels in cryptographic code",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/constant-time-analysis",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "dimensional-analysis",
+      "source": "./plugins/trailofbits-skills/dimensional-analysis",
+      "version": "3.2.0",
+      "description": "Audits code for unit and decimal-scaling bugs and annotates it with dimensional comments recording the units of each value. Use when someone asks to audit or review code for unit confusion, decimals o",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/dimensional-analysis",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "dwarf-expert",
+      "source": "./plugins/trailofbits-skills/dwarf-expert",
+      "version": "1.1.2",
+      "description": "Analyze DWARF debug information: parse and search DIEs with dwarfdump and readelf, verify debug info integrity, and write DWARF parsing code",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/dwarf-expert",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "entry-point-analyzer",
+      "source": "./plugins/trailofbits-skills/entry-point-analyzer",
+      "version": "2.0.0",
+      "description": "Analyzes smart contract codebases to identify state-changing entry points for security auditing. Detects externally callable functions that modify state, categorizes them by access level, and generate",
+      "category": "legal",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/entry-point-analyzer",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "mutation-testing",
+      "source": "./plugins/trailofbits-skills/mutation-testing",
+      "version": "1.9.2",
+      "description": "Configures mewt or muton campaigns, analyzes surviving mutants, and investigates bugs exposed by testing gaps. Use when setting up mutation testing, reviewing campaign results, identifying equivalent ",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/mutation-testing",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "property-based-testing",
+      "source": "./plugins/trailofbits-skills/property-based-testing",
+      "version": "1.2.3",
+      "description": "Write, review, and triage property-based tests — Hypothesis, fast-check, proptest, and Echidna or Medusa for Solidity invariants",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/property-based-testing",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "supply-chain-risk-auditor",
+      "source": "./plugins/trailofbits-skills/supply-chain-risk-auditor",
+      "version": "2.0.4",
+      "description": "Audit a project's npm, PyPI, and Go dependencies for supply-chain risk: version-matched advisories for direct dependencies and the full lockfile tree, abandoned upstreams, npm publisher concentration,",
+      "category": "other",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/supply-chain-risk-auditor",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "trailmark",
+      "source": "./plugins/trailofbits-skills/trailmark",
+      "version": "0.13.0",
+      "description": "Builds source and binary code graphs for security analysis, taint modeling with native analyzers, context slicing, mutation testing, cryptographic protocol modeling, finding triage, and variant analys",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/trailmark",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "trailofbits-skills--static-analysis",
+      "source": "./plugins/trailofbits-skills/trailofbits-skills--static-analysis",
+      "version": "1.5.1",
+      "description": "Static analysis toolkit with CodeQL, Semgrep, and SARIF parsing for security vulnerability detection",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/static-analysis",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "vulnerability-triage-brocards",
+      "source": "./plugins/trailofbits-skills/vulnerability-triage-brocards",
+      "version": "0.1.3",
+      "description": "Principled framework for triaging vulnerability reports using 7 brocards (rules of thumb). Evaluates incoming CVEs, bug bounty submissions, and security findings against structured dismissal/acceptanc",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/vulnerability-triage-brocards",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "writing-lean-proofs",
+      "source": "./plugins/trailofbits-skills/writing-lean-proofs",
+      "version": "0.1.3",
+      "description": "Structured Lean 4 proof writing and library design following Mathlib conventions",
+      "category": "productivity",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/writing-lean-proofs",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "yara-authoring",
+      "source": "./plugins/trailofbits-skills/yara-authoring",
+      "version": "2.2.1",
+      "description": "YARA-X detection rule authoring with linting and quality analysis",
+      "category": "other",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/yara-authoring",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "zeroize-audit",
+      "source": "./plugins/trailofbits-skills/zeroize-audit",
+      "version": "0.4.2",
+      "description": "Detects missing or compiler-optimized zeroization of sensitive data with assembly and control-flow analysis",
+      "category": "developer-tools",
+      "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/zeroize-audit",
+      "author": {
+        "name": "trailofbits",
+        "url": "https://github.com/trailofbits"
+      },
+      "icon": "https://github.com/trailofbits.png"
+    },
+    {
+      "name": "subsea-robotics-survey",
+      "source": "./plugins/tudadada-subsea-robotics-survey/subsea-robotics-survey",
+      "version": "0.1.0",
+      "description": "Plans bathymetric surveys for autonomous underwater vehicles and ROVs.",
+      "category": "productivity",
+      "homepage": "https://github.com/tudadada/subsea-robotics-survey/tree/d5c2a3215d6def4ba5f2fe822769ccafc1524b3a",
+      "author": {
+        "name": "tudadada",
+        "url": "https://github.com/tudadada"
+      },
+      "icon": "https://github.com/tudadada.png"
+    },
+    {
+      "name": "malwaretracker",
+      "source": "./plugins/tylabs-malwaretracker-mcp/malwaretracker",
+      "version": "2.3.5",
+      "description": "Scan PDFs, Office files, emails, and RAG inputs in under 100ms for weaponized malware exploits, CVEs, and hidden AI prompt-injection payloads.",
+      "category": "other",
+      "homepage": "https://github.com/tylabs/malwaretracker-mcp/tree/d36f9265b553917f908b21ec3bb5591f4cae4631/claude-plugin",
+      "author": {
+        "name": "tylabs",
+        "url": "https://github.com/tylabs"
+      },
+      "icon": "https://github.com/tylabs.png"
     },
     {
       "name": "accessibility-tester",
@@ -1905,6 +4752,32 @@
       "icon": "https://github.com/wshobson.png"
     },
     {
+      "name": "backend-development",
+      "source": "./plugins/wshobson-agents/backend-development",
+      "version": "1.3.7",
+      "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/backend-development",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      },
+      "icon": "https://github.com/wshobson.png"
+    },
+    {
+      "name": "cicd-automation",
+      "source": "./plugins/wshobson-agents/cicd-automation",
+      "version": "1.2.5",
+      "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration",
+      "category": "developer-tools",
+      "homepage": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/cicd-automation",
+      "author": {
+        "name": "wshobson",
+        "url": "https://github.com/wshobson"
+      },
+      "icon": "https://github.com/wshobson.png"
+    },
+    {
       "name": "code-refactoring",
       "source": "./plugins/wshobson-agents/code-refactoring",
       "version": "1.2.2",
@@ -2124,6 +4997,19 @@
         "url": "https://github.com/wshobson"
       },
       "icon": "https://github.com/wshobson.png"
+    },
+    {
+      "name": "tree-sitter-language-pack",
+      "source": "./plugins/xberg-io-tree-sitter-language-pack/tree-sitter-language-pack",
+      "version": "2.2.0",
+      "description": "Parse and extract code intelligence from 426 programming languages with tree-sitter — structure, imports, symbols, and syntax-aware chunking.",
+      "category": "developer-tools",
+      "homepage": "https://github.com/xberg-io/tree-sitter-language-pack/tree/9079160c36844ec918065d80be7563709f369e3d/plugin",
+      "author": {
+        "name": "xberg-io",
+        "url": "https://github.com/xberg-io"
+      },
+      "icon": "https://github.com/xberg-io.png"
     },
     {
       "name": "zapier",
