@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/triton-lang",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "triton-lang",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Triton language skill for Python GPU kernel authoring. Use when writing Triton kernels with @triton.jit, tl.load/store, masking, atomics, benchmarking with triton.testing, or integrating kernels into ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/gpu/triton-lang",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/triton-lang",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/triton-lang/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "745dd075021ad0e2b2e64f6d42febc4ead148f0d3ebd97f428a4b90fd1169156",
+  "omittedFiles": 0,
+  "outputHash": "4b9cc77a5783d06332750a40835b265b3bba55ff6e1d2ddaf0410cb4baa1b28c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:05.420Z"
+}
