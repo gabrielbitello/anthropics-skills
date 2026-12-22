@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/kernel-debugging-advanced",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "kernel-debugging-advanced",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Advanced kernel debugging skill for ftrace, trace-cmd, perf, kprobes, kgdb, and crash analysis. Use when tracing kernel functions, profiling syscalls in kernel, dynamic instrumentation, or analyzing v",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel-dev/kernel-debugging-advanced",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/kernel-debugging-advanced",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/kernel-debugging-advanced/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "40e6bcc895f49f0ba98f23bd09797a8d15e42459834280668baf2a736d0829c3",
+  "omittedFiles": 0,
+  "outputHash": "5af3468f6e9daa79d4e955cd7d419a83429ba045782e77faf5c6a3bc3122ea1b",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:54.598Z"
+}
