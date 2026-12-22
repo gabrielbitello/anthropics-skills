@@ -1,0 +1,123 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/binary-hardening",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "binary-hardening",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Binary hardening skill for security-hardened C/C++ builds. Use when enabling RELRO, PIE, stack canaries, FORTIFY_SOURCE, CFI sanitizers, shadow stack, or seccomp-bpf syscall filtering. Covers checksec",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/runtimes/binary-hardening",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/binary-hardening",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/binary-hardening/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/binary-hardening/references/hardening-flags.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/binary-hardening/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 52,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 68,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 79,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 87,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 90,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/binary-hardening/references/hardening-flags.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 7,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 29,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 32,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 46,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 56,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "3b1d949bba8c5aa6374cb2a40b92a9f13aed78a4425ed6a56162c7d5bff57bba",
+  "omittedFiles": 0,
+  "outputHash": "ae80203ba1b046747307b8ff64f2472442615751b4f349a4fb36245451d229aa",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:07.308Z"
+}
