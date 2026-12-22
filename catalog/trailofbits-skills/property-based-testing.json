@@ -1,0 +1,142 @@
+{
+  "id": "trailofbits-skills/property-based-testing",
+  "sourceId": "trailofbits-skills",
+  "name": "property-based-testing",
+  "version": "1.2.3",
+  "upstreamVersion": "1.2.3",
+  "category": "developer-tools",
+  "description": "Write, review, and triage property-based tests — Hypothesis, fast-check, proptest, and Echidna or Medusa for Solidity invariants",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/property-based-testing",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/property-based-testing",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "evals-extra/effectiveness.sh"
+      },
+      {
+        "kind": "script",
+        "path": "evals-extra/fixture/src/codec.py"
+      },
+      {
+        "kind": "script",
+        "path": "evals-extra/fixture/src/money.py"
+      },
+      {
+        "kind": "script",
+        "path": "evals-extra/fixture/tests/test_parser.py"
+      },
+      {
+        "kind": "script",
+        "path": "evals-extra/run.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/property-based-testing/README.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/property-based-testing/references/generating.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/property-based-testing/references/interpreting-failures.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/property-based-testing/references/libraries.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/property-based-testing/references/refactoring.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/property-based-testing/references/reviewing.md",
+        "blocks": 4,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "evals-extra/run.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 364,
+            "detail": "chmod +x"
+          },
+          {
+            "id": "exec-bit",
+            "line": 452,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "842919279b5d2b48e8693803ed3a2746eb150acdcfe5347d27f8acc111cc5fd3",
+  "omittedFiles": 0,
+  "outputHash": "b96a9bbec4ea75586ccf4d58f8dc784afcd5bc74463223931ca685df84369fa4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/property-based-testing/SKILL.md",
+      "detail": "effort"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-22T06:51:53.965Z"
+}
