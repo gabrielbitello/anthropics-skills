@@ -1,0 +1,11 @@
+{
+  "name": "branch-prediction-and-speculation",
+  "version": "0.1.0",
+  "description": "Branch prediction and speculation skill for CPU security and performance. Use when explaining branch predictors, mispredict penalties, speculative execution, Spectre/Meltdown mitigations, or branchles",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/branch-prediction-and-speculation"
+}
