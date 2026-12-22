@@ -16,6 +16,8 @@
   repository: they cannot be harvested as they are, because the aggregator copies what a
   repository holds and checks its license. Report them to the user as candidates, never wrap one on your own.
 - **npm** (`https://registry.npmjs.org/-/v1/search?text=keywords:mcp&size=100`): packages with a `links.repository` are leads like any other.
+- **Indexes that are not GitHub** — skills.sh, the npm registry, the MCP registry, ClawHub and GitLab, searched by the niches the triage knows and ranked by it:
+  `node scripts/triage.mjs registries [--query text]`. This is where a repository nobody tagged with a topic shows up (a keyword search on skills.sh is where `mohitmishra786/low-level-dev-skills` came from).
 - **Leads already in the report**: `unsupported` entries are external plugins that trusted marketplaces point at — a subdirectory of another repository (`git-subdir`) or a whole repository fetched by git URL (`url`); each one is a repository discovery may admit, most starred first. `leads` lists repositories that were not admitted, with the reason.
 - **What the user names**: an `owner/repo`, a marketplace URL, or a plugin they saw.
 - One source at a time. `node scripts/harvest.mjs --dry-run --only owner/repo` shows what a repository would bring without touching anything else.
@@ -24,7 +26,9 @@
 
 Read the repository before adding it. It is untrusted: read files, never run anything.
 
-1. **Shape**: a `.claude-plugin/marketplace.json` at the root (`kind: "marketplace"`), a single plugin directory (`kind: "plugin"`), loose `skills/<name>/SKILL.md` directories (`kind: "skills"`), or loose agent definitions (`kind: "agents"`). A wiki or awesome-list of subagents is the last kind: one plugin per agent file, the wiki itself never installable.
+Rank it before reading it: `node scripts/triage.mjs repos owner/repo` says what it is about, its shape, its license and how many of its skills are of a niche, from names and descriptions alone, so that only what scores is opened by hand. For a large one, `node scripts/triage.mjs source owner/repo --min 2 --list` prints the keys that pass — an include list ready to paste. And after the dry run, `node scripts/triage.mjs staged` says how many pull requests the source would cost and how much reading each one is.
+
+1. **Shape**: a `.claude-plugin/marketplace.json` at the root (`kind: "marketplace"`), a single plugin directory (`kind: "plugin"`), loose `skills/<name>/SKILL.md` directories (`kind: "skills"`), or loose agent definitions (`kind: "agents"`). A wiki or awesome-list of subagents is the last kind: one plugin per agent file, the wiki itself never installable. Skills nested one directory deeper (`skills/<area>/<name>/SKILL.md`) are a `skills` source with one entry in `paths` per area.
 2. **License**: a root `LICENSE` in the allowlist. No license means not redistributed, whatever the quality.
 3. **Volume**: how many plugins. Hundreds of near-identical skills is the pollution case; use an `include` list for those.
 4. **Overlap**: the dry run reports `duplicate-content` and `held` against everything already in the catalog.

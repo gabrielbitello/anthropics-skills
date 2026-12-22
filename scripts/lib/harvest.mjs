@@ -25,7 +25,7 @@ export const STAGING_DIR = '.harvest';
 const DEFAULT_MAX_PLUGINS = 20;
 const UNSUPPORTED_MANIFEST_KEYS = ['channels', 'lspServers', 'outputStyles', 'settings'];
 const MANIFEST_PATHS = ['.zcode-plugin/plugin.json', '.claude-plugin/plugin.json', '.codex-plugin/plugin.json'];
-const MARKETPLACE_PATHS = ['.claude-plugin/marketplace.json', 'marketplace.json'];
+export const MARKETPLACE_PATHS = ['.claude-plugin/marketplace.json', 'marketplace.json'];
 const LICENSES = new Set(['MIT', 'Apache-2.0', 'BSD-2-Clause', 'BSD-3-Clause', 'ISC', '0BSD', 'Unlicense', 'CC0-1.0']);
 const LICENSE_FILE = /^(LICENSE|LICENCE|COPYING)(\.[A-Za-z0-9]+)?$/i;
 const NOISE = /(^|\/)(node_modules|__pycache__|\.git|\.github|\.venv|venv|\.idea|\.vscode)(\/|$)|(^|\/)\.git[^/]*$|\.py[cod]$|(^|\/)\.DS_Store$/;
@@ -721,7 +721,7 @@ async function discover(ctx, trusted) {
 // What a repository is, read from its tree alone: a marketplace, one plugin (an MCP
 // server keeps its .mcp.json at the root), a skills repository, or a wiki of agent
 // definitions. Null when it is none of these — that is the refusal reason.
-function inferShape(tree) {
+export function inferShape(tree) {
   if (MARKETPLACE_PATHS.some((p) => tree.has(p))) return { kind: 'marketplace' };
   // No path: the whole repository is the plugin, pruned by ROOT_PLUGIN_KEEP.
   if (MANIFEST_PATHS.some((p) => tree.has(p)) || tree.has('.mcp.json')) return { kind: 'plugin' };

@@ -138,6 +138,32 @@ treats `Task` as `Agent`. The remaining differences are handled in two places:
 A detector hit in a plugin's `compatWarnings` is a candidate for a new rule: that is how
 the dictionary grows.
 
+## Choosing before reading
+
+Reading a repository by hand to decide whether it is worth a harvest is what the
+tokens went into last time: 160 plugins cost about 300 million. `scripts/triage.mjs`
+ranks a candidate from its names and descriptions before anything is opened — the
+script reads, the agent only looks at the table.
+
+Two regular expressions do the reading (`scripts/lib/triage.mjs`). `INTEREST` names
+the niches a marketplace of general-purpose developer tools is short of — compilers,
+kernels, reverse engineering, formal methods, the supply chain, CRDTs — and `GENERIC`
+the subjects it overflows with (commit, pull request, TDD, landing page). Two points
+per niche, a common subject counting only when no niche is named, two off when there
+is nothing to read: the score says which line of a list to open first. The score is
+for what a repository says it is, never for how much it holds: a marketplace of two
+hundred skills touches every niche and is none of them, so the number next to it is
+how many of its skills are of a niche on their own — what an include list is made of.
+
+The registries are where the topic search never reaches: `mohitmishra786/low-level-dev-skills`
+came from a keyword search on skills.sh. `staged` runs after a dry run and says what
+the rest of the pipeline costs: a skill with a fenced code block waits as a pull
+request, so what to decide on is the count, not the kilobytes.
+
+It ranks and it refuses; it never approves. A high score is a reason to open a
+repository, not a licence to skip the gate: what is harvested goes through the
+license check, the dedup, the gate and the review exactly as before.
+
 ## Self-expansion
 
 With `discovery.enabled`, every harvest admits new sources on its own, at most
@@ -188,7 +214,11 @@ because it resolves this fork to its parent.
 
 ```sh
 node --test 'test/*.test.mjs'
+node scripts/triage.mjs repos owner/a owner/b ...          # rank leads before opening any
+node scripts/triage.mjs source owner/repo --min 2 --list   # the keys that pass, for an include list
+node scripts/triage.mjs registries [--query text]          # indexes that are not GitHub
 node scripts/harvest.mjs --dry-run [--only owner/repo] [--no-discovery]   # plan only
+node scripts/triage.mjs staged                                           # what a review would cost, plugin by plugin
 node scripts/harvest.mjs                                                    # write to the tree
 node scripts/generate-marketplace.mjs                                       # rebuild marketplace.json
 node scripts/gate-pr.mjs [--max 10] [--dry-run]                             # pull requests for gated plugins

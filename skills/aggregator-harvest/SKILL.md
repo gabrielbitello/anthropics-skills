@@ -27,8 +27,9 @@ Run everything from the root of the aggregator clone: the directory that holds `
 When the user asks what else exists or names something to add:
 
 - Read `references/finding-sources.md`: where to look, how to vet a candidate, and the exact shape of a source entry.
+- Rank before reading: `node scripts/triage.mjs repos owner/a owner/b ...` says what a lead is about from its names and descriptions, and `node scripts/triage.mjs registries` sweeps the indexes that are not GitHub. Open by hand only what scores; `node scripts/triage.mjs source owner/repo --min 2 --list` gives the `include` list.
 - Add a candidate to `sources.json` with `discovered: true`. A source you found is untrusted until the user says otherwise, so everything it produces goes through a pull request.
-- Try one source at a time: `node scripts/harvest.mjs --dry-run --only owner/repo`, show what it would bring, and let the user pick with an `include` list or a `maxPlugins` cap.
+- Try one source at a time: `node scripts/harvest.mjs --dry-run --only owner/repo`, show what it would bring, and let the user pick with an `include` list or a `maxPlugins` cap. A skill with a fenced code block waits as a pull request, so say how many that would be: `node scripts/triage.mjs staged` counts them after the dry run.
 
 ## What keeps the marketplace clean
 
