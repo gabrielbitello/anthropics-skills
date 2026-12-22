@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "flstudio-mcp": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "flmcp-studio==2.0.0",
+        "flmcp-studio"
+      ]
+    }
+  }
+}
