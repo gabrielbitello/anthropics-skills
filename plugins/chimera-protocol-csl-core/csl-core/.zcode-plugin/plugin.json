@@ -1,0 +1,11 @@
+{
+  "name": "csl-core",
+  "version": "0.1.0",
+  "description": "Policy engine for agents whose constraints are checked by the Z3 solver.",
+  "author": {
+    "name": "Chimera-Protocol",
+    "url": "https://github.com/Chimera-Protocol"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/Chimera-Protocol/csl-core/tree/0f8d27c97295d6a8b4482a32dd390211b365e701"
+}

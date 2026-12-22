@@ -1,0 +1,62 @@
+{
+  "id": "chimera-protocol-csl-core/csl-core",
+  "sourceId": "chimera-protocol-csl-core",
+  "name": "csl-core",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Policy engine for agents whose constraints are checked by the Z3 solver.",
+  "source": {
+    "repo": "Chimera-Protocol/csl-core",
+    "commit": "0f8d27c97295d6a8b4482a32dd390211b365e701",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/Chimera-Protocol/csl-core/tree/0f8d27c97295d6a8b4482a32dd390211b365e701",
+  "author": {
+    "name": "Chimera-Protocol",
+    "url": "https://github.com/Chimera-Protocol"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 12,
+        "langs": [
+          "bash",
+          "python",
+          "js"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "csl-core",
+        "command": "uvx"
+      }
+    ]
+  },
+  "rawHash": "69e07e7ca01743082e0d6024001fefa2080200f7673e4b43ea48a72ad5776732",
+  "omittedFiles": 0,
+  "outputHash": "d31f73d91a6759cbb9a1bb847d6e9c71816cf0af9ebd900311dda65e6f344da9",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:52:14.312Z"
+}
