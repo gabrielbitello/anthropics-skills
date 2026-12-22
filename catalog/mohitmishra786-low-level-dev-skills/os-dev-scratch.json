@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/os-dev-scratch",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "os-dev-scratch",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "OS development from scratch skill for bootloader through context switching. Use when building a minimal x86-64 OS, setting up GDT/IDT/page tables, writing keyboard/serial drivers, or using QEMU for ke",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel/os-dev-scratch",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel/os-dev-scratch",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/os-dev-scratch/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ec2939f68f049b6d92a8b8443a943dbd27f34451b1ee309b719316208570f26d",
+  "omittedFiles": 0,
+  "outputHash": "74bac8a8c7e119f6ca470cb9b689fef9d3188ffb9fc737b2e260537dfe31198f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:11.091Z"
+}
