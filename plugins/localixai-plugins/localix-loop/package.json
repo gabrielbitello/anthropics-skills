@@ -1,0 +1,21 @@
+{
+  "name": "localix-loop",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "An agent loop for Claude Code where \"done\" means proven: a hook runs your checks after every change, keeps only what improves the score, and rolls back the rest.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:mod": "claude plugin test .",
+    "validate": "claude plugin validate .",
+    "typecheck": "scripts/typecheck.sh",
+    "check": "npm test && npm run test:mod && npm run validate",
+    "sim": "node bench/sim/run.mjs"
+  },
+  "homepage": "https://localix.ai/plugins/localix-loop",
+  "repository": "github:localixai/plugins"
+}
