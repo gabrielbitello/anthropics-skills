@@ -1,0 +1,90 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/assembly-riscv",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "assembly-riscv",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "RISC-V assembly skill for RV32/RV64 programming. Use when working with the RISC-V ISA, calling conventions (psABI), inline assembly with GCC/Clang, understanding extension naming (IMAFD), compressed i",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/low-level-programming/assembly-riscv",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/assembly-riscv",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/assembly-riscv/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/assembly-riscv/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 141,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 187,
+            "detail": "gcc"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "1f2d01edb9b1ebdc9679cfd5ab13bceca9922639ea7e728fe71d6bf56907e108",
+  "omittedFiles": 0,
+  "outputHash": "d26cb5e07e0150447a62bc3cdce9cad5d825d46e4ba74c1a9cfd85babef66b5d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:51.952Z"
+}
