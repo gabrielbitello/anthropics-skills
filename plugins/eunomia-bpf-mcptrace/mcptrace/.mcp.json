@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mcptrace": {
+      "command": "bpftrace-mcp-server",
+      "args": []
+    }
+  }
+}

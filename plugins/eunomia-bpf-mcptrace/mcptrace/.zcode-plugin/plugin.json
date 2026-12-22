@@ -1,0 +1,11 @@
+{
+  "name": "mcptrace",
+  "version": "0.1.0",
+  "description": "Gives an agent kernel tracing through bpftrace, with a time limit on every program.",
+  "author": {
+    "name": "eunomia-bpf",
+    "url": "https://github.com/eunomia-bpf"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/eunomia-bpf/MCPtrace/tree/5f9ad36e77568bd83d6a6245ba3a8da453ed9d52"
+}
