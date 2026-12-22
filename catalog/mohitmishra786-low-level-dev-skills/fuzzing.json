@@ -1,0 +1,116 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/fuzzing",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "fuzzing",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Fuzzing skill for automated input-driven bug finding in C/C++. Use when setting up libFuzzer or AFL++ fuzz targets, defining fuzz entry points around parsing or I/O boundaries, integrating fuzzing int",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/runtimes/fuzzing",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/fuzzing",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/fuzzing/SKILL.md",
+        "blocks": 16,
+        "langs": [
+          "c",
+          "bash",
+          "python",
+          "dockerfile"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/fuzzing/references/targets.md",
+        "blocks": 13,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/fuzzing/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 56,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 57,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 61,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 180,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 244,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/fuzzing/references/targets.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 273,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 278,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 294,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "52b43ab5ac82857a43f36cca8501c51cbf1fbe8b80dd3970a0c80e21afddebe3",
+  "omittedFiles": 0,
+  "outputHash": "521bc81348c2e0ab08b4299749df42d1054067212b6a02938f6c5c7b099669b4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:07.832Z"
+}
