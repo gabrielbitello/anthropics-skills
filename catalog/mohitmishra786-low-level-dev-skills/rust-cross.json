@@ -1,0 +1,91 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-cross",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-cross",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Rust cross-compilation skill. Use when building Rust binaries for a different target architecture or OS, using cross or cargo-zigbuild for hermetic cross-compilation, configuring .cargo/config.toml fo",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-cross",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-cross",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-cross/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-cross/references/cross-targets.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-cross/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 39,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 67,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 88,
+            "detail": "zig cc"
+          },
+          {
+            "id": "build-native",
+            "line": 90,
+            "detail": "zig cc"
+          },
+          {
+            "id": "build-native",
+            "line": 94,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a5a8f2bfbbf730c858e7bd32d45b7d9aac1d5179081f0e914ea2c27f052f1a0a",
+  "omittedFiles": 0,
+  "outputHash": "f4803878b8b2bf688f43fee9885c797d912ef9f0bc0de411f001d5f9cfd4d765",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:49.710Z"
+}
