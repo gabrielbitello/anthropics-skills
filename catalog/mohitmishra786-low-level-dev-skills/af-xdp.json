@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/af-xdp",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "af-xdp",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "AF_XDP skill for high-performance XDP sockets. Use when creating AF_XDP sockets, configuring UMEM and XSK rings, XDP_REDIRECT programs, copy vs zero-copy mode, or comparing with DPDK. Activates on que",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/async-io/af-xdp",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/async-io/af-xdp",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/af-xdp/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ad9e541589e5fd1d96430246fb5b4993d8841930e532b57ebe221e6f3a26a513",
+  "omittedFiles": 0,
+  "outputHash": "8ec843d7832e4ecebdc7545c3cc9e887646edc98aecc0c57c84c615914b2170e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:18.525Z"
+}
