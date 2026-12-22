@@ -1,0 +1,74 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/include-what-you-use",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "include-what-you-use",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Include What You Use (IWYU) skill for optimizing C/C++ header includes. Use when reducing compilation cascades, interpreting IWYU reports, applying mapping files, deciding between forward declarations",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/build-systems/include-what-you-use",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/include-what-you-use",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/include-what-you-use/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "cpp",
+          "python"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/include-what-you-use/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 56,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 168,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 170,
+            "detail": "gcc"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "707102efc4999570178ccaabe50489ccbaeba54c95a23b987dd8d40b0c73032c",
+  "omittedFiles": 0,
+  "outputHash": "03d8766ae5fa9ea44f749bd3ba13b1dd74c78a99c0eaddd024b438302c7ddeb4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:59.216Z"
+}
