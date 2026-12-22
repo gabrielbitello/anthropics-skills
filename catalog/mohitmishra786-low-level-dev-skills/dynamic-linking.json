@@ -1,0 +1,135 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/dynamic-linking",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "dynamic-linking",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Dynamic linking skill for Linux/ELF shared libraries. Use when debugging library loading failures, configuring RPATH vs RUNPATH, understanding soname versioning, using dlopen/dlsym for plugin systems,",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/binaries/dynamic-linking",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/binaries/dynamic-linking",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/dynamic-linking/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/dynamic-linking/references/ld-rpath-soname.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 4,
+            "detail": "dlopen"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/dynamic-linking/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 77,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 81,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 148,
+            "detail": "gcc"
+          }
+        ],
+        "total": 10
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/dynamic-linking/references/ld-rpath-soname.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 91,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 94,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 106,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 118,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 148,
+            "detail": "gcc"
+          }
+        ],
+        "total": 6
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "25452427260c9f5d2035b1ad59cbd16fb8e25c12b69df86232201a97dd76a947",
+  "omittedFiles": 0,
+  "outputHash": "adbcd3fde459baad9a171380fe1034abdb9f5924a3f3245151b272464793175e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:14.722Z"
+}
