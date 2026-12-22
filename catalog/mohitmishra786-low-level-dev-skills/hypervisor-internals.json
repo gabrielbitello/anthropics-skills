@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/hypervisor-internals",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "hypervisor-internals",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Hardware virtualization internals skill for Intel VT-x and AMD-V. Use when studying VMCS/VMCB, EPT/NPT page tables, VMEXIT handling, APIC virtualization, or building minimal hypervisors. Activates on ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/virtualization/hypervisor-internals",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/virtualization/hypervisor-internals",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/hypervisor-internals/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "3480c3b1919e2867d9efe8dbb508eb0b4365cdcb2e7107b154dbcf14f3a27e61",
+  "omittedFiles": 0,
+  "outputHash": "620b392affc7f9144fbd71d74f01a18f58cd702480ee14a19c9a35ede66cd4e5",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:15.598Z"
+}
