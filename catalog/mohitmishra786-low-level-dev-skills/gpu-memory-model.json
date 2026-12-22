@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/gpu-memory-model",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "gpu-memory-model",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "GPU memory model skill for SIMT execution and memory hierarchy. Use when analyzing warp divergence, memory coalescing, shared memory bank conflicts, cache behavior, atomics, or occupancy tradeoffs. Ac",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/gpu/gpu-memory-model",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/gpu-memory-model",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/gpu-memory-model/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bf0b48b99aaa7fc07bcd7cb93eef113d4f701d61a8e2e7ba844e756d81693d21",
+  "omittedFiles": 0,
+  "outputHash": "757d64c1e7a620f383834250aee6c723691babe3ee836d02a6e7395eadce76fc",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:04.959Z"
+}
