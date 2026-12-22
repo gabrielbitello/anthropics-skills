@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/peripherals-from-datasheet",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "peripherals-from-datasheet",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Peripheral driver methodology skill from MCU reference manuals. Use when reading register maps, timing diagrams, and writing drivers from vendor documentation. Activates on queries about reference man",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/baremetal/peripherals-from-datasheet",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/peripherals-from-datasheet",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/peripherals-from-datasheet/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "985c061ee0cd73038fd48b370ad9cd3e86c0e10a21d0a7def443bea6dad2893b",
+  "omittedFiles": 0,
+  "outputHash": "04f204a5e91ae8166f53b45bb924ecc1eb924cf664de856c6b12f772d531f0c2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:47.974Z"
+}
