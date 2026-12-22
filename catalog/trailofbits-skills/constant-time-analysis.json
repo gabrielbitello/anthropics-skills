@@ -1,0 +1,540 @@
+{
+  "id": "trailofbits-skills/constant-time-analysis",
+  "sourceId": "trailofbits-skills",
+  "name": "constant-time-analysis",
+  "version": "0.2.6",
+  "upstreamVersion": "0.2.6",
+  "category": "developer-tools",
+  "description": "Detect compiler-induced timing side-channels in cryptographic code",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/constant-time-analysis",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/constant-time-analysis",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/__init__.py"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/analyzer.py"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/script_analyzers.py"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/__init__.py"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_analyzer.py"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/bn_excerpt.js"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/cross_probe.c"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/decompose_constant_time.c"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/decompose_vulnerable.c"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/decompose_vulnerable.go"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/decompose_vulnerable.rs"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/vulnerable.cs"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/vulnerable.java"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/vulnerable.kt"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/vulnerable.php"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/vulnerable.py"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/vulnerable.rb"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/vulnerable.swift"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/test_samples/vulnerable.ts"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/TriageCsharp.cs"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/TriageJava.java"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/TriageKotlin.kt"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_c.c"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_cpp.cpp"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_go.go"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_js.js"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_php.php"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_python.py"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_ruby.rb"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_rust.rs"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_swift.swift"
+      },
+      {
+        "kind": "script",
+        "path": "ct_analyzer/tests/triage_samples/triage_ts.ts"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constant-time-analysis/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constant-time-analysis/references/compiled.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constant-time-analysis/references/javascript.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constant-time-analysis/references/kotlin.md",
+        "blocks": 16,
+        "langs": [
+          "bash",
+          "kotlin"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constant-time-analysis/references/php.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "php"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constant-time-analysis/references/python.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constant-time-analysis/references/ruby.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "ruby"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constant-time-analysis/references/swift.md",
+        "blocks": 15,
+        "langs": [
+          "bash",
+          "swift"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/constant-time-analysis/references/vm-compiled.md",
+        "blocks": 20,
+        "langs": [
+          "bash",
+          "java",
+          "csharp"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 19,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 58,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 242,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "ct_analyzer/analyzer.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 11,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 19,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 23,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 122,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 546,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "ct_analyzer/script_analyzers.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 2268,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 2593,
+            "detail": "javac"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "ct_analyzer/tests/test_analyzer.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 158,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 180,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 200,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 219,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 237,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "ct_analyzer/tests/test_samples/cross_probe.c",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 6,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "ct_analyzer/tests/triage_samples/expectations.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 220,
+            "detail": "rustc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/constant-time-analysis/README.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 19,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 21,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 22,
+            "detail": "swiftc"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/constant-time-analysis/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 59,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 65,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 71,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 72,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 73,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/constant-time-analysis/references/compiled.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 8,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 39,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 40,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 42,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 117,
+            "detail": "rustc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/constant-time-analysis/references/swift.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 13,
+            "detail": "swiftc"
+          },
+          {
+            "id": "build-native",
+            "line": 235,
+            "detail": "swiftc"
+          },
+          {
+            "id": "build-native",
+            "line": 244,
+            "detail": "swiftc"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/constant-time-analysis/references/vm-compiled.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 13,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 227,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 256,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 262,
+            "detail": "javac"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2ca43abb06921a031b587b7f40e076b487fac54c565de6f80bd8adfcbe1e67fd",
+  "omittedFiles": 0,
+  "outputHash": "e3c6eb5e3285340b2c6f8bafe415718c89b4969bf6060ea22e5d6586eebe626c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/constant-time-analysis/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/constant-time-analysis/SKILL.md",
+      "detail": "effort"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-22T06:51:53.089Z"
+}
