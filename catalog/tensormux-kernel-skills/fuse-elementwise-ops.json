@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/fuse-elementwise-ops",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "fuse-elementwise-ops",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/patterns/fuse-elementwise-ops",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/patterns/fuse-elementwise-ops",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "741badb3a3975517e47a34b6aeb7b5fd5ba2df8b09a9db9f7f09e849c481f21a",
+  "omittedFiles": 0,
+  "outputHash": "0bb39f158efb44f813b07961a74002b8f95a18be883ee3d2d8ef0c2606de941b",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:27.044Z"
+}
