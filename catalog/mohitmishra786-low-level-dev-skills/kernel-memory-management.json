@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/kernel-memory-management",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "kernel-memory-management",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Kernel memory management skill for Linux mm subsystem. Use when using kmalloc, vmalloc, page allocator, SLUB, or debugging OOM and memory zones. Activates on queries about buddy allocator, kmalloc siz",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel-dev/kernel-memory-management",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/kernel-memory-management",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/kernel-memory-management/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "054b3c3db84380d16b581754306cb3901343cd93c399f4c05b44bbd0c5292a93",
+  "omittedFiles": 0,
+  "outputHash": "a20ed61d87b6ff782ee8c537149d5ed5611dc6c609e3dda809157e93d9285a88",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:54.811Z"
+}
