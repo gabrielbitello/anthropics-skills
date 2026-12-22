@@ -1,0 +1,83 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/resource-optimization-lowend",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "resource-optimization-lowend",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Resource optimization skill for constrained embedded targets. Use when reducing flash/RAM usage, analyzing stack depth, reading linker map files, or tuning size vs speed on MCUs. Activates on queries ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/qemu/resource-optimization-lowend",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/qemu/resource-optimization-lowend",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/resource-optimization-lowend/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "makefile"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/resource-optimization-lowend/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 42,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 59,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 91,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 109,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 116,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a720191404fa2103060590de79b788da3a4676bf6fc5429f7fc1d4104363e1b7",
+  "omittedFiles": 0,
+  "outputHash": "f2e3a98895f0acfca924607d5fe46c05cab64aee02aad856b2e11829428d655f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:14.068Z"
+}
