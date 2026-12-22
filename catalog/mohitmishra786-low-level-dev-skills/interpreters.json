@@ -1,0 +1,86 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/interpreters",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "interpreters",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Bytecode interpreter and JIT compiler skill for implementing language runtimes in C/C++. Use when designing bytecode dispatch loops (switch, computed goto, threaded code), implementing stack-based or ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/low-level-programming/interpreters",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/interpreters",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/interpreters/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/interpreters/references/benchmarks.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/interpreters/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 52,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 82,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 209,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 211,
+            "detail": "gcc"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "9032b94f20272286df175da9789abcceba83ff6b69ca977852fd18984bcd93a8",
+  "omittedFiles": 0,
+  "outputHash": "f124f024d6696b8c0b2770d3a8674e9223751cb6cdde46a8528c29bb2da54811",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:52.870Z"
+}
