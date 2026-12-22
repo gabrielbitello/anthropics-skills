@@ -1,0 +1,790 @@
+{
+  "id": "xberg-io-tree-sitter-language-pack/tree-sitter-language-pack",
+  "sourceId": "xberg-io-tree-sitter-language-pack",
+  "name": "tree-sitter-language-pack",
+  "version": "2.2.0",
+  "upstreamVersion": "2.2.0",
+  "category": "developer-tools",
+  "description": "Parse and extract code intelligence from 426 programming languages with tree-sitter — structure, imports, symbols, and syntax-aware chunking.",
+  "source": {
+    "repo": "xberg-io/tree-sitter-language-pack",
+    "commit": "9079160c36844ec918065d80be7563709f369e3d",
+    "path": "plugin",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/xberg-io/tree-sitter-language-pack/tree/9079160c36844ec918065d80be7563709f369e3d/plugin",
+  "author": {
+    "name": "xberg-io",
+    "url": "https://github.com/xberg-io"
+  },
+  "components": {
+    "skills": 49,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "script",
+        "path": ".ai-rulez/hermes/index.py"
+      },
+      {
+        "kind": "script",
+        "path": ".ai-rulez/opencode/index.js"
+      },
+      {
+        "kind": "script",
+        "path": ".ai-rulez/scripts/mcp-launch.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": ".ai-rulez/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".ai-rulez/skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".ai-rulez/skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".ai-rulez/skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".ai-rulez/skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".ai-rulez/skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".ai-rulez/skills/tree-sitter-language-pack/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "mcp",
+        "path": ".claude-plugin/plugin.json"
+      },
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": ".cursor-plugin/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".cursor-plugin/skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".cursor-plugin/skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".cursor-plugin/skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".cursor-plugin/skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".cursor-plugin/skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".cursor-plugin/skills/tree-sitter-language-pack/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/__init__.py"
+      },
+      {
+        "kind": "script",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/hermes.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": ".hermes/plugins/tree-sitter-language-pack/__init__.py"
+      },
+      {
+        "kind": "script",
+        "path": ".hermes/plugins/tree-sitter-language-pack/hermes.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": ".opencode/ai-rulez-content.js"
+      },
+      {
+        "kind": "script",
+        "path": ".opencode/plugins/tree-sitter-language-pack.js"
+      },
+      {
+        "kind": "inline-code",
+        "path": ".opencode/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".opencode/skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".opencode/skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".opencode/skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".opencode/skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".opencode/skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".opencode/skills/tree-sitter-language-pack/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".pi/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".pi/skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".pi/skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".pi/skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".pi/skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".pi/skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": ".pi/skills/tree-sitter-language-pack/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 7,
+        "langs": [
+          "sh",
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "scripts/mcp-launch.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tree-sitter-language-pack/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".ai-rulez/opencode/index.js",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 41,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": ".ai-rulez/scripts/mcp-launch.sh",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 194,
+            "detail": "cargo install"
+          },
+          {
+            "id": "exec-bit",
+            "line": 180,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": ".ai-rulez/skills/tree-sitter-language-pack/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 84,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": ".cursor-plugin/skills/tree-sitter-language-pack/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 85,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": ".hermes/package/src/tree_sitter_language_pack_hermes_plugin/skills/tree-sitter-language-pack/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 85,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": ".hermes/plugins/tree-sitter-language-pack/skills/tree-sitter-language-pack/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 85,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": ".opencode/plugins/tree-sitter-language-pack.js",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 46,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": ".opencode/skills/tree-sitter-language-pack/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 85,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": ".pi/skills/tree-sitter-language-pack/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 85,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 51,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "scripts/mcp-launch.sh",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 194,
+            "detail": "cargo install"
+          },
+          {
+            "id": "exec-bit",
+            "line": 180,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/tree-sitter-language-pack/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 85,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "0eecc8e49288baf1b1ea4da15bcbeb259278a96d981653bd5ce2ece5c402460c",
+  "omittedFiles": 0,
+  "outputHash": "fb508550b2e18d6aa9f12ad41e65533eaa853225a3a45fc7edb240960a0a04bd",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+      "detail": "type"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+      "detail": "title"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-chunking-for-llms/SKILL.md",
+      "detail": "x-ai-rulez"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+      "detail": "type"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+      "detail": "title"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-detecting-languages/SKILL.md",
+      "detail": "x-ai-rulez"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+      "detail": "type"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+      "detail": "title"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-extracting-code-structure/SKILL.md",
+      "detail": "x-ai-rulez"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+      "detail": "type"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+      "detail": "title"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-managing-parsers/SKILL.md",
+      "detail": "x-ai-rulez"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+      "detail": "type"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+      "detail": "title"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-parsing-source/SKILL.md",
+      "detail": "x-ai-rulez"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+      "detail": "type"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+      "detail": "title"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack-using-the-mcp-server/SKILL.md",
+      "detail": "x-ai-rulez"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack/SKILL.md",
+      "detail": "type"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": ".ai-rulez/skills/tree-sitter-language-pack/SKILL.md",
+      "detail": "title"
+    }
+  ],
+  "compatWarningsTotal": 21,
+  "harvestedAt": "2026-12-22T06:51:43.101Z"
+}
