@@ -1,0 +1,90 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/llvm",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "llvm",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "LLVM IR and pass pipeline skill. Use when working directly with LLVM Intermediate Representation (IR), running opt passes, generating IR with llc, inspecting or writing LLVM IR for custom passes, or u",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compilers/llvm",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/llvm",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/llvm/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/llvm/references/ir-reference.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/llvm/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 26,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 29,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 105,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 108,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 135,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "9c43f7e293da1e6f1faf1807ebe0f231f3d3623792c377f608ae42e6564e874f",
+  "omittedFiles": 0,
+  "outputHash": "83ff01246871d20281d61917923eac3ac0cea7b7dbd524cfbc1454963c06a37f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:57.276Z"
+}
