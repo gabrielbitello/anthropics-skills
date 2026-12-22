@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/write-kernel-test-plan",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-kernel-test-plan",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/patterns/write-kernel-test-plan",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/patterns/write-kernel-test-plan",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4606adc5496b6ca86549fc15c8a3415e6ac25fb81bd7e18bf32f4fe92ee4ce0e",
+  "omittedFiles": 0,
+  "outputHash": "0cd3c68c32758404f8a39b255f5b3d9ec743bda0582f3404b706a3fc100dcacd",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:27.495Z"
+}
