@@ -1,0 +1,62 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/linux-kernel-modules",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "linux-kernel-modules",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Linux kernel module skill for writing and debugging loadable kernel modules. Use when writing LKMs with Kbuild, adding module parameters, creating /proc and sysfs entries, implementing character devic",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/low-level-programming/linux-kernel-modules",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/linux-kernel-modules",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/linux-kernel-modules/SKILL.md",
+        "blocks": 18,
+        "langs": [
+          "c",
+          "makefile",
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/linux-kernel-modules/references/kbuild-basics.md",
+        "blocks": 5,
+        "langs": [
+          "makefile",
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "eca79147c8d71f4ce7a80733684902b2526c3cc3ae8e9154a9049188a4575525",
+  "omittedFiles": 0,
+  "outputHash": "f6fbeebeb258a9f506ffcf98c670a786ff4d6b07cb888c36767d1082f98bdb15",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:53.090Z"
+}
