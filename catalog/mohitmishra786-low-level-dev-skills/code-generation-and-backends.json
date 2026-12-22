@@ -1,0 +1,72 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/code-generation-and-backends",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "code-generation-and-backends",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Code generation and backends skill for LLVM targets. Use when explaining instruction selection, DAG legalization, target lowering, or adding backend support overview. Activates on queries about LLVM b",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compiler-internals/code-generation-and-backends",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/code-generation-and-backends",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/code-generation-and-backends/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/code-generation-and-backends/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 38,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 59,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 87,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "510fa3504a0325c2f8f9dca7aa738f011714d5474b0f792e2a6e70fa23ef39e2",
+  "omittedFiles": 0,
+  "outputHash": "d362da572256981e09cc8af23685987e4585242644e747e75ce16a74338ef6a2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:05.678Z"
+}
