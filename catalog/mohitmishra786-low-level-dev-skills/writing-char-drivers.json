@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/writing-char-drivers",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "writing-char-drivers",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Character driver skill for Linux kernel char devices. Use when implementing file_operations, cdev, copy_to_user, ioctl, or mmap for userspace interfaces. Activates on queries about char device, cdev, ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel-dev/writing-char-drivers",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/writing-char-drivers",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/writing-char-drivers/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "de23d47f16c3cd8023082c1facf173e0202af399f15d7eb81588eb5f9b9d6082",
+  "omittedFiles": 0,
+  "outputHash": "8b6a9332fb68ac491eb6525581b1c9fb5d3fcb92a3edcd59395826748aae71ab",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:55.905Z"
+}
