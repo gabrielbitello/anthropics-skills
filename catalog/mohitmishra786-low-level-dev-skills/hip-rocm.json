@@ -1,0 +1,63 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/hip-rocm",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "hip-rocm",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "HIP and ROCm skill for AMD GPU programming. Use when writing HIP kernels with hipcc, porting CUDA code via HIPIFY, profiling with rocprof, debugging with rocgdb, or optimizing for MI300X. Activates on",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/gpu/hip-rocm",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/hip-rocm",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/hip-rocm/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "bash",
+          "cpp"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/hip-rocm/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 236,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "52e484ef222fd9f4104c2e5783252c03e873e18bf70990123d878f0addc8ba09",
+  "omittedFiles": 0,
+  "outputHash": "ae37c1106dc0512c77f2683c44abe65c32ad685c0cfad690ba33afaca7ad5c34",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:05.197Z"
+}
