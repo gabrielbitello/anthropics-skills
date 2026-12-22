@@ -1,0 +1,394 @@
+{
+  "id": "sneg55-agent-starter/agent-starter",
+  "sourceId": "sneg55-agent-starter",
+  "name": "agent-starter",
+  "version": "0.5.1",
+  "upstreamVersion": "0.5.1",
+  "category": "template",
+  "description": "Skills, hooks, templates, and engineering guides for bootstrapping AI-agent-friendly projects, with a per-project self-improvement loop. Bundles the /new-project and /adopt-project scaffolding skills ",
+  "source": {
+    "repo": "sneg55/agent-starter",
+    "commit": "b91e5bac52a38fd4b71acf3dfff34de2c3ba694c",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/sneg55/agent-starter/tree/b91e5bac52a38fd4b71acf3dfff34de2c3ba694c",
+  "author": {
+    "name": "sneg55",
+    "url": "https://github.com/sneg55"
+  },
+  "components": {
+    "skills": 11,
+    "commands": 0,
+    "agents": 2,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "hooks/README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "hooks/block-dangerous-commands.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/check-codebase-health.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/check-em-dash.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/check-file-size.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/check-new-comments.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/check-silent-errors.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/comment_syntax.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/harness-ledger-stats.sh"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/lib/hook-input.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/lib/log-event.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/lib/redact.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/lint-on-edit.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/post-edit.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/require-read-before-edit.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/rm-scope-guard.py"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/suggest-claude-md-update.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/suggest-loop-improvements.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/track-reads.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/worktree-exit-offer.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/worktree-session-prompt.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/adopt-project/scripts/harness_audit.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/dep-vuln-update/scripts/scan.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/new-project/SKILL.md",
+        "blocks": 14,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/test-audit/scripts/find-test-only-exports.py"
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/README.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 32,
+            "detail": "chmod +x"
+          },
+          {
+            "id": "exec-bit",
+            "line": 183,
+            "detail": "chmod -r 777"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/block-dangerous-commands.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 11,
+            "detail": "chmod -r 777"
+          },
+          {
+            "id": "exec-bit",
+            "line": 15,
+            "detail": "chmod +x"
+          },
+          {
+            "id": "exec-bit",
+            "line": 61,
+            "detail": "chmod[[:space:]]+-r[[:space:]]+777"
+          },
+          {
+            "id": "exec-bit",
+            "line": 63,
+            "detail": "chmod -r 777"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/check-silent-errors.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 15,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "hooks/require-read-before-edit.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 20,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b79ca4dca9b078c78e4df0ea1f62082eee283b5f3906eb9cc840bcb0579da526",
+  "omittedFiles": 0,
+  "outputHash": "af86d740d942adb2f1fb3e3b97ce9ae8791579eada1de071128c222bb3296cd2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "agents/code-reviewer.md",
+      "count": 1
+    },
+    {
+      "rule": "hook-on-failure-block",
+      "file": "hooks/hooks.json",
+      "count": 2
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/adopt-project/SKILL.md",
+      "count": 14
+    },
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/adopt-project/SKILL.md",
+      "count": 7
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/dream/SKILL.md",
+      "count": 1
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/new-project/SKILL.md",
+      "count": 11
+    },
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/new-project/SKILL.md",
+      "count": 15
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/reflect/SKILL.md",
+      "count": 2
+    },
+    {
+      "rule": "instruction-file",
+      "file": "skills/remember/SKILL.md",
+      "count": 7
+    },
+    {
+      "rule": "user-component-dirs",
+      "file": "skills/test-audit/SKILL.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "agents/code-reviewer.md",
+      "line": 19,
+      "detail": ".claude/rules"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-reviewer.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/test-auditor.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 68,
+      "detail": ".claude/rules"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 69,
+      "detail": ".claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 71,
+      "detail": "~/.claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 110,
+      "detail": "~/.claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 144,
+      "detail": ".claude/rules"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 147,
+      "detail": ".claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 153,
+      "detail": ".claude/settings.json"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 200,
+      "detail": ".claude/rules"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 206,
+      "detail": ".claude/rules"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 263,
+      "detail": ".claude/settings.json"
+    },
+    {
+      "detector": "claude-local-instructions",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 68,
+      "detail": "CLAUDE.local.md"
+    },
+    {
+      "detector": "claude-local-instructions",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 141,
+      "detail": "CLAUDE.local.md"
+    },
+    {
+      "detector": "claude-local-instructions",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 268,
+      "detail": "CLAUDE.local.md"
+    },
+    {
+      "detector": "claude-slash-command",
+      "file": "skills/adopt-project/SKILL.md",
+      "line": 271,
+      "detail": "/doctor"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/dep-vuln-update/SKILL.md",
+      "line": 14,
+      "detail": "~/.claude/hooks"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/dep-vuln-update/SKILL.md",
+      "line": 14,
+      "detail": ".claude/worktrees"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/dep-vuln-update/SKILL.md",
+      "line": 50,
+      "detail": "~/.claude/state"
+    }
+  ],
+  "compatWarningsTotal": 73,
+  "harvestedAt": "2026-12-22T06:50:26.565Z"
+}
