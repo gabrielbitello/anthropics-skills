@@ -1,0 +1,73 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/apple-silicon",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "apple-silicon",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Apple Silicon skill for M-series development and profiling. Use when leveraging unified memory, Metal Performance Shaders, Instruments profiling, sysctl hardware queries, Rosetta 2 behavior, or 16KB p",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/platform/apple-silicon",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/platform/apple-silicon",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/apple-silicon/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/apple-silicon/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 94,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 189,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 213,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "eeed76aa0db429377e055064c05aac8da81fe83745ef83c7451215a479e6b0af",
+  "omittedFiles": 0,
+  "outputHash": "b6e34ddffbb219f16790daf40892ae5221623c18a00bb1d0bef569760bacb16d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:16.651Z"
+}
