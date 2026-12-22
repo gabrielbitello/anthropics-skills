@@ -1,0 +1,73 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cuda-debugging",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cuda-debugging",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "CUDA debugging skill for GPU program correctness. Use when debugging with cuda-gdb, running NVIDIA Compute Sanitizer memcheck/racecheck, analyzing GPU core dumps, or interpreting CUDA error codes 700/",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/gpu/cuda-debugging",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/cuda-debugging",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cuda-debugging/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cuda-debugging/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 183,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "3a0459b62a466b2af63a5ea6e823d33f30f0ff9e45539204254a299ec3bf2ec4",
+  "omittedFiles": 0,
+  "outputHash": "d735cd08ffc89fbfdfd925723a507d3b1a1dd2bea31fbcdf35f9ae0cd6776e9f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:04.230Z"
+}
