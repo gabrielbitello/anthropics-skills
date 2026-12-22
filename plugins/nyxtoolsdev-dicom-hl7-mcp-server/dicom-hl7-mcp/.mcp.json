@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dicom-hl7-mcp": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "dicom-hl7-mcp==0.2.0",
+        "dicom-hl7-mcp"
+      ]
+    }
+  }
+}

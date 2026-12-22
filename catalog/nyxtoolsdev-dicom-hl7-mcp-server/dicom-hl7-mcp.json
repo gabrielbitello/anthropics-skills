@@ -1,0 +1,60 @@
+{
+  "id": "nyxtoolsdev-dicom-hl7-mcp-server/dicom-hl7-mcp",
+  "sourceId": "nyxtoolsdev-dicom-hl7-mcp-server",
+  "name": "dicom-hl7-mcp",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Bridges DICOM, HL7 v2 and FHIR: reference lookups, PACS queries, PHI redaction.",
+  "source": {
+    "repo": "NyxToolsDev/dicom-hl7-mcp-server",
+    "commit": "70917286f9bf34fda975272074b9495edfffc70b",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/NyxToolsDev/dicom-hl7-mcp-server/tree/70917286f9bf34fda975272074b9495edfffc70b",
+  "author": {
+    "name": "NyxToolsDev",
+    "url": "https://github.com/NyxToolsDev"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "dicom-hl7-mcp",
+        "command": "uvx"
+      }
+    ]
+  },
+  "rawHash": "579909a4d7e3a8ed7d780b09d81c6312e0bd397d24bc5c4f1009e35336f0fac5",
+  "omittedFiles": 0,
+  "outputHash": "c00fa5d38bfe60a3d3220ef5a00f4ddae9ec10a31fe393069028e88567a682ff",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:52:16.763Z"
+}
