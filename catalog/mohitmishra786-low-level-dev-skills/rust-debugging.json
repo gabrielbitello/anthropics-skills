@@ -1,0 +1,119 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-debugging",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-debugging",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Rust debugging skill for systems programming. Use when debugging Rust binaries with GDB or LLDB, enabling Rust pretty-printers, interpreting panics and backtraces, debugging async/await with tokio-con",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-debugging",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-debugging",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-debugging/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-debugging/references/rust-gdb-pretty-printers.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-debugging/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 126,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 228,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-debugging/references/rust-gdb-pretty-printers.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 25,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 26,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 120,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 178,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 205,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 6
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "8799f82932c4481c26a973c6005dca2e57596f0e55f9d4f2df1dd450228c1749",
+  "omittedFiles": 0,
+  "outputHash": "cce307e60ea7e73e6bc03802538b7c92986b37c2f1311de52640bc51d13255d9",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:49.953Z"
+}
