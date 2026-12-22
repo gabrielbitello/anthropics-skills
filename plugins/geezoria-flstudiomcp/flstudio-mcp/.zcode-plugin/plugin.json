@@ -1,0 +1,11 @@
+{
+  "name": "flstudio-mcp",
+  "version": "0.1.0",
+  "description": "Controls FL Studio from an agent: transport, mixer, piano roll, with checkpoints to roll back to.",
+  "author": {
+    "name": "geezoria",
+    "url": "https://github.com/geezoria"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/geezoria/FLStudioMCP/tree/fba36640415466368a8ae928b4eb1995ea950a5e"
+}
