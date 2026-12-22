@@ -1,0 +1,95 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/assembly-x86",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "assembly-x86",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "x86-64 assembly skill for reading, writing, and debugging assembly code. Use when reading GCC/Clang assembly output, writing inline asm in C/C++, understanding the System V AMD64 ABI calling conventio",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/low-level-programming/assembly-x86",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/assembly-x86",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/assembly-x86/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/assembly-x86/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 26,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f3981703359be18b617d4ead17d18204acf87c3a59855e5ad4ee9fe35fc91ff2",
+  "omittedFiles": 0,
+  "outputHash": "56a1c5036fb0464af61f74d2da1acc686616134a6f09bb5276c0e29def677090",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:52.200Z"
+}
