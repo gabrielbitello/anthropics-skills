@@ -1,0 +1,119 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cross-gcc",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cross-gcc",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Cross-compilation with GCC skill for embedded and multi-architecture targets. Use when setting up cross-gcc toolchains, configuring sysroots, building for ARM/AArch64/RISC-V/MIPS from an x86-64 host, ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compilers/cross-gcc",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/cross-gcc",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cross-gcc/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cross-gcc/references/arm-flags.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cross-gcc/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 156,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 160,
+            "detail": "gcc"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cross-gcc/references/arm-flags.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 1,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "gcc"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "e356cd002109c46cc8122537f0f58bd7228bc7d43ec2e175ed27ccaa0a482886",
+  "omittedFiles": 0,
+  "outputHash": "31f34b95b6a45e55d6dbf97eee5a9236c9a563c463b6416ee1dfa6a3ffab6798",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:56.789Z"
+}
