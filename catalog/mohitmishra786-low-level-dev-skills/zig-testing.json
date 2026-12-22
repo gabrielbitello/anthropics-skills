@@ -1,0 +1,94 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/zig-testing",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "zig-testing",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Zig testing skill for writing and running tests. Use when using zig build test, writing comptime tests, using test filters, working with test allocators to detect leaks, or using Zig's built-in fuzz t",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/zig/zig-testing",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-testing",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/zig-testing/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "zig build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zig-testing/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 64,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 67,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 70,
+            "detail": "zig build"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "6f920f9781d44e40f63a6f75f266bed1afbaed245af6e3b42e04472bcd9d7543",
+  "omittedFiles": 0,
+  "outputHash": "e6c252604bbe8f6de20ebc7445fa03ba681757211c7028a98cb4bd1fb323bf0e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:03.800Z"
+}
