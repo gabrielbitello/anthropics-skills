@@ -1,0 +1,131 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/wasm-emscripten",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "wasm-emscripten",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "WebAssembly with Emscripten skill for C/C++ to WASM compilation. Use when compiling C/C++ to WebAssembly with emcc, configuring EXPORTED_FUNCTIONS, understanding the WASM memory model, using Asyncify ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/runtimes/wasm-emscripten",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/wasm-emscripten",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/wasm-emscripten/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "bash",
+          "c",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/wasm-emscripten/references/emscripten-linker-flags.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "emcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/wasm-emscripten/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 31,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 34,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 37,
+            "detail": "emcc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/wasm-emscripten/references/emscripten-linker-flags.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 34,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 47,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 58,
+            "detail": "emcc"
+          },
+          {
+            "id": "build-native",
+            "line": 70,
+            "detail": "emcc"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f3024c4c646b0c3347f031f1b52ba152777c79b43bef0920781b7fb60c3ef22f",
+  "omittedFiles": 0,
+  "outputHash": "ee2d104b04db1baf4b52de433c8f8e4c9baa7c5c3876966c4f48be8be4faef67",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:08.361Z"
+}
