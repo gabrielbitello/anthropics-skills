@@ -1,0 +1,12 @@
+{
+  "name": "context-engineering",
+  "version": "0.1.0",
+  "description": "Comprehensive context engineering and harness engineering skills for production-grade AI agent systems: fundamentals, degradation patterns, compression, optimization, self-managed context (model-contr",
+  "author": {
+    "name": "muratcankoylan",
+    "url": "https://github.com/muratcankoylan"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+  "skills": "."
+}
