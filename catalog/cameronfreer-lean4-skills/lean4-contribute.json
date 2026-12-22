@@ -1,0 +1,60 @@
+{
+  "id": "cameronfreer-lean4-skills/lean4-contribute",
+  "sourceId": "cameronfreer-lean4-skills",
+  "name": "lean4-contribute",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0",
+  "category": "developer-tools",
+  "description": "Draft and submit bug reports, feature requests, and insights as GitHub issues. Commands may share Lean code snippets with GitHub — review every draft before confirming.",
+  "source": {
+    "repo": "cameronfreer/lean4-skills",
+    "commit": "3f913c66251b8712bb58e6ce83a453fa96e3f94f",
+    "path": "plugins/lean4-contribute",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/cameronfreer/lean4-skills/tree/3f913c66251b8712bb58e6ce83a453fa96e3f94f/plugins/lean4-contribute",
+  "author": {
+    "name": "cameronfreer",
+    "url": "https://github.com/cameronfreer"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 3,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "tools/lint_contribute.sh"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "00dee22efc77cafda3595b35b38487975a1dfdabe5c0c62a398180472faf6a85",
+  "omittedFiles": 0,
+  "outputHash": "dd126e2987f82a47c131e615165a4e8b5b3959603759975c57fb946e5cb433d1",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 3
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:35.009Z"
+}
