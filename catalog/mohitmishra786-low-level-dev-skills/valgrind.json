@@ -1,0 +1,90 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/valgrind",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "valgrind",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Valgrind profiler skill for memory error detection and cache profiling. Use when running Memcheck to find heap corruption, use-after-free, memory leaks, or uninitialised reads; or Cachegrind/Callgrind",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/profilers/valgrind",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/valgrind",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/valgrind/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/valgrind/references/valgrind-vs-asan.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/valgrind/references/valgrind-vs-asan.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 18,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 47,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 48,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 50,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 51,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "0c806c61439c12183baca1cb809a2e73f7b6a9e75479ec211e3f2dcfe9c88a2e",
+  "omittedFiles": 0,
+  "outputHash": "c52f0a9f4552321b980d3e2e00380141d78eb82d48fa45225a0e2564730ab539",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:02.138Z"
+}
