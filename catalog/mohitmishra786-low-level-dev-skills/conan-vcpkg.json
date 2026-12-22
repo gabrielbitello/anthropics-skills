@@ -1,0 +1,72 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/conan-vcpkg",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "conan-vcpkg",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "C/C++ package manager skill covering Conan and vcpkg. Use when adding third-party library dependencies to C/C++ projects, managing binary compatibility, integrating with CMake, or choosing between Con",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/build-systems/conan-vcpkg",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/conan-vcpkg",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/conan-vcpkg/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/conan-vcpkg/references/package-manager-patterns.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/conan-vcpkg/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 154,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "052dd91f66155447002061f2740e00944622d898401f634aff493119ab53d0e7",
+  "omittedFiles": 0,
+  "outputHash": "1b081c23153f33860cc576114009379a5b58121dce4e5e0edef09a552383502a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:58.993Z"
+}
