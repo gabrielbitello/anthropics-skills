@@ -1,0 +1,11 @@
+{
+  "name": "mmio-and-bit-manipulation",
+  "version": "0.1.0",
+  "description": "MMIO and register access skill for bare-metal firmware. Use when accessing memory-mapped peripherals with volatile, bit masks, RMW patterns, or endianness concerns. Activates on queries about MMIO, vo",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/mmio-and-bit-manipulation"
+}

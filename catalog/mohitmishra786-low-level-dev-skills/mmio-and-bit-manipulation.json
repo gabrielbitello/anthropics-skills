@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/mmio-and-bit-manipulation",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "mmio-and-bit-manipulation",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "MMIO and register access skill for bare-metal firmware. Use when accessing memory-mapped peripherals with volatile, bit masks, RMW patterns, or endianness concerns. Activates on queries about MMIO, vo",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/baremetal/mmio-and-bit-manipulation",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/mmio-and-bit-manipulation",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/mmio-and-bit-manipulation/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a19e6ce6eabe5ec8a0ae8e4c49cef94e6c668050b32f74361a1c4281f800b4a7",
+  "omittedFiles": 0,
+  "outputHash": "bb780cdcfb66d5395850c927740c5a395fbd94aea04288ed9702d2d283c38ee9",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:47.757Z"
+}
