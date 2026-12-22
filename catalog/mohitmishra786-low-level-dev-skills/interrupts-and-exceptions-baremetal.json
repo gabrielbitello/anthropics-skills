@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/interrupts-and-exceptions-baremetal",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "interrupts-and-exceptions-baremetal",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Bare-metal interrupt and exception skill for Cortex-M NVIC. Use when writing ISRs, configuring priorities, handling HardFault, or measuring interrupt latency. Activates on queries about NVIC, ISR, vec",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/baremetal/interrupts-and-exceptions-baremetal",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/interrupts-and-exceptions-baremetal",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/interrupts-and-exceptions-baremetal/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "9314d5c6dd7567745f64afba697f11f7ed89c04b59dd09d3157ec40b6a9a1891",
+  "omittedFiles": 0,
+  "outputHash": "e0706203cd0b455ad128cbc26a0cb31f66304b7456361f0ae2f4e97fa1a9eac6",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:47.315Z"
+}
