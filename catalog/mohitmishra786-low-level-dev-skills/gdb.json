@@ -1,0 +1,93 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/gdb",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "gdb",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "GDB debugger skill for C/C++ programs. Use when starting a GDB session, setting breakpoints, stepping through code, inspecting variables, debugging crashes, using reverse debugging (record/replay), re",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/debuggers/gdb",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/gdb",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/gdb/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/gdb/references/scripting.md",
+        "blocks": 3,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/gdb/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 25,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 28,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 186,
+            "detail": "gcc"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/gdb/references/scripting.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 73,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "1599fcf32b21ed11d59628bbf256d9c70a82bc39dedcda0fda86fa3731bc2459",
+  "omittedFiles": 0,
+  "outputHash": "0cb3d03309f69027d41d9cc8d828fd7fcec670dbbf28991e907debe20d29d6a2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:09.750Z"
+}
