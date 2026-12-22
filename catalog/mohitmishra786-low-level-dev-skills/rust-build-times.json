@@ -1,0 +1,82 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-build-times",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-build-times",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Rust build time optimization skill for reducing slow compilation. Use when using cargo-timings to profile builds, configuring sccache for Rust, using the Cranelift backend, splitting workspaces for pa",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-build-times",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-build-times",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-build-times/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-build-times/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 33,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 43,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 52,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 134,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "3e3f5c125c4e9206847919697903a27afd60cb8b31fd9b840eb0ef6646ff12e4",
+  "omittedFiles": 0,
+  "outputHash": "f52937f42a3358494ebeaa6fbbaa74940f4647f5db1b620a877c2928ba10161a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:49.488Z"
+}
