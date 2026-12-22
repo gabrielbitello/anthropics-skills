@@ -1,0 +1,102 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/zig-cross",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "zig-cross",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Zig cross-compilation skill. Use when cross-compiling Zig programs to different targets, using Zig's built-in cross-compilation for embedded, WASM, Windows, ARM, or using zig cc to cross-compile C cod",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/zig/zig-cross",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-cross",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/zig-cross/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zig-cross/references/zig-target-triples.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "zig cc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zig-cross/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "zig cc"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "zig cc"
+          },
+          {
+            "id": "build-native",
+            "line": 32,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 35,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 38,
+            "detail": "zig build"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "45b7a5d83562a1ac4e8360ff5e72dff96519bf0d446cebfb977b09fe65181ba0",
+  "omittedFiles": 0,
+  "outputHash": "4453c0e96c051be5e03483a615e85389c9a938f08d1110b73b63a31764f51931",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:03.334Z"
+}
