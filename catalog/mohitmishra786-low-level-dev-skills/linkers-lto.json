@@ -1,0 +1,123 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/linkers-lto",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "linkers-lto",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Linker and Link-Time Optimisation (LTO) skill. Use when configuring GNU ld, gold, or lld linker flags, diagnosing link-order issues or undefined symbols at link time, enabling LTO safely in real proje",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/binaries/linkers-lto",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/binaries/linkers-lto",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/linkers-lto/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/linkers-lto/references/flags.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "cmd"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/linkers-lto/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 29,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 32,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 33,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 34,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 37,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/linkers-lto/references/flags.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 5,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 13,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 24,
+            "detail": "gcc"
+          }
+        ],
+        "total": 6
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2b60fc9cbc268f3eb28075a0a4feeb2172b9a1594282a6c7110b121c49302d94",
+  "omittedFiles": 0,
+  "outputHash": "f0deca6bde5f57e08db0178c4e530d56422ed9d691b142ef8817edd5693ca2f2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:15.178Z"
+}
