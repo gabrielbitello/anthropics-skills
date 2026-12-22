@@ -1,0 +1,50 @@
+{
+  "id": "tensormux-kernel-skills/optimize-triton-block-parameters",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "optimize-triton-block-parameters",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/triton/optimize-triton-block-parameters",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/triton/optimize-triton-block-parameters",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/optimize-triton-block-parameters/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4fea5fe754f4c46635ac5c71752c535d0920faba98a9774825645b1cce36e579",
+  "omittedFiles": 0,
+  "outputHash": "a5c816a651b302f35081f8413d0b4fd3cf529c64ad86fdbb96fed4fbb43b4bd1",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:25.658Z"
+}
