@@ -1,0 +1,63 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/riscv-privileged",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "riscv-privileged",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "RISC-V privileged architecture skill for M/S/U modes and traps. Use when handling CSRs, trap handlers, PLIC/CLINT interrupts, OpenSBI integration, page tables Sv39/Sv48, or QEMU virt testing. Activate",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/platform/riscv-privileged",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/platform/riscv-privileged",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/riscv-privileged/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/riscv-privileged/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 48,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fd4a5b4515769973f48a2dc6198a7f62346c43f7f13878c11b2bc19feb884f91",
+  "omittedFiles": 0,
+  "outputHash": "b821af7a4f79d92e4c5a50e7a1b3c514a918299825ff48b5152fdca320d00e9f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:17.043Z"
+}
