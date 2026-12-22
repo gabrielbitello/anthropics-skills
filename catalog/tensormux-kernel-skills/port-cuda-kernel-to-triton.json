@@ -1,0 +1,51 @@
+{
+  "id": "tensormux-kernel-skills/port-cuda-kernel-to-triton",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "port-cuda-kernel-to-triton",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/portability/port-cuda-kernel-to-triton",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/portability/port-cuda-kernel-to-triton",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/port-cuda-kernel-to-triton/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "c",
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "5f389505bf58dd5147363ceb7640388446de713b977b6eedc09090f9cd6358e9",
+  "omittedFiles": 0,
+  "outputHash": "bfbdeae703527c2c71f9f959956d440723cb7d31ffe36226b7cf7a83b9410135",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:28.804Z"
+}
