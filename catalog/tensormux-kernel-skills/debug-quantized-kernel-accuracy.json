@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/debug-quantized-kernel-accuracy",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "debug-quantized-kernel-accuracy",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/quantization/debug-quantized-kernel-accuracy",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/quantization/debug-quantized-kernel-accuracy",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "51232d896a8da1a24e1f43462d14b9dc7e4c92242f7d90b2902fe1e5ee77a4e4",
+  "omittedFiles": 0,
+  "outputHash": "9b85b29094d8cec23fc117760c83dbf9f025b3e4d3876a8e5a225be6490904cb",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:27.920Z"
+}
