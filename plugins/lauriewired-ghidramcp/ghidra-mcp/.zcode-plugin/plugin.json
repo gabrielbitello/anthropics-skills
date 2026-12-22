@@ -1,0 +1,11 @@
+{
+  "name": "ghidra-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Ghidra: decompile, rename, and list the functions and imports of a binary.",
+  "author": {
+    "name": "LaurieWired",
+    "url": "https://github.com/LaurieWired"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/LaurieWired/GhidraMCP/tree/1e980252087b2479a21b9ca6d82d5829538651a7"
+}

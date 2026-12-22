@@ -1,0 +1,52 @@
+{
+  "id": "lauriewired-ghidramcp/ghidra-mcp",
+  "sourceId": "lauriewired-ghidramcp",
+  "name": "ghidra-mcp",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "MCP server for Ghidra: decompile, rename, and list the functions and imports of a binary.",
+  "source": {
+    "repo": "LaurieWired/GhidraMCP",
+    "commit": "1e980252087b2479a21b9ca6d82d5829538651a7",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/LaurieWired/GhidraMCP/tree/1e980252087b2479a21b9ca6d82d5829538651a7",
+  "author": {
+    "name": "LaurieWired",
+    "url": "https://github.com/LaurieWired"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "ghidra-mcp",
+        "command": "uvx"
+      }
+    ]
+  },
+  "rawHash": "ec81696221db00cee11b9f3cd60d604e1e4c6bb06545f7c12434716ba2f2cc41",
+  "omittedFiles": 0,
+  "outputHash": "d1895be056e34d771e04581928145fd7a727c4c3fc9dd0ce09e9fcbb93594fe1",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:52:10.226Z"
+}
