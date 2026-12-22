@@ -1,0 +1,165 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/clang",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "clang",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Clang/LLVM compiler skill for C/C++ projects. Use when working with clang or clang++ for diagnostics, sanitizer instrumentation, optimization remarks, static analysis with clang-tidy, LTO via lld, or ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compilers/clang",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/clang",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/clang/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/clang/references/clang-tidy.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "cpp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/clang/references/flags.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 2,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/clang/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 2,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 6,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 17,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/clang/references/clang-tidy.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/clang/references/flags.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 1,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 21,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 48,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "68a21be3de3b8a73cedab23019f97566738a50bd128beab243a3ef53128d5f03",
+  "omittedFiles": 0,
+  "outputHash": "0fe3c83a0381c9222a3e8e66bb568c91f43e520a0653c73af9f19ff6d2a27e7d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:56.135Z"
+}
