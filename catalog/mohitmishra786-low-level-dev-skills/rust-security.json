@@ -1,0 +1,83 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-security",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-security",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Rust security skill for supply chain safety and memory-safe development. Use when auditing dependencies with cargo-audit, enforcing policies with cargo-deny, reviewing RUSTSEC advisories, writing memo",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-security",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-security",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-security/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-security/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 56,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 114,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 169,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 196,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "6571136de450582789c8827ebfba6a5ca3dfcf742ab0b663ef3921a1f6e5f291",
+  "omittedFiles": 0,
+  "outputHash": "e9f68406d86b3aedd945ac8847049e5dda955390f40a1d741b6fd56663842da6",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:51.047Z"
+}
