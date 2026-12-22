@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/linux-kernel-architecture",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "linux-kernel-architecture",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Linux kernel architecture skill for subsystem overview. Use when navigating kernel source, understanding boot flow, initcalls, or major subsystems (VFS, scheduler, MM). Activates on queries about kern",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel-dev/linux-kernel-architecture",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/linux-kernel-architecture",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/linux-kernel-architecture/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "67b74bffcca2f285d2b95d279a0980e7b7d7ada8f6d747c462cb05880a9ccee8",
+  "omittedFiles": 0,
+  "outputHash": "01e0b71fc7e08e5f3e67979bcb1e65d21a62b86ed690fb74f59805ec037b6520",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:55.006Z"
+}
