@@ -1,0 +1,79 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/tracing-profilers",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "tracing-profilers",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Instrumentation tracing skill for Perfetto and Tracy. Use when adding trace events or zones to C/C++ code, recording a timeline of frames, requests or tasks, querying traces with SQL in Perfetto's tra",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/profilers/tracing-profilers",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/tracing-profilers",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/tracing-profilers/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "cpp",
+          "bash",
+          "sql"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/tracing-profilers/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 91,
+            "detail": "g++"
+          },
+          {
+            "id": "build-native",
+            "line": 171,
+            "detail": "g++"
+          },
+          {
+            "id": "build-native",
+            "line": 174,
+            "detail": "g++"
+          },
+          {
+            "id": "exec-bit",
+            "line": 205,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "aeef03797669fc300a94566ae1edc89b883e9d10084db61c6a6fd69aeacf902e",
+  "omittedFiles": 0,
+  "outputHash": "1c842faab9e85b89f9898debd3bba60c9a694239ae36377b1a6acda09548ca23",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:01.862Z"
+}
