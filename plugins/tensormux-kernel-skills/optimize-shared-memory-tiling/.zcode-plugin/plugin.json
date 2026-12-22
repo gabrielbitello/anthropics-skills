@@ -1,0 +1,11 @@
+{
+  "name": "optimize-shared-memory-tiling",
+  "version": "0.1.0",
+  "description": "",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/optimize-shared-memory-tiling"
+}

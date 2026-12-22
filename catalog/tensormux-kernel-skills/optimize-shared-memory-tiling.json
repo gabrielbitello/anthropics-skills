@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/optimize-shared-memory-tiling",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "optimize-shared-memory-tiling",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/cuda/optimize-shared-memory-tiling",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/optimize-shared-memory-tiling",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ee72987b579fff9bc3aee393c519d2a77107ed4eeffe5064c1921c97876cc3db",
+  "omittedFiles": 0,
+  "outputHash": "1a0a9104a1cea04fd2b96a9fd8df39608985cc5eb3d04b6ab2f410a920543d76",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:24.543Z"
+}
