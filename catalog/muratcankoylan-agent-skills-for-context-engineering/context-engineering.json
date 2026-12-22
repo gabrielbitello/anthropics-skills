@@ -1,0 +1,314 @@
+{
+  "id": "muratcankoylan-agent-skills-for-context-engineering/context-engineering",
+  "sourceId": "muratcankoylan-agent-skills-for-context-engineering",
+  "name": "context-engineering",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Comprehensive context engineering and harness engineering skills for production-grade AI agent systems: fundamentals, degradation patterns, compression, optimization, self-managed context (model-contr",
+  "source": {
+    "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "commit": "9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
+  "author": {
+    "name": "muratcankoylan",
+    "url": "https://github.com/muratcankoylan"
+  },
+  "components": {
+    "skills": 21,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/advanced-evaluation/references/bias-mitigation.md",
+        "blocks": 10,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/advanced-evaluation/references/implementation-patterns.md",
+        "blocks": 14,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/advanced-evaluation/references/metrics-guide.md",
+        "blocks": 13,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/advanced-evaluation/scripts/evaluation_example.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/bdi-mental-states/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/bdi-mental-states/references/framework-integration.md",
+        "blocks": 7,
+        "langs": [
+          "python",
+          "java"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/compaction-control-profiling/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-compression/scripts/compression_evaluator.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-compression/tests/test_compression_evaluator.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/context-degradation/references/patterns.md",
+        "blocks": 8,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-degradation/scripts/degradation_detector.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/context-fundamentals/references/context-components.md",
+        "blocks": 8,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-fundamentals/scripts/context_manager.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/context-optimization/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/context-optimization/references/optimization_techniques.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-optimization/scripts/compaction.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/evaluation/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/evaluation/references/metrics.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/evaluation/scripts/evaluator.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/filesystem-context/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/filesystem-context/references/implementation-patterns.md",
+        "blocks": 7,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/filesystem-context/scripts/filesystem_context.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/hosted-agents/references/infrastructure-patterns.md",
+        "blocks": 11,
+        "langs": [
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/hosted-agents/scripts/sandbox_manager.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/memory-systems/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/memory-systems/references/implementation.md",
+        "blocks": 9,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/memory-systems/scripts/memory_store.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/multi-agent-patterns/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/multi-agent-patterns/references/frameworks.md",
+        "blocks": 11,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/multi-agent-patterns/scripts/coordination.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/project-development/references/case-studies.md",
+        "blocks": 2,
+        "langs": [
+          "python",
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/project-development/references/pipeline-patterns.md",
+        "blocks": 20,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/project-development/scripts/pipeline_template.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/self-improvement-loops/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/self-managed-context/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tool-design/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tool-design/references/architectural_reduction.md",
+        "blocks": 2,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/tool-design/references/best_practices.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/tool-design/scripts/description_generator.py"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4e7a1e616db5934affb397aa5cf449c345344b6e1839c04af8257aec1544b378",
+  "omittedFiles": 0,
+  "outputHash": "88a618353d35e5dc65034739b013015147f7076bb9ff1ab0230744cb1a722acc",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:38.436Z"
+}
