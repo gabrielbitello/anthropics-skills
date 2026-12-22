@@ -1,0 +1,74 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/lldb",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "lldb",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "LLDB debugger skill for C/C++/Swift/Objective-C programs. Use when debugging with LLDB on macOS, FreeBSD, or Linux-clang environments, mapping GDB mental models to LLDB commands, using LLDB in Xcode o",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/debuggers/lldb",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/lldb",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/lldb/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/lldb/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 228,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d9dbd5c1f8756e6e8e650d2bf6d038f504d4c0782834b16189fea1d58c0db0dc",
+  "omittedFiles": 0,
+  "outputHash": "db8da3e771d41c7d620b25d221f4cfb45aa7eaefe0e10221969cb72c663ce218",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/lldb/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/lldb/SKILL.md",
+      "detail": "triggers"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-22T06:51:09.966Z"
+}
