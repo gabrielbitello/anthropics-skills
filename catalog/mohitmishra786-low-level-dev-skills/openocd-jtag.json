@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/openocd-jtag",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "openocd-jtag",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "OpenOCD skill for embedded hardware debugging. Use when configuring OpenOCD for JTAG or SWD targets, flashing firmware, connecting GDB to bare-metal targets, setting hardware watchpoints, or using J-L",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/embedded/openocd-jtag",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/embedded/openocd-jtag",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/openocd-jtag/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2a8f6b01e3ce2898ca9e5202ea397ff3f3129c6f5a1dc7c56be9f4b8eedb278f",
+  "omittedFiles": 0,
+  "outputHash": "539bb982aaa731fc66a6baf68f3d5b9bf0849f0f5422bac7a34d5523284537da",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:12.080Z"
+}
