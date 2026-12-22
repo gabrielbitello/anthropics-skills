@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/baremetal-startup",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "baremetal-startup",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Bare-metal startup skill for reset-to-main bring-up. Use when writing startup code, vector tables, .data/.bss init, stack setup, or crt0 for Cortex-M/RISC-V. Activates on queries about reset vector, V",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/baremetal/baremetal-startup",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/baremetal-startup",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/baremetal-startup/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bf0d47190e1292e24387efd6cf566576fc3a2dee5d4f70d7d81e4ffa91599137",
+  "omittedFiles": 0,
+  "outputHash": "851224c4599cb3c1b4abdc6007d533b954294964a15de121f761139b21290971",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:46.257Z"
+}
