@@ -11,7 +11,7 @@
 //   node scripts/review.mjs combine                    one file per job of the plan
 //   node scripts/review.mjs split                      the verdicts of the batches, one verdict.json each
 //   node scripts/review.mjs publish [--pr N]           labels and comment from verdict.json (every one ready)
-//   node scripts/review.mjs merge [--pr N]             merge exactly the commits that were reviewed (every approved one)
+//   node scripts/review.mjs merge [--pr N]             merge exactly the commits that were reviewed (every approved one), then verify main once
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -108,6 +108,53 @@ export function pluginItems(entry, read, changed = []) {
   return items;
 }
 
+// Whether a server launched through a package runner names the version it runs: "pinned",
+// "unpinned", or null for a runner this does not know. What it runs on is the first thing to read
+// about a server, since the code it downloads is not in the material.
+export function pinState(command, args = []) {
+  const rest = args.map(String);
+  // pkg@1.2.3, pkg==1.2.3, and a git source at a commit
+  const version = /@v?\d+\.\d+|==\d+\.\d+|@[0-9a-f]{7,40}$/;
+  if (['npx', 'bunx', 'pnpm', 'yarn'].includes(command)) {
+    const at = rest.findIndex((arg) => arg === '-p' || arg === '--package');
+    // pnpm and yarn name the package after their "dlx"
+    const pkg = at >= 0 ? rest[at + 1] : rest[0] === 'dlx' ? rest[1] : rest.find((arg) => !arg.startsWith('-'));
+    return pkg && version.test(pkg) ? 'pinned' : 'unpinned';
+  }
+  if (command === 'uvx' || command === 'pipx') return rest.some((arg) => version.test(arg)) ? 'pinned' : 'unpinned';
+  if (command === 'deno') {
+    const sources = rest.filter((arg) => /^(npm|jsr|https?):/.test(arg));
+    return sources.length && sources.every((arg) => version.test(arg)) ? 'pinned' : 'unpinned';
+  }
+  if (command === 'docker') {
+    const takes = new Set(['-v', '--volume', '-e', '--env', '--mount', '--name', '--network', '-p', '--publish', '-u', '--user', '-w', '--workdir', '--entrypoint', '--platform', '--cap-add', '--gpus']);
+    let image = null;
+    for (let i = rest.indexOf('run') + 1; i < rest.length; i++) {
+      if (takes.has(rest[i])) i++;
+      else if (!rest[i].startsWith('-')) {
+        image = rest[i];
+        break;
+      }
+    }
+    return image && (/@sha256:[0-9a-f]{16,}$/.test(image) || /:(?!latest$)[\w][\w.-]*$/.test(image)) ? 'pinned' : 'unpinned';
+  }
+  return null;
+}
+
+// Each server the gate found, with the arguments it is given and whether they name a version.
+function launched(entry, read) {
+  return (entry.gate.runtimeFetchers ?? []).map((found) => {
+    const bytes = read(`plugins/${entry.sourceId}/${entry.name}/${found.file}`);
+    let args;
+    try {
+      args = bytes ? JSON.parse(typeof bytes === 'string' ? bytes : decodeText(bytes))?.mcpServers?.[found.server]?.args : undefined;
+    } catch {
+      args = undefined;
+    }
+    return Array.isArray(args) ? { ...found, args: args.map(String), pinned: pinState(found.command, args) } : found;
+  });
+}
+
 // What a pull request would make run: the code behind each gated catalog entry, plus the
 // harvester's own scripts and workflows when they change. Prose-only entries are not targets.
 export function collect({ changed, read }) {
@@ -122,7 +169,7 @@ export function collect({ changed, read }) {
       if (entry.gate?.decision !== 'review' && !entry.gate?.forced) continue;
       const found = pluginItems(entry, read, changed);
       if (found.length) {
-        plugins.push(entry);
+        plugins.push({ ...entry, gate: { ...entry.gate, runtimeFetchers: launched(entry, read) } });
         items.push(...found);
       }
     } else if (PIPELINE_CODE.test(path)) {
@@ -311,7 +358,7 @@ export function renderComment(outcome) {
     '',
     '### O que foi revisado',
     `- ${stats.items ?? 0} ${stats.items === 1 ? 'trecho' : 'trechos'}, ${Number(stats.chars ?? 0).toLocaleString('en-US')} caracteres, commit \`${String(stats.commit ?? '').slice(0, 7)}\`, em ${stats.reviewedAt ?? 'n/a'}.`,
-    ...runtime.map((r) => `- ⚠️ \`${r.server}\` é lançado por \`${r.command}\`: o plugin baixa código em tempo de execução e a revisão não vê esse código.`),
+    ...runtime.map((r) => `- ⚠️ \`${r.server}\` é lançado por \`${clean([r.command, ...(r.args ?? [])].join(' '), 200)}\`: o plugin baixa código em tempo de execução e a revisão não vê esse código.${{ unpinned: ' Sem versão fixada: roda o que o pacote publicar na hora em que for instalado.', pinned: ' Com versão fixada.' }[r.pinned] ?? ''}`),
     '',
     `<!-- glm-security-review:commit ${stats.commit ?? ''} -->`,
   ].join('\n');
@@ -340,7 +387,7 @@ export function publish(pr, { cwd = ROOT, reviewsDir = reviewsDirOf(cwd), review
 // head, there is no conflict, and every check is green. The approval is read from the pull
 // request itself, so it holds whatever happened to the files under .harvest/.
 export function merge(pr) {
-  const view = prView(pr, ['state', 'headRefOid', 'labels', 'mergeable', 'statusCheckRollup']);
+  const view = prView(pr, ['state', 'title', 'headRefOid', 'labels', 'mergeable', 'statusCheckRollup']);
   const labels = view.labels.map((label) => label.name);
   if (!labels.includes(LABELS.approved)) throw new Error('the pull request does not carry security-approved');
   if (view.state !== 'OPEN') throw new Error(`the pull request is ${view.state}`);
@@ -350,23 +397,60 @@ export function merge(pr) {
   const checks = (view.statusCheckRollup ?? []).filter((c) => (c.conclusion ?? c.state) !== 'SKIPPED');
   const notGreen = checks.filter((c) => (c.conclusion ?? c.state) !== 'SUCCESS');
   if (notGreen.length) throw new Error(`checks are not green: ${notGreen.map((c) => `${c.name ?? c.context} ${c.status ?? ''} ${c.conclusion ?? c.state}`).join(', ')}`);
-  gh(['pr', 'merge', checkPr(pr), '--squash', '--delete-branch', '--match-head-commit', approved]);
-  return 'merged';
+  gh(['pr', 'merge', checkPr(pr), '--squash', '--delete-branch', '--subject', `${view.title}${SKIP}`, '--match-head-commit', approved]);
+  return prView(pr, ['mergeCommit']).mergeCommit?.oid ?? null;
 }
 
 // GitHub refuses a merge while it is still recomputing a pull request after another merge moved
 // main: that refusal deserves a pause and another try. Any other is the tool's own, and is reported.
 const TRANSIENT = /Base branch was modified/;
 
+// The squash commit ends with the skip marker, so a merge starts no workflow on main. A burst of
+// merges would start two per pull request, and only the run for the last push lands anyway.
+const SKIP = ' [skip ci]';
+const WORKFLOWS = ['ci.yml', 'catalog.yml'];
+const REPO = 'repos/{owner}/{repo}';
+
+// Runs both workflows of main once, and waits for them: the one verification a merge leaves behind.
+export async function verifyMain({ pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms)), timeout = 15 * 60_000 } = {}) {
+  for (const workflow of WORKFLOWS) gh(['workflow', 'run', workflow, '--ref', 'main']);
+  const started = Date.now();
+  for (;;) {
+    const sha = gh(['api', `${REPO}/branches/main`, '--jq', '.commit.sha']);
+    // Without the commit, the query below would match every run, and old ones would pass for new.
+    if (!/^[0-9a-f]{40}$/.test(sha)) throw new Error('the commit main is at did not come back from GitHub');
+    const runs = JSON.parse(gh(['api', `${REPO}/actions/runs?head_sha=${sha}&event=workflow_dispatch`, '--jq', '[.workflow_runs[] | {path, status, conclusion}]']));
+    const done = (workflow) => runs.find((run) => run.path === `.github/workflows/${workflow}` && run.status === 'completed');
+    if (WORKFLOWS.every(done)) {
+      const failed = WORKFLOWS.filter((workflow) => done(workflow).conclusion !== 'success');
+      if (failed.length) throw new Error(`main at ${sha.slice(0, 7)}: ${failed.map((workflow) => `${workflow} ${done(workflow).conclusion}`).join(', ')}`);
+      return `main at ${sha.slice(0, 7)} verified: ${WORKFLOWS.map((workflow) => `${workflow} ${done(workflow).conclusion}`).join(', ')}`;
+    }
+    if (Date.now() - started >= timeout) throw new Error(`main at ${sha.slice(0, 7)}: ${WORKFLOWS.filter((workflow) => !done(workflow)).join(', ')} did not finish in ${Math.round(timeout / 60_000)} minutes`);
+    await pause(10_000);
+  }
+}
+
+// Once something was merged, main has moved. The skip marker is GitHub's promise, not this tool's:
+// say when it was not kept. main is verified either way.
+async function settle(first) {
+  if (!first) return;
+  const verified = await verifyMain();
+  const ran = JSON.parse(gh(['api', `${REPO}/actions/runs?head_sha=${first}&event=push&per_page=1`, '--jq', '.total_count']));
+  if (ran > 0) console.log(`GitHub ran the workflows for the merge commits all the same: main is verified, but each merge cost a run`);
+  console.log(verified);
+}
+
 // Every approved pull request, a few at a time. Each still goes through merge(), with every refusal it makes.
 async function mergeAll(numbers) {
   let next = 0;
+  let first = null;
   const failed = new Map();
   const worker = async () => {
     for (let number; (number = numbers[next++]) !== undefined;) {
       for (let attempt = 1; ; attempt++) {
         try {
-          merge(String(number));
+          first ??= merge(String(number));
           break;
         } catch (err) {
           if (!TRANSIENT.test(err.message) || attempt === 8) {
@@ -381,6 +465,7 @@ async function mergeAll(numbers) {
   await Promise.all([worker(), worker(), worker()]);
   console.log(`merged ${numbers.length - failed.size} of ${numbers.length}`);
   for (const [number, message] of failed) console.log(`#${number}: ${message}`);
+  await settle(first);
 }
 
 async function main() {
@@ -429,8 +514,11 @@ async function main() {
       console.log(`#${number} verdict: ${outcome.kind}`);
     }
   } else if (command === 'merge') {
-    if (pr) console.log(merge(pr));
-    else await mergeAll(list().filter((r) => r.state === 'approved').map((r) => r.number));
+    if (pr) {
+      const first = merge(pr);
+      console.log(`#${pr} merged`);
+      await settle(first);
+    } else await mergeAll(list().filter((r) => r.state === 'approved').map((r) => r.number));
   } else {
     throw new Error('commands: list, material [--pr N], show --pr N --path PATH, plan, combine, split, publish [--pr N], merge [--pr N]');
   }

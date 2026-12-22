@@ -3,7 +3,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
-import { collect, list, material, merge, outcomeLabels, parseVerdict, pluginItems, publish, renderComment, show } from '../scripts/review.mjs';
+import { collect, list, material, merge, outcomeLabels, parseVerdict, pinState, pluginItems, publish, renderComment, show, verifyMain } from '../scripts/review.mjs';
 import { readJson } from '../scripts/lib/util.mjs';
 import { fakeGh, gitWorld } from './helpers.mjs';
 
@@ -213,7 +213,8 @@ test('publish records the verdict only for the commit the material came from', (
 
 test('merge refuses anything but an approved, unchanged, green pull request', (t) => {
   const head = 'a'.repeat(40);
-  const green = { state: 'OPEN', headRefOid: head, mergeable: 'MERGEABLE', statusCheckRollup: [{ name: 'test', status: 'COMPLETED', conclusion: 'SUCCESS' }] };
+  const landed = 'd'.repeat(40);
+  const green = { state: 'OPEN', title: 'feat: add runner', mergeCommit: { oid: landed }, headRefOid: head, mergeable: 'MERGEABLE', statusCheckRollup: [{ name: 'test', status: 'COMPLETED', conclusion: 'SUCCESS' }] };
   const approved = [{ name: 'security-approved' }];
   const { calls, set } = fakeGh(t, { 'pr view': JSON.stringify({ ...green, labels: [{ name: 'needs-security-review' }] }), 'issues/7/comments': onRecord(head) });
   assert.throws(() => merge('7'), /does not carry security-approved/);
@@ -227,6 +228,57 @@ test('merge refuses anything but an approved, unchanged, green pull request', (t
   set('pr view', JSON.stringify({ ...green, statusCheckRollup: [{ name: 'test', status: 'IN_PROGRESS' }], labels: approved }));
   assert.throws(() => merge('7'), /checks are not green/);
   set('pr view', JSON.stringify({ ...green, labels: approved }));
-  assert.equal(merge('7'), 'merged');
-  assert.ok(calls().at(-1).endsWith(`| pr merge 7 --squash --delete-branch --match-head-commit ${head}`));
+  // The commit left on main comes back, and it carries the skip marker: main is verified once at the end.
+  assert.equal(merge('7'), landed);
+  assert.ok(calls().some((c) => c.endsWith(`| pr merge 7 --squash --delete-branch --subject feat: add runner [skip ci] --match-head-commit ${head}`)));
+});
+
+test('after a merge, main is verified once: both workflows, waited for, a failure named', async (t) => {
+  const run = (path, conclusion) => ({ path: `.github/workflows/${path}`, status: 'completed', conclusion });
+  const { calls, set } = fakeGh(t, {
+    // What gh prints after its --jq.
+    'branches/main': 'd'.repeat(40),
+    'workflow_dispatch': JSON.stringify([run('ci.yml', 'success'), { path: '.github/workflows/catalog.yml', status: 'in_progress', conclusion: null }]),
+  });
+  // The catalog is still running: the wait is bounded, and says what is missing.
+  await assert.rejects(verifyMain({ pause: () => Promise.resolve(), timeout: 0 }), /main at ddddddd: catalog\.yml did not finish in 0 minutes/);
+  assert.ok(calls().some((c) => c.endsWith('| workflow run ci.yml --ref main')));
+  assert.ok(calls().some((c) => c.endsWith('| workflow run catalog.yml --ref main')));
+  set('workflow_dispatch', JSON.stringify([run('ci.yml', 'success'), run('catalog.yml', 'success')]));
+  assert.equal(await verifyMain({ pause: () => Promise.resolve(), timeout: 0 }), 'main at ddddddd verified: ci.yml success, catalog.yml success');
+  set('workflow_dispatch', JSON.stringify([run('ci.yml', 'failure'), run('catalog.yml', 'success')]));
+  await assert.rejects(verifyMain({ pause: () => Promise.resolve(), timeout: 0 }), /main at ddddddd: ci\.yml failure/);
+  // No commit, no claim: an empty answer would have matched every run there ever was.
+  set('branches/main', '');
+  set('workflow_dispatch', JSON.stringify([run('ci.yml', 'success'), run('catalog.yml', 'success')]));
+  await assert.rejects(verifyMain({ pause: () => Promise.resolve(), timeout: 0 }), /the commit main is at did not come back/);
+});
+
+test('a server is pinned only when what it is told to run names a version', () => {
+  assert.equal(pinState('npx', ['-y', '@modelcontextprotocol/server-filesystem@1.2.3']), 'pinned');
+  assert.equal(pinState('npx', ['-y', '@scope/server']), 'unpinned');
+  assert.equal(pinState('npx', ['-y', 'server@latest']), 'unpinned');
+  assert.equal(pinState('npx', ['-p', 'server@1.0.0', 'left', 'to', 'the', 'server']), 'pinned');
+  assert.equal(pinState('pnpm', ['dlx', 'server@1.0.0']), 'pinned');
+  assert.equal(pinState('uvx', ['--from', 'git+https://github.com/a/b@0f3a9c1', 'server']), 'pinned');
+  assert.equal(pinState('uvx', ['server']), 'unpinned');
+  assert.equal(pinState('pipx', ['run', 'server==1.0.0']), 'pinned');
+  assert.equal(pinState('docker', ['run', '-i', '--rm', '-v', '/a:/b', 'ghcr.io/a/b:1.2']), 'pinned');
+  assert.equal(pinState('docker', ['run', 'ghcr.io/a/b']), 'unpinned');
+  assert.equal(pinState('docker', ['run', 'ghcr.io/a/b:latest']), 'unpinned');
+  assert.equal(pinState('deno', ['run', '-A', 'npm:server@1.2.3']), 'pinned');
+  assert.equal(pinState('deno', ['run', '-A', 'npm:server']), 'unpinned');
+  // A runner this does not know: nothing is claimed.
+  assert.equal(pinState('node', ['server.js']), null);
+});
+
+test('the material says what each server is told to run, and whether that names a version', () => {
+  const gated = { ...entry, gate: { decision: 'review', reasons: [{ kind: 'mcp', path: '.mcp.json' }], runtimeFetchers: [{ file: '.mcp.json', server: 'fs', command: 'npx' }] } };
+  const files = {
+    'catalog/acme-mkt/runner.json': JSON.stringify(gated),
+    [`${AT}/.mcp.json`]: '{"mcpServers":{"fs":{"command":"npx","args":["-y","@scope/fs"]}}}',
+  };
+  const { plugins, items } = collect({ changed: Object.keys(files), read: (path) => files[path] ?? null });
+  assert.deepEqual(plugins[0].gate.runtimeFetchers, [{ file: '.mcp.json', server: 'fs', command: 'npx', args: ['-y', '@scope/fs'], pinned: 'unpinned' }]);
+  assert.deepEqual(items.map((item) => item.lang), ['mcp']);
 });

@@ -244,5 +244,5 @@ node scripts/review.mjs plan                                                # ba
 node scripts/review.mjs combine                                             # one file per job
 node scripts/review.mjs split                                               # the verdicts of the batches, one verdict.json each
 node scripts/review.mjs publish                                             # record every verdict
-node scripts/review.mjs merge                                               # merge every approved one
+node scripts/review.mjs merge                                               # merge every approved one, then verify main once
 ```

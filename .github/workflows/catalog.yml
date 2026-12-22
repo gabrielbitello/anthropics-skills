@@ -11,12 +11,14 @@ on:
       - "skills/**"
       - "scripts/generate-marketplace.mjs"
       - "scripts/lib/category.mjs"
+  # A merge carries the skip marker, so it starts nothing: scripts/review.mjs merge runs this
+  # once when the merges are over, and that run regenerates the catalog.
+  workflow_dispatch:
 
 permissions:
   contents: write
 
-# A burst of merges needs one regeneration, not one per push racing for the same commit:
-# only the run for the last push lands.
+# One regeneration at a time: a run replaces the one still waiting.
 concurrency:
   group: catalog
   cancel-in-progress: true

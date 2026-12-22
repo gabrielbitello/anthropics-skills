@@ -66,7 +66,7 @@ if (args[0] === 'api') {
 }
 const key = args.slice(0, 2).join(' ');
 if (key in responses) process.stdout.write(responses[key]);
-else if (['pr edit', 'pr create', 'pr merge', 'label create', 'pr view'].includes(key)) process.exit(0);
+else if (['pr edit', 'pr create', 'pr merge', 'label create', 'pr view', 'workflow run'].includes(key)) process.exit(0);
 else { process.stderr.write('unexpected: ' + args.join(' ') + '\\n'); process.exit(1); }
 `);
   chmodSync(join(dir, 'gh'), 0o755);

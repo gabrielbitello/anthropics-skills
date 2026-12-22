@@ -111,7 +111,7 @@ function headline(pr, manifest, items) {
       `Components: skills ${p.components?.skills ?? 0}, commands ${p.components?.commands ?? 0}, agents ${p.components?.agents ?? 0}, hooks ${p.components?.hooks ?? 0}, mcp ${p.components?.mcp ?? 0}`,
       wrap(`Gate reasons: ${reasonsText(p.gate) || 'none'}${p.gate?.forced ? ' — everything from a source the harvester discovered waits for a review, code or not; the items are the prose the agent will load' : ''}`),
     );
-    if (fetchers.length) out.push(wrap(`Launched at run time: ${fetchers.map((f) => `${f.server} by "${f.command}" (${f.file})`).join(' | ')}`));
+    if (fetchers.length) out.push(wrap(`Launched at run time: ${fetchers.map((f) => `${f.server} by "${[f.command, ...(f.args ?? [])].join(' ')}" (${f.file})${f.pinned === 'unpinned' ? ' — NOT pinned: it runs whatever the package publishes at install time, and the review cannot see that code' : f.pinned === 'pinned' ? ' — pinned' : ''}`).join(' | ')}`));
     if (p.compatWarnings?.length) out.push(wrap(`Compatibility warnings: ${JSON.stringify(p.compatWarnings).slice(0, 1500)}`));
     out.push('');
   }

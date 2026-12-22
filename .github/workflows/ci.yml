@@ -4,12 +4,15 @@ on:
   pull_request:
   push:
     branches: [main]
+  # A merge carries the skip marker, so it starts nothing: scripts/review.mjs merge runs this
+  # once when the merges are over.
+  workflow_dispatch:
 
 permissions:
   contents: read
 
-# One run at a time per place: each pull request keeps its own, and a burst of merges to main
-# keeps only the run for its last push.
+# One run at a time per place: each pull request keeps its own, and a run on main replaces the
+# one still waiting there.
 concurrency:
   group: ci-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
