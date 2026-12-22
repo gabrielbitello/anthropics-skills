@@ -1,0 +1,52 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/kernel-testing",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "kernel-testing",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Linux kernel testing skill for KUnit, kselftest, syzkaller, and LTP. Use when writing KUnit tests, running kselftest harness, configuring syzkaller fuzzing, or integrating KernelCI. Activates on queri",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel/kernel-testing",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel/kernel-testing",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/kernel-testing/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "c",
+          "makefile",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "8a91c9095edc25c374d700931a650f7deb2c196c7b8e4991e39f2256159f10b2",
+  "omittedFiles": 0,
+  "outputHash": "6d3b08700ce1bc3a78eff44cec37c8dba7fe08bc53a8bd725395b9391d1a4ccb",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:10.866Z"
+}
