@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/uart-serial-baremetal",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "uart-serial-baremetal",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Bare-metal UART skill for serial console and debug. Use when configuring baud rate, polling or IRQ-driven TX/RX, or integrating DMA with UART. Activates on queries about UART bare-metal, baud BRR, ser",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/baremetal/uart-serial-baremetal",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/uart-serial-baremetal",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/uart-serial-baremetal/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "1ff6b7576f8e1c3c78b31a513a1253db5f71dbfa9f59a5c1c7bbd1aae4fb3346",
+  "omittedFiles": 0,
+  "outputHash": "aba44f6f295d64100e243258b56146a8fbece7d333731c97679e5cecf76017ce",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:48.813Z"
+}
