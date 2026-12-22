@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/write-triton-sampling-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-triton-sampling-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/inference/write-triton-sampling-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-sampling-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "9cf25f41dfd1b905f299c39efc9ed6ea799cca0b4784bae8569438d037b59416",
+  "omittedFiles": 0,
+  "outputHash": "fb29c871f33171e0646d16548f7e81053edbb2588cb08eca20881c21b3c7039e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:22.957Z"
+}
