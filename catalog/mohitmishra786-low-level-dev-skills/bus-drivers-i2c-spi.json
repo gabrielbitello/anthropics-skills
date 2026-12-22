@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/bus-drivers-i2c-spi",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "bus-drivers-i2c-spi",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "I2C and SPI bus driver skill for Linux client drivers. Use when writing i2c_driver or spi_driver, register access over bus, DMA SPI transfers, or ACPI/DT client binding. Activates on queries about i2c",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel-dev/bus-drivers-i2c-spi",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/bus-drivers-i2c-spi",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/bus-drivers-i2c-spi/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "58952860ae268ed8443d272d91a04242f3e16aa0c8c0b914e39e897a10f97af2",
+  "omittedFiles": 0,
+  "outputHash": "13c36e91f60bb29818510f56a7d8943b7dc58809c00101643b3e16bf74c02a87",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:53.991Z"
+}
