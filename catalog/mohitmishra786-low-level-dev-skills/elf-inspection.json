@@ -1,0 +1,70 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/elf-inspection",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "elf-inspection",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "ELF binary inspection skill for Linux. Use when examining ELF executables or shared libraries with readelf, objdump, nm, or ldd to understand symbol visibility, section layout, dynamic dependencies, b",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/binaries/elf-inspection",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/binaries/elf-inspection",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/elf-inspection/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/elf-inspection/references/cheatsheet.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/elf-inspection/SKILL.md",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 162,
+            "detail": "ld_preload"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fc59dc811e513aeea8896826d9b68b2275f07d983ff271a4631d5407d26eb1b6",
+  "omittedFiles": 0,
+  "outputHash": "e8ff93c008f4acba14c8492164ecd437124be3cb60f2e580a9c5bc502455aed2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:14.939Z"
+}
