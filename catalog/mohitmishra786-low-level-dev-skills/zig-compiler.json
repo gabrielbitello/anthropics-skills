@@ -1,0 +1,134 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/zig-compiler",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "zig-compiler",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Zig compiler skill for systems programming. Use when compiling Zig programs, selecting optimization modes, using zig cc as a C compiler, reading Zig error messages, or understanding Zig's compilation ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/zig/zig-compiler",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-compiler",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/zig-compiler/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zig-compiler/references/zig-optimize-modes.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "zig cc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zig-compiler/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "zig cc"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "zig cc"
+          },
+          {
+            "id": "build-native",
+            "line": 16,
+            "detail": "zig cc"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 33,
+            "detail": "zig build"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zig-compiler/references/zig-optimize-modes.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 93,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 98,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 111,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 133,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 137,
+            "detail": "zig build"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c27221c8086e043b0fc3fb1f6fab9ae57ead534ca1e4fe4acd5a0ef020749c34",
+  "omittedFiles": 0,
+  "outputHash": "1a134c95131031edc72bdd7f4a4e8797618edc0ec77f7fa57c203d979b7989b3",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:02.907Z"
+}
