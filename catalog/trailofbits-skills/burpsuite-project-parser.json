@@ -1,0 +1,75 @@
+{
+  "id": "trailofbits-skills/burpsuite-project-parser",
+  "sourceId": "trailofbits-skills",
+  "name": "burpsuite-project-parser",
+  "version": "1.1.2",
+  "upstreamVersion": "1.1.2",
+  "category": "developer-tools",
+  "description": "Search and extract data from Burp Suite project files (.burp) for security analysis",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/burpsuite-project-parser",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/burpsuite-project-parser",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/burpsuite-project-parser/SKILL.md",
+        "blocks": 32,
+        "langs": [
+          "bash",
+          "powershell"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/burpsuite-project-parser/scripts/burp-search.sh"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a49e236fc035b552dbf781adc7317a7ba749b8a306eaf4f781a7da5379c0854b",
+  "omittedFiles": 0,
+  "outputHash": "aec5289ea8718ad27bfdf4e8fd044e80dda27904a1667df648647743a761c070",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/burpsuite-project-parser/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-22T06:52:02.004Z"
+}
