@@ -1,0 +1,50 @@
+{
+  "id": "trailofbits-skills/writing-lean-proofs",
+  "sourceId": "trailofbits-skills",
+  "name": "writing-lean-proofs",
+  "version": "0.1.3",
+  "upstreamVersion": "0.1.3",
+  "category": "productivity",
+  "description": "Structured Lean 4 proof writing and library design following Mathlib conventions",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/writing-lean-proofs",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/writing-lean-proofs",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/writing-lean-proofs/references/linting.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4dc13b83f40372899502cc39853a836fabbdb4278e16fa22d3c2dcc51ee6b3fc",
+  "omittedFiles": 0,
+  "outputHash": "7d05e532311f5aa07a7046906abc0f056c3ec5d943d26e8833113aa80b655e52",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:52:08.138Z"
+}
