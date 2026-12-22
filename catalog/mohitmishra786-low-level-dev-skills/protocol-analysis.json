@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/protocol-analysis",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "protocol-analysis",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Protocol analysis skill for serial bus debugging. Use when decoding I2C/SPI/UART with logic analyzer concepts, sigrok/PulseView, or Python capture scripts. Activates on queries about logic analyzer, s",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/qemu/protocol-analysis",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/qemu/protocol-analysis",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/protocol-analysis/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "370af237059d3e03af2d5a050924cc311f5748b1e3fb956597ee7eebde7eb6a7",
+  "omittedFiles": 0,
+  "outputHash": "6b9a9defdf7b9d2fcd53844feeaa3003ac2cdbf8c3452fdba83fcbe908029e39",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:13.622Z"
+}
