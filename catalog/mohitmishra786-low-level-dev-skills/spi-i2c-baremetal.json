@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/spi-i2c-baremetal",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "spi-i2c-baremetal",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Bare-metal SPI and I2C skill for serial peripheral buses. Use when implementing master-mode transfers, register read/write protocols, or debugging bus stalls. Activates on queries about SPI bare-metal",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/baremetal/spi-i2c-baremetal",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/spi-i2c-baremetal",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/spi-i2c-baremetal/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fce6ace3de66db6ebc6e5658e1ccea49964a97670a07d339121c054d1e3a3931",
+  "omittedFiles": 0,
+  "outputHash": "5ea75936062df115b8e075fdfe6d8a960ca098382089042c7401b410a4334268",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:48.192Z"
+}
