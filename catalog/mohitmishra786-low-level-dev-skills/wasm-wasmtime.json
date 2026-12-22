@@ -1,0 +1,85 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/wasm-wasmtime",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "wasm-wasmtime",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "WebAssembly runtime skill using wasmtime. Use when running WASM modules or components with the wasmtime CLI, choosing between WASI 0.1/0.2/0.3, using the component model, embedding wasmtime in Rust ap",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/runtimes/wasm-wasmtime",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/wasm-wasmtime",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/wasm-wasmtime/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/wasm-wasmtime/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 70,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 208,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 253,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/wasm-wasmtime/SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 27,
+            "detail": "curl https://wasmtime.dev/install.sh -ssf | bash"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "7811880d6bed4f8529907fe4beba89e08065b0df4449bb80927f2da93b2fe4cb",
+  "omittedFiles": 0,
+  "outputHash": "dc29250bc18e74c709208db82eb30bce6cbee4d8384605dd9c21bb2f12bba02d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:08.627Z"
+}
