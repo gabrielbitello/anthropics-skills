@@ -1,0 +1,11 @@
+{
+  "name": "dwarf-debug-format",
+  "version": "0.1.0",
+  "description": "DWARF debug format skill for understanding debug information. Use when inspecting DWARF sections with dwarfdump, working with split DWARF (.dwo files), setting up debuginfod for remote symbol resoluti",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/dwarf-debug-format"
+}

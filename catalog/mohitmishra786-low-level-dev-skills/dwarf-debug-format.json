@@ -1,0 +1,82 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/dwarf-debug-format",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "dwarf-debug-format",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "DWARF debug format skill for understanding debug information. Use when inspecting DWARF sections with dwarfdump, working with split DWARF (.dwo files), setting up debuginfod for remote symbol resoluti",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/debuggers/dwarf-debug-format",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/dwarf-debug-format",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/dwarf-debug-format/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/dwarf-debug-format/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 108,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 112,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 166,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 170,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 173,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "193cb44420186983bfe57f2c1c230374fab9b01a4c6f260033d2e641936e864d",
+  "omittedFiles": 0,
+  "outputHash": "bb32818ae15149f07fd30987d254fe08e7773a6b47fa35da0d27e0ffe7b73aac",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:09.501Z"
+}
