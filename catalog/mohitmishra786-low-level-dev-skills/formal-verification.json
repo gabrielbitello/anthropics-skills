@@ -1,0 +1,69 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/formal-verification",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "formal-verification",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Formal verification skill for systems code in Rust and C. Use when proving absence of panics, overflow or out-of-bounds access, writing Kani proof harnesses or function contracts, bounded model checki",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/runtimes/formal-verification",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/runtimes/formal-verification",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/formal-verification/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "rust",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/formal-verification/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 49,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 332,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "37430d31c26afe7b343c88cede5984a847d2818809f108f0eab37f4540de7e14",
+  "omittedFiles": 0,
+  "outputHash": "ed2569bac92a791bd1e35adfa8256b9d62d950b606758c1074e307da13c8b60e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:07.564Z"
+}
