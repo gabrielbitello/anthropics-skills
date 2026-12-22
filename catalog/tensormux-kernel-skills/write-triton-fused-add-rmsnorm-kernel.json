@@ -1,0 +1,50 @@
+{
+  "id": "tensormux-kernel-skills/write-triton-fused-add-rmsnorm-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-triton-fused-add-rmsnorm-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/inference/write-triton-fused-add-rmsnorm-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-fused-add-rmsnorm-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/write-triton-fused-add-rmsnorm-kernel/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "31937b9f3c1fc75491ace9dcab37c368b4686dded66d5b7ec15b53e58d7e0e60",
+  "omittedFiles": 0,
+  "outputHash": "dd58475f0094e56a8ec56361d7c3acedf9fcc6ffe20b08e919d3a31310842c5a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:22.014Z"
+}
