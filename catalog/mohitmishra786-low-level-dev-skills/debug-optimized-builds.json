@@ -1,0 +1,83 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/debug-optimized-builds",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "debug-optimized-builds",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Debugging optimized builds skill for diagnosing issues in release code. Use when debugging RelWithDebInfo builds, using -Og for debuggable optimization, working with split-DWARF, applying GDB schedule",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/debuggers/debug-optimized-builds",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/debug-optimized-builds",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/debug-optimized-builds/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/debug-optimized-builds/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 37,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 40,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 41,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 43,
+            "detail": "cmake build"
+          },
+          {
+            "id": "build-native",
+            "line": 70,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4f330d44a7a66e91a68dd41101a2e92432668f1840fb77e4194c8ad63dd81029",
+  "omittedFiles": 0,
+  "outputHash": "6ab82477b01ae9432d7f74d9cee79d151fdec2dfa527183f59c6825415308ac9",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:09.299Z"
+}
