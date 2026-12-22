@@ -1,0 +1,104 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/make",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "make",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "GNU Make skill for C/C++ build systems. Use when writing or debugging Makefiles, understanding pattern rules and automatic dependency generation, managing CFLAGS/LDFLAGS, converting ad-hoc compile com",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/build-systems/make",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/make",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/make/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "makefile",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/make/references/cheatsheet.md",
+        "blocks": 5,
+        "langs": [
+          "makefile",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/make/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 26,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 65,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 203,
+            "detail": "gcc"
+          },
+          {
+            "id": "exec-bit",
+            "line": 162,
+            "detail": "install -m 0755"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/make/references/cheatsheet.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 79,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 139,
+            "detail": "clang"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "6e4257d6f835b37540f942143ddc8b4ce7d0c4bcaebe1e9a7914907b80ff21fb",
+  "omittedFiles": 0,
+  "outputHash": "0f3321c3f656188b54b0e82634c6511a7c911e5c9d65aae2520f42e19ef7779b",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:59.502Z"
+}
