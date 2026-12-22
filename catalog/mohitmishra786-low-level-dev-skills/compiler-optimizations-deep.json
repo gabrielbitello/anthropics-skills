@@ -1,0 +1,82 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/compiler-optimizations-deep",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "compiler-optimizations-deep",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Deep compiler optimizations skill for RA, ISel, and PGO. Use when explaining register allocation, instruction selection, LICM, vectorization limits, or profile-guided optimization beyond -O3. Activate",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compiler-internals/compiler-optimizations-deep",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/compiler-optimizations-deep",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/compiler-optimizations-deep/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/compiler-optimizations-deep/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 24,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 36,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 50,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 52,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b6df92065431d9d42ff1e3ecb1581dd48321041f62f86e5992114bde1f73bc77",
+  "omittedFiles": 0,
+  "outputHash": "e0a20f57319617053c83d52ab510bffa86eaee4854c4ba590846754bcf86df13",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:06.135Z"
+}
