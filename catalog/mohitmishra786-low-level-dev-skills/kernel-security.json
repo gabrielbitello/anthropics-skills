@@ -1,0 +1,73 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/kernel-security",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "kernel-security",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Linux kernel security skill for LSM, hardening, and exploit mitigations. Use when writing SELinux/AppArmor policies, seccomp-bpf filters, configuring KASLR/CET/PAC, or triaging kernel CVEs. Activates ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/security/kernel-security",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/security/kernel-security",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/kernel-security/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/kernel-security/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 159,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 176,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 177,
+            "detail": "gcc"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "1cd0e9b4f278cf322c3abe02341710a85cd046e92152c9a7a5a16eddef9741d5",
+  "omittedFiles": 0,
+  "outputHash": "3aec8e21d5ae038bf8bc78ada96581930fbbd3167dc42640c37978ce279858cf",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:16.020Z"
+}
