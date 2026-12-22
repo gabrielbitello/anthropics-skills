@@ -1,0 +1,84 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cuda",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cuda",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "CUDA C/C++ skill for NVIDIA GPU kernel programming. Use when writing CUDA kernels, managing thread/block/grid hierarchy, optimizing memory access patterns, using streams and async copies, configuring ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/gpu/cuda",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/cuda",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cuda/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "c",
+          "bash",
+          "cpp"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cuda/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 18,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 121,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 124,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bf3b8bca306d8ae2387aabdff74cff9351f11fccc04dab89bba7afcc972df843",
+  "omittedFiles": 0,
+  "outputHash": "3a1ca2133846e69d28a3c766b777e31618e02416d3415ab8300d3b7f1b116658",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:04.016Z"
+}
