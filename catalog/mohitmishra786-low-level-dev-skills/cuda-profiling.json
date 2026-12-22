@@ -1,0 +1,68 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cuda-profiling",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cuda-profiling",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "CUDA profiling skill for NVIDIA GPU performance analysis. Use when profiling kernels with Nsight Systems or Nsight Compute, interpreting roofline models, diagnosing memory-bound vs compute-bound kerne",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/gpu/cuda-profiling",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/cuda-profiling",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cuda-profiling/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "cpp"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cuda-profiling/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 162,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 188,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "cec602c3597c596aa87591e74c2d4187bbbe5001b5826e8108c9ac3af1d05b89",
+  "omittedFiles": 0,
+  "outputHash": "de73555c244e05f6c5bee3dba37b6f8fca8b8076f5a03e13327e3a002c36b083",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:04.493Z"
+}
