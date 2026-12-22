@@ -1,0 +1,227 @@
+{
+  "id": "cyberkaida-reverse-engineering-assistant/reva",
+  "sourceId": "cyberkaida-reverse-engineering-assistant",
+  "name": "reva",
+  "version": "0.1.0",
+  "upstreamVersion": "0.1.0",
+  "category": "developer-tools",
+  "description": "AI-assisted binary analysis and reverse engineering with Ghidra integration",
+  "source": {
+    "repo": "cyberkaida/reverse-engineering-assistant",
+    "commit": "b5cdfa5dd70e023527ed8386335f6539f0755ed2",
+    "path": "ReVa",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/cyberkaida/reverse-engineering-assistant/tree/b5cdfa5dd70e023527ed8386335f6539f0755ed2/ReVa",
+  "author": {
+    "name": "cyberkaida",
+    "url": "https://github.com/cyberkaida"
+  },
+  "components": {
+    "skills": 12,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ctf-crypto/patterns.md",
+        "blocks": 15,
+        "langs": [
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ctf-pwn/patterns.md",
+        "blocks": 6,
+        "langs": [
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deep-analysis/examples.md",
+        "blocks": 6,
+        "langs": [
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/pyghidra-scripting/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/pyghidra-scripting/references/decompiler-pcode.md",
+        "blocks": 9,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/pyghidra-scripting/references/flat-api.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/pyghidra-scripting/references/jpype-interop.md",
+        "blocks": 14,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/pyghidra-scripting/references/persistent-scripts.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/pyghidra-scripting/references/recipes.md",
+        "blocks": 21,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/binary-triage/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 19,
+            "detail": "go build"
+          },
+          {
+            "id": "build-native",
+            "line": 21,
+            "detail": "go build"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/planning-analysis/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 38,
+            "detail": "go build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/planning-analysis/playbooks/chains-and-mixed-artifacts.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "pyinstaller"
+          },
+          {
+            "id": "load-native",
+            "line": 27,
+            "detail": "dlopen"
+          },
+          {
+            "id": "load-native",
+            "line": 30,
+            "detail": "assembly.load"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/planning-analysis/playbooks/unpacking-and-loaders.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "pyinstaller"
+          },
+          {
+            "id": "load-native",
+            "line": 30,
+            "detail": "assembly.load"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/planning-analysis/playbooks/verdict.md",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 28,
+            "detail": "assembly.load"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/planning-analysis/templates/plan.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 20,
+            "detail": "go build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/pyghidra-scripting/references/decompiler-pcode.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 281,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 290,
+            "detail": "clang"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d05ac22048a8f0abf629396c78b86e993b5c61a448f05b3f819ee1f7d7b11f7f",
+  "omittedFiles": 0,
+  "outputHash": "1bf6138295a2dc7c78a1f10339cdda560bbe7150a30b6bac421bc69e1c0842fe",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:45.485Z"
+}
