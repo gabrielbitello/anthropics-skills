@@ -1,0 +1,82 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/llvm-ir-and-passes",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "llvm-ir-and-passes",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "LLVM IR and passes skill for reading compiler IR. Use when analyzing LLVM IR, understanding SSA, pass pipeline order, or running opt on bitcode. Activates on queries about LLVM IR, SSA form, opt passe",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compiler-internals/llvm-ir-and-passes",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/llvm-ir-and-passes",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/llvm-ir-and-passes/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/llvm-ir-and-passes/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 15,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 34,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 37,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 38,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 44,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "39115a2365048a7faba3801c0b367ef961f4fa5f579f7ca97dabd55bdefaa6b0",
+  "omittedFiles": 0,
+  "outputHash": "0e71b1d1a8afb2f4bd611fe433b99d066b619b6300aea1dd5c93bc523e6f751a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:06.580Z"
+}
