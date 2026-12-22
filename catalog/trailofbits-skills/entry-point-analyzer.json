@@ -1,0 +1,80 @@
+{
+  "id": "trailofbits-skills/entry-point-analyzer",
+  "sourceId": "trailofbits-skills",
+  "name": "entry-point-analyzer",
+  "version": "2.0.0",
+  "upstreamVersion": "2.0.0",
+  "category": "legal",
+  "description": "Analyzes smart contract codebases to identify state-changing entry points for security auditing. Detects externally callable functions that modify state, categorizes them by access level, and generate",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/entry-point-analyzer",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/entry-point-analyzer",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 1,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/entry-point-analyzer/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/entry-point-analyzer/references/cosmwasm.md",
+        "blocks": 7,
+        "langs": [
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/entry-point-analyzer/references/solana.md",
+        "blocks": 7,
+        "langs": [
+          "rust"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bf6f6b1a5fe588cb4bbb54e7940df784743bc362c0145c1d4ae1ebd1bc9daac5",
+  "omittedFiles": 0,
+  "outputHash": "26723fcb00e786a6bb1c2edc2435f8047067506193bd200bce1d1dd089e09bdf",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:52:04.365Z"
+}
