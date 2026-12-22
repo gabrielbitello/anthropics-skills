@@ -20,6 +20,8 @@ import { decodeText, readJson, sha256 } from './lib/util.mjs';
 const ROOT = fileURLToPath(new URL('..', import.meta.url)).replace(/\/$/, '');
 const MAX_FILE_CHARS = 80_000;
 const HIT_CONTEXT = 8;
+// gh cuts a list at --limit without saying so: a list that came back full is refused, not shown as whole.
+const LIST_LIMIT = 1000;
 const INSTRUCTION_FILE = /^(SKILL\.md|(agents|commands)\/.*\.md)$/;
 const PIPELINE_CODE = /^(scripts\/.*\.mjs|\.github\/workflows\/.*\.ya?ml)$/;
 const BRANCH = /^gate\/([a-z0-9][a-z0-9._-]*)--(.+)$/;
@@ -195,7 +197,8 @@ const stateOf = (labels, prepared, approved = null, head = null) => {
 export function list({ cwd = ROOT, reviewsDir = reviewsDirOf(cwd) } = {}) {
   ensureLabels();
   git(cwd, ['fetch', '--quiet', 'origin', 'main']);
-  const prs = JSON.parse(gh(['pr', 'list', '--state', 'open', '--label', LABELS.harvest, '--json', 'number,title,headRefName,headRefOid,labels,url', '--limit', '200']));
+  const prs = JSON.parse(gh(['pr', 'list', '--state', 'open', '--label', LABELS.harvest, '--json', 'number,title,headRefName,headRefOid,labels,url', '--limit', String(LIST_LIMIT)]));
+  if (prs.length >= LIST_LIMIT) throw new Error(`${LIST_LIMIT} open pull requests or more: the list is cut; raise LIST_LIMIT`);
   const rows = prs.map((pr) => {
     const labels = pr.labels.map((label) => label.name);
     const branch = BRANCH.exec(pr.headRefName);

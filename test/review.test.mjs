@@ -142,6 +142,19 @@ test('list says what each open pull request is waiting for', (t) => {
   assert.equal(list({ cwd: world.clone, reviewsDir })[1].state, 'approved');
 });
 
+test('list asks gh for every open pull request, and refuses a list that came back full', (t) => {
+  const world = gitWorld(t, prFiles, 9);
+  const reviewsDir = join(world.clone, '.harvest', 'reviews');
+  mkdirSync(reviewsDir, { recursive: true });
+  const open = (n) => JSON.stringify(Array.from({ length: n }, (_, i) => ({ number: i + 1, title: 'infra', headRefName: 'feat/x', headRefOid: 'c'.repeat(40), labels: [{ name: 'harvest' }], url: 'https://example.test/x' })));
+  const { calls, set } = fakeGh(t, { 'pr list': open(1000) });
+  assert.throws(() => list({ cwd: world.clone, reviewsDir }), /1000 open pull requests or more/);
+  assert.ok(calls().some((c) => c.endsWith('--limit 1000')));
+  // One short of the limit is a whole list: nothing is cut, nothing is refused.
+  set('pr list', open(999));
+  assert.equal(list({ cwd: world.clone, reviewsDir }).length, 999);
+});
+
 // A review directory that already holds a material and a "safe" verdict for `head`.
 function prepared(t, pr, head) {
   const reviewsDir = mkdtempSync(join(tmpdir(), 'reviews-'));
