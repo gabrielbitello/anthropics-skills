@@ -1,0 +1,11 @@
+{
+  "name": "concurrency-debugging",
+  "version": "0.1.0",
+  "description": "Concurrency debugging skill for diagnosing data races and deadlocks. Use when reading TSan race reports, debugging deadlocks with GDB thread inspection, analyzing lock-order graphs with Helgrind, iden",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/debuggers/concurrency-debugging"
+}
