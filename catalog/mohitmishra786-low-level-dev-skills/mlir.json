@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/mlir",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "mlir",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "MLIR skill for multi-level intermediate representation. Use when writing custom dialects, defining ops with ODS, writing lowering passes, running mlir-opt, or building ML compilers with Torch-MLIR/IRE",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compiler-internals/mlir",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/mlir",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/mlir/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "cpp"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "1a9d9ff473f34aa42b423e0fd10fbb0796edae7bf5142f75bbece2b020c5e40b",
+  "omittedFiles": 0,
+  "outputHash": "cac9a9d7f3918502c5ea2c181fc0f41b275cb2b1490c6124f7cd54d85bb83d91",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:07.051Z"
+}
