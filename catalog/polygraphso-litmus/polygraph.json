@@ -1,0 +1,123 @@
+{
+  "id": "polygraphso-litmus/polygraph",
+  "sourceId": "polygraphso-litmus",
+  "name": "polygraph",
+  "version": "0.7.3",
+  "upstreamVersion": "0.7.3",
+  "category": "developer-tools",
+  "description": "Grade and verify MCP servers A–F with the open polygraph litmus — tool-output injection, egress, sensitive-data, and adversarial-input checks. Bundles the polygraph skill, the polygraph-litmus MCP ser",
+  "source": {
+    "repo": "polygraphso/litmus",
+    "commit": "8e9f9d523e76365695750bd5e464c690030ba934",
+    "path": "plugins/polygraph",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/polygraphso/litmus/tree/8e9f9d523e76365695750bd5e464c690030ba934/plugins/polygraph",
+  "author": {
+    "name": "polygraphso",
+    "url": "https://github.com/polygraphso"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 2,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/polygraph/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/polygraph/references/ci-gate.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/polygraph/references/cli.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "ts"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "polygraph-litmus",
+        "command": "npx"
+      }
+    ]
+  },
+  "rawHash": "b46f31ab58f026f915d47b21567e28dde959319b3921fc30a946517dd2113374",
+  "omittedFiles": 0,
+  "outputHash": "1fedea3351fbd48a43e28504bd6cb316cd431175e9473db49396e5c5aaa64e10",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 2
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "plugin-cli-command",
+      "file": "commands/check.md",
+      "line": 16,
+      "detail": "/plugin install"
+    },
+    {
+      "detector": "plugin-cli-command",
+      "file": "commands/check.md",
+      "line": 17,
+      "detail": "/plugin marketplace add"
+    },
+    {
+      "detector": "plugin-cli-command",
+      "file": "commands/grade.md",
+      "line": 55,
+      "detail": "/plugin install"
+    },
+    {
+      "detector": "plugin-cli-command",
+      "file": "commands/grade.md",
+      "line": 56,
+      "detail": "/plugin marketplace add"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/polygraph/SKILL.md",
+      "detail": "emoji"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/polygraph/SKILL.md",
+      "detail": "tags"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/polygraph/SKILL.md",
+      "detail": "visibility"
+    }
+  ],
+  "compatWarningsTotal": 7,
+  "harvestedAt": "2026-12-22T06:51:47.539Z"
+}
