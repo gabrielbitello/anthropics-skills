@@ -1,0 +1,11 @@
+{
+  "name": "rust-for-linux",
+  "version": "0.1.0",
+  "description": "Rust-for-Linux skill for writing Linux kernel modules and drivers in Rust. Use when setting up a kernel Rust toolchain, writing a module with the module! macro, using pin-init for locks and registrati",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/rust-for-linux"
+}

@@ -1,0 +1,83 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-for-linux",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-for-linux",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Rust-for-Linux skill for writing Linux kernel modules and drivers in Rust. Use when setting up a kernel Rust toolchain, writing a module with the module! macro, using pin-init for locks and registrati",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel-dev/rust-for-linux",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/rust-for-linux",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-for-linux/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-for-linux/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 44,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 46,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 51,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 53,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 138,
+            "detail": "rustc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "470cac0a87d7b5f3b9c7f83dd9b3aab7dc91a7c64e0142adf7ab4049042c7a57",
+  "omittedFiles": 0,
+  "outputHash": "876c2f74be5c8fdba7d7d27663ec3175e9749e4d01d7a4b95f65ae814175f39f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:55.670Z"
+}
