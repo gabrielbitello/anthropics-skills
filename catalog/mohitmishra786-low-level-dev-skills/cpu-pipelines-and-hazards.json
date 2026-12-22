@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cpu-pipelines-and-hazards",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cpu-pipelines-and-hazards",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "CPU pipeline skill for hazards, forwarding, and stalls. Use when explaining pipeline stages, data/control hazards, forwarding paths, or branch stalls in performance analysis. Activates on queries abou",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/computer-architecture/cpu-pipelines-and-hazards",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/cpu-pipelines-and-hazards",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cpu-pipelines-and-hazards/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f3701db507c182b64f50387ba0f0bb30e65325315a38efcb5c63610c7983cd54",
+  "omittedFiles": 0,
+  "outputHash": "86753db60d04ac34c30f2e0b2ace9c32fa9be3376d5ac6581b091d9162311def",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:12.967Z"
+}
