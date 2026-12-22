@@ -1,0 +1,62 @@
+{
+  "id": "tensormux-kernel-skills/choose-launch-configuration",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "choose-launch-configuration",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/cuda/choose-launch-configuration",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/choose-launch-configuration",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/choose-launch-configuration/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/choose-launch-configuration/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 19,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "002b740f893d27f48d3d6e12199c8a82aa8ef3776b78e047742e85474b89c641",
+  "omittedFiles": 0,
+  "outputHash": "400f242be9ab67e2e62d5ec16708bad98d613478d0234d8245f588c8dbc09a2f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:23.876Z"
+}
