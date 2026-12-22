@@ -1,0 +1,117 @@
+{
+  "id": "localixai-plugins/awake",
+  "sourceId": "localixai-plugins",
+  "name": "awake",
+  "version": "0.4.0",
+  "upstreamVersion": "0.4.0",
+  "category": "productivity",
+  "description": "Keeps the computer awake while an agent works, and lets it sleep when the agent goes quiet.",
+  "source": {
+    "repo": "localixai/plugins",
+    "commit": "fe734ed2ae4762b7bded3f4d93dd15408ad115cd",
+    "path": "plugins/awake",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/localixai/plugins/tree/fe734ed2ae4762b7bded3f4d93dd15408ad115cd/plugins/awake",
+  "author": {
+    "name": "localixai",
+    "url": "https://github.com/localixai"
+  },
+  "icon": ".claude-plugin/icon.png",
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 2,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "CONTRIBUTING.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "bin/awake"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks.json"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/label.ts"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/register.ts"
+      },
+      {
+        "kind": "script",
+        "path": "lib/holder.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/keeper.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/state.mjs"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b4fe8d9b115c6d82ee401256253812821b8f992c1a99ec7a0d974d2abc288a66",
+  "omittedFiles": 0,
+  "outputHash": "3630bd31be3582719ae9a4da90e96848b5dc81ad04db6e938110eb577b41d179",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "hook-event-unsupported",
+      "file": "hooks/hooks.json",
+      "detail": "SubagentStart"
+    },
+    {
+      "detector": "hook-event-unsupported",
+      "file": "hooks/hooks.json",
+      "detail": "SubagentStop"
+    },
+    {
+      "detector": "hook-event-unsupported",
+      "file": "hooks/hooks.json",
+      "detail": "PreCompact"
+    },
+    {
+      "detector": "hook-event-unsupported",
+      "file": "hooks/hooks.json",
+      "detail": "PostCompact"
+    },
+    {
+      "detector": "hook-event-unsupported",
+      "file": "hooks/hooks.json",
+      "detail": "StopFailure"
+    }
+  ],
+  "compatWarningsTotal": 5,
+  "harvestedAt": "2026-12-22T06:49:21.436Z"
+}
