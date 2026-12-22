@@ -1,0 +1,67 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/intel-vtune-amd-uprof",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "intel-vtune-amd-uprof",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Intel VTune and AMD uProf profiling skill for microarchitecture analysis. Use when analyzing hotspots, microarchitecture bottlenecks, memory access patterns, pipeline stalls, or using the roofline mod",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/profilers/intel-vtune-amd-uprof",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/intel-vtune-amd-uprof",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/intel-vtune-amd-uprof/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/intel-vtune-amd-uprof/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 76,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 77,
+            "detail": "gcc"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "28a4d1f0c3b0cf7a71ab9c298481a663f5c78dc50ae6f60d342237e0e1e04b2a",
+  "omittedFiles": 0,
+  "outputHash": "24f0047dddbbeda3ab32ce7f72b72a5e4a73c321cff81683181cce2de22ea9dd",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:01.112Z"
+}
