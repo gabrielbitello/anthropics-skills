@@ -1,0 +1,73 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/llvm-passes",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "llvm-passes",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "LLVM passes skill for writing compiler optimizations. Use when writing FunctionPass or ModulePass, registering PassPlugins, running with opt, using analysis utilities, or testing with llvm-lit. Activa",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compiler-internals/llvm-passes",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/llvm-passes",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/llvm-passes/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "cpp",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/llvm-passes/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 19,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 26,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 239,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "918f59fbb8a140056aa1628df2e1567d2cb47f13195f0ea3c2db4e4a46cc7822",
+  "omittedFiles": 0,
+  "outputHash": "cb3c083e439bd0f7172b6b52489bac885b714e04b639c9f566a213cbc7e7c4cf",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:06.818Z"
+}
