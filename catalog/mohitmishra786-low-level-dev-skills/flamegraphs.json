@@ -1,0 +1,87 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/flamegraphs",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "flamegraphs",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Flamegraph generation and interpretation skill. Use when converting perf, Valgrind Callgrind, or other profiler output into SVG flamegraphs using Brendan Gregg's FlameGraph tools, or when reading flam",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/profilers/flamegraphs",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/flamegraphs",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/flamegraphs/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/flamegraphs/references/tools.md",
+        "blocks": 12,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/flamegraphs/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 156,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/flamegraphs/references/tools.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 100,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 207,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "9f309d2560e51c7b1c51a51a4caa20874c14db1590b5ddc519af5260df010695",
+  "omittedFiles": 0,
+  "outputHash": "af88650166e77fd424db7447afe069c338216f102956e32d7894b00e9c8e5e4f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:00.433Z"
+}
