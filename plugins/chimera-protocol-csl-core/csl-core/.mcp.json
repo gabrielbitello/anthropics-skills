@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "csl-core": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "csl-core[mcp]==0.6.9",
+        "csl-core-mcp"
+      ]
+    }
+  }
+}
