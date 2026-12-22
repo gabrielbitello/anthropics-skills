@@ -1,0 +1,123 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rustc-basics",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rustc-basics",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Rust compiler skill for systems programming. Use when selecting RUSTFLAGS, configuring Cargo profiles, tuning release builds, reading assembly or MIR output, understanding monomorphization, or diagnos",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rustc-basics",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rustc-basics",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rustc-basics/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/rustc-basics/references/rustflags-profiles.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rustc-basics/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 6,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 36,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rustc-basics/references/rustflags-profiles.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 29,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 32,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 147,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 152,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 164,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "540d11cfe4edfec9f2f7bad45bae8a7d1871f93f5c760b283b232fa6aa576cd9",
+  "omittedFiles": 0,
+  "outputHash": "6e7f78da6470e3136d75d9b14105f1dfa638df7f0727777df60fbbb7d04fafa4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:51.512Z"
+}
