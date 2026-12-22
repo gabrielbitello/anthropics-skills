@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/write-cuda-gemm-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-cuda-gemm-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/cuda/write-cuda-gemm-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/write-cuda-gemm-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "73ec607a8d87a50e477c8429aeb67e24b59a96f2d8515f840ee099f95366bbaa",
+  "omittedFiles": 0,
+  "outputHash": "5387e79ffea88f77d87b701880516443e274c27a217ac2f600c17dedddb5e860",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:24.748Z"
+}
