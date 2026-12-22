@@ -1,0 +1,68 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/kernel-internals",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "kernel-internals",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Linux kernel internals skill for scheduler, memory, and VFS subsystems. Use when analyzing CFS/EEVDF scheduling, buddy/SLUB allocators, page cache, memory zones, OOM killer, or interpreting /proc/memi",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel/kernel-internals",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel/kernel-internals",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/kernel-internals/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/kernel-internals/SKILL.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 201,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 201,
+            "detail": "es root"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "15c8b8d3aca077d34486930d97341884989a01a4fa7cbd0bd45d2bfe3eb3941b",
+  "omittedFiles": 0,
+  "outputHash": "fbd375b1efa1762d25e0ce7fb2fec86e7149ab2684fe3a45465e6da4bafd494d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:10.634Z"
+}
