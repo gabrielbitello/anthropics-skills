@@ -1,0 +1,54 @@
+{
+  "id": "tensormux-kernel-skills/write-tensorrt-plugin-integration-plan",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-tensorrt-plugin-integration-plan",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/inference/write-tensorrt-plugin-integration-plan",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-tensorrt-plugin-integration-plan",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "binary-build",
+        "path": "skills/write-tensorrt-plugin-integration-plan/SKILL.md",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 80,
+            "detail": "dlopen"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "01153790e95ec533317592dc38e8042407c40d105d8858e90714146391188158",
+  "omittedFiles": 0,
+  "outputHash": "0ca576e817bfbb7a38d3823b750dc867418c68c6cf4b13ad219a56947c8c7f82",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:21.519Z"
+}
