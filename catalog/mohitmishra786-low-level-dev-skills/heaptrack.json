@@ -1,0 +1,93 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/heaptrack",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "heaptrack",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "heaptrack memory profiler skill for Linux. Use when tracking heap allocations, finding memory leaks, measuring peak heap usage, identifying allocation hotspots, or comparing allocation behaviour betwe",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/profilers/heaptrack",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/heaptrack",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/heaptrack/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/heaptrack/references/heaptrack-analysis.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/heaptrack/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 168,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 172,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/heaptrack/references/heaptrack-analysis.md",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 116,
+            "detail": "ld_preload"
+          },
+          {
+            "id": "load-native",
+            "line": 119,
+            "detail": "ld_preload"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f5843ac42e771907a5ebaba6ee8a52aee41038b0485114fea402d711415ad658",
+  "omittedFiles": 0,
+  "outputHash": "1078650845b25d7c922ebace013e330504e75cb69cdf3fc37e94c4e726422d9d",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:00.872Z"
+}
