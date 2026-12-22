@@ -21,7 +21,7 @@ Each item of `direct`, `refreshed` and `review` carries `id` (`<source>/<plugin>
 
 | `reason` | Meaning |
 |---|---|
-| `license-missing`, `license-not-allowed` | No license file, or one outside the allowlist (MIT, Apache-2.0, BSD-2/3, ISC, 0BSD, Unlicense, CC0). |
+| `license-missing`, `license-not-allowed` | No license file, or one outside the allowlist (MIT, Apache-2.0, BSD-2/3, ISC, 0BSD, Unlicense, CC0) — unless the source names it in `license`. |
 | `duplicate-content` | The same instructions are already published under another name (`of`). |
 | `unsupported-manifest-keys` | Needs `lspServers`, `channels`, `outputStyles` or `settings`: ZCode does not implement them. |
 | `too-large` | More than 300 files or 3 MiB after dropping tests and media. |

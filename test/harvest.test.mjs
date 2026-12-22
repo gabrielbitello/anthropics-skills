@@ -598,3 +598,47 @@ test('test suites, README media and oversized files are not shipped', async (t) 
   assert.ok(!existsSync(join(dir, 'tests')) && !existsSync(join(dir, 'assets')) && !existsSync(join(dir, 'big.bin')));
   assert.equal(readJson(join(root, 'catalog/acme-mkt/bundle.json')).omittedFiles, 1);
 });
+
+const CC_BY_SA = 'Attribution-ShareAlike 4.0 International\n\nCreative Commons Attribution-ShareAlike 4.0 International Public License\n\nBy exercising the Licensed Rights';
+
+test('an mcp source wraps a bare server: configured from the source entry, pinned to the commit, always for review', async (t) => {
+  const world = fakeWorld({ 'acme/ghidra-mcp': {
+    LICENSE: MIT,
+    'README.md': '# Ghidra MCP\n\nDecompile and rename the functions of a binary.\n',
+    'build_mcp.py': 'print("never shipped")',
+  } });
+  const root = makeRoot({ sources: { sources: [{
+    repo: 'acme/ghidra-mcp', kind: 'mcp', name: 'ghidra-mcp', description: 'Binary analysis on Ghidra',
+    mcp: { command: 'uvx', args: ['--from', 'git+https://github.com/acme/ghidra-mcp@{commit}', 'ghidra_mcp'], env: { GHIDRA_INSTALL_DIR: '{commit}' } },
+  }], discovery: noDiscovery } });
+  cleanup(t, root);
+
+  const report = await run(root, world);
+  assert.deepEqual(report.review.map((i) => [i.id, i.gate]), [['acme-ghidra-mcp/ghidra-mcp', 'review']]);
+  const commit = await world.resolveCommit('acme/ghidra-mcp');
+  const dir = join(root, '.harvest/review/acme-ghidra-mcp/ghidra-mcp');
+  assert.deepEqual(readJson(join(dir, '.mcp.json')), { mcpServers: { 'ghidra-mcp': {
+    command: 'uvx', args: ['--from', `git+https://github.com/acme/ghidra-mcp@${commit}`, 'ghidra_mcp'], env: { GHIDRA_INSTALL_DIR: commit },
+  } } });
+  assert.ok(existsSync(join(dir, 'README.md')) && existsSync(join(dir, 'LICENSE')), "what the repository says about itself travels with the wrapper");
+  assert.ok(!existsSync(join(dir, 'build_mcp.py')), "the server's own code is neither shipped nor judged here");
+  const entry = readJson(join(root, '.harvest/review/acme-ghidra-mcp/ghidra-mcp.json'));
+  assert.deepEqual([entry.description, entry.components], ['Binary analysis on Ghidra', { skills: 0, commands: 0, agents: 0, hooks: 0, mcp: 1 }]);
+  assert.deepEqual(entry.gate.reasons.map((r) => r.kind), ['mcp']);
+  assert.deepEqual(entry.gate.runtimeFetchers.map((f) => f.command), ['uvx'], 'the reviewer is told the server downloads code to run');
+});
+
+test('a license outside the allowlist passes only for the source that names it', async (t) => {
+  const world = fakeWorld({ 'acme/share': {
+    LICENSE: CC_BY_SA, '.claude-plugin/marketplace.json': listing('writer'), ...prosePlugin('writer', 'How to write documentation'),
+  } });
+  const root = makeRoot({ sources: { sources: [{ repo: 'acme/share', kind: 'marketplace', license: 'CC-BY-SA-4.0' }], discovery: noDiscovery } });
+  cleanup(t, root);
+  const report = await run(root, world);
+  assert.deepEqual(report.direct.map((i) => i.id), ['acme-share/writer']);
+  assert.equal(readJson(join(root, 'catalog/acme-share/writer.json')).source.license, 'CC-BY-SA-4.0');
+
+  const strict = makeRoot({ sources: { sources: [{ repo: 'acme/share', kind: 'marketplace' }], discovery: noDiscovery } });
+  cleanup(t, strict);
+  assert.deepEqual((await run(strict, world)).skipped.map((s) => [s.id, s.reason, s.detail]), [['acme-share/writer', 'license-not-allowed', 'CC-BY-SA-4.0']]);
+});

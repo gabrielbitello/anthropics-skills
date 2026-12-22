@@ -164,6 +164,16 @@ It ranks and it refuses; it never approves. A high score is a reason to open a
 repository, not a licence to skip the gate: what is harvested goes through the
 license check, the dedup, the gate and the review exactly as before.
 
+A repository that is only an MCP server has no plugin to harvest. An `mcp` source
+makes one of it: the repository's README and license, and the `.mcp.json` its
+entry describes (`mcp.command`, `mcp.args`, `mcp.env`), with `{commit}` standing
+for the commit being harvested, so that what was reviewed is what runs. It
+carries a server configuration, so it always waits as a pull request, and the
+reviewer says so: the server's own code is neither shipped nor seen. Wrapping is
+the user's decision; a bare server is otherwise reported as a candidate. So is a
+license outside the allowlist: it passes for the one source that names it in
+`license`.
+
 ## Self-expansion
 
 With `discovery.enabled`, every harvest admits new sources on its own, at most

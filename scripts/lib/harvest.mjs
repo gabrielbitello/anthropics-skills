@@ -106,6 +106,8 @@ export function detectLicense(text) {
     ['0BSD', /BSD Zero Clause License|Zero-clause BSD/],
     ['Unlicense', /The Unlicense/],
     ['CC0-1.0', /CC0 1\.0 Universal/],
+    // Outside the allowlist. It is named all the same, so that a source can accept it on its own.
+    ['CC-BY-SA-4.0', /Attribution[- ]ShareAlike 4\.0/],
   ]) {
     if (re.test(head)) return id;
   }
@@ -238,6 +240,12 @@ function select(source, candidates, keyOf) {
 async function listCandidates(ctx, source, repo, commit, tree) {
   if (source.kind === 'plugin') {
     return [{ dir: normalizePath(source.path ?? ''), entry: null }];
+  }
+  // A bare MCP server has no plugin to list: the repository itself becomes one, from what the
+  // source entry says to launch. That is the user's decision, never the harvester's own.
+  if (source.kind === 'mcp') {
+    if (typeof source.mcp?.command !== 'string' || !Array.isArray(source.mcp.args)) throw new Error('an mcp source needs mcp.command and mcp.args');
+    return [{ dir: '', entry: { name: source.name ?? slugify(repo.split('/')[1]), description: source.description, version: source.version }, wholeRepo: true, mcp: source.mcp }];
   }
   if (source.kind === 'skills') {
     const out = [];
@@ -399,7 +407,8 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
   const licenseFile = [...files.keys()].find((p) => !p.includes('/') && LICENSE_FILE.test(p));
   const licenseText = licenseFile ? decodeText(files.get(licenseFile)) : await rootLicenseText(ctx, repo, commit, tree);
   const license = detectLicense(licenseText);
-  if (!LICENSES.has(license)) return skip(license ? 'license-not-allowed' : 'license-missing', license ?? 'no license file');
+  // A license outside the allowlist passes for the one source that names it: the user's call, kept next to the repository.
+  if (!LICENSES.has(license) && source.license !== license) return skip(license ? 'license-not-allowed' : 'license-missing', license ?? 'no license file');
 
   const md = [...files].filter(([p]) => /\.(md|mdx)$/i.test(p));
   const description = truncate(c.entry?.description ?? manifest?.description ?? frontmatter.description ?? '');
@@ -452,6 +461,15 @@ async function processCandidate(ctx, source, repo, commit, tree, c) {
     if (moved) applied.push({ rule: 'commands-namespace', file: 'commands/', count: moved });
   }
   const warnings = [...unmapped, ...structuralWarnings(output)];
+
+  // What a bare MCP server runs, as its source entry says, with `{commit}` wherever the entry
+  // pins it to the one being harvested: what was reviewed is what runs.
+  if (c.mcp) {
+    const pin = (value) => (typeof value === 'string' ? value.replaceAll('{commit}', commit) : value);
+    output.set('.mcp.json', JSON.stringify({
+      mcpServers: { [name]: { command: pin(c.mcp.command), args: c.mcp.args.map(pin), ...(c.mcp.env ? { env: Object.fromEntries(Object.entries(c.mcp.env).map(([k, v]) => [k, pin(v)])) } : {}) } },
+    }, null, 2) + '\n');
+  }
 
   const gate = classifyGate(output, ctx.patterns);
   const forced = source.discovered && gate.decision === 'direct';
