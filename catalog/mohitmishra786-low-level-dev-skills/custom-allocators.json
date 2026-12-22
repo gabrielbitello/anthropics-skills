@@ -1,0 +1,74 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/custom-allocators",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "custom-allocators",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Custom allocator skill for memory allocation strategies. Use when implementing pool/slab/arena allocators, tuning jemalloc/mimalloc, writing Rust GlobalAlloc, or benchmarking allocator performance. Ac",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/allocators/custom-allocators",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/allocators/custom-allocators",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/custom-allocators/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "c",
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/custom-allocators/SKILL.md",
+        "hits": [
+          {
+            "id": "load-native",
+            "line": 109,
+            "detail": "ld_preload"
+          },
+          {
+            "id": "load-native",
+            "line": 136,
+            "detail": "ld_preload"
+          },
+          {
+            "id": "load-native",
+            "line": 153,
+            "detail": "ld_preload"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "8bdfbc3a22d3cd7b5b0f7edddf7e875b40c19fc2a44c5a87305fb1572f20ffbb",
+  "omittedFiles": 0,
+  "outputHash": "433024aaa986e8db6106f3e6487ab1b8797759ea83ba90cfd40eb9a35163944e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:19.518Z"
+}
