@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/optimize-prefill-vs-decode-kernels",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "optimize-prefill-vs-decode-kernels",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/inference/optimize-prefill-vs-decode-kernels",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/optimize-prefill-vs-decode-kernels",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fa333fb3a49a89efa6d8dcd06e3be9fd1997d6aa16a092ecf052e4353b6fb447",
+  "omittedFiles": 0,
+  "outputHash": "9a1c1fdf556d09583afa3cc53a71145ea6353149b5db7bc204e29ee618b68ffb",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:21.303Z"
+}
