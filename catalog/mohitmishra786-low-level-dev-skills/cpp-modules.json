@@ -1,0 +1,146 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cpp-modules",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cpp-modules",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "C++20 modules skill for modern C++ projects. Use when working with named modules, module partitions, header units, CMake MODULE_SOURCES, Clang -fmodules-ts, BMI caching issues, or migrating from heade",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compilers/cpp-modules",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/cpp-modules",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cpp-modules/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "cpp",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cpp-modules/references/modules-cmake-support.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cpp-modules/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 12,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 28,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 110,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 114,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cpp-modules/references/modules-cmake-support.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 61,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 62,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 63,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 64,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 77,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "89634b5b3706a8d4da529a79147c53ee7856506402db061b611bd95c1ad09a3a",
+  "omittedFiles": 0,
+  "outputHash": "43ce440e23fa90b523623360e238754ee9c2a6fddf7e8555ee0eca8263a2aa3a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/cpp-modules/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/cpp-modules/SKILL.md",
+      "detail": "triggers"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-22T06:50:56.347Z"
+}
