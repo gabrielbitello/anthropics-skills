@@ -1,0 +1,86 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/static-analysis",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "static-analysis",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Static analysis skill for C/C++ codebases. Use when hardening code quality, triaging noisy builds, running clang-tidy, cppcheck, or scan-build, interpreting check categories, suppressing false positiv",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/build-systems/static-analysis",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/static-analysis",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/static-analysis/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "cpp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/static-analysis/references/clang-tidy-checks.md",
+        "blocks": 1,
+        "langs": [
+          "cpp"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/static-analysis/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 107,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 154,
+            "detail": "cmake build"
+          },
+          {
+            "id": "build-native",
+            "line": 189,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 190,
+            "detail": "gcc"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4be6cc24420901aa0141231dc87fe8b43083641502733cae4f18f2ce26e58863",
+  "omittedFiles": 0,
+  "outputHash": "a74172037ffde1c28e01e400df9f6841939c9bd1ce0065dd0770e85314738726",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:00.227Z"
+}
