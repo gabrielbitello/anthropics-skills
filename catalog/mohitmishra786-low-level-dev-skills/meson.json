@@ -1,0 +1,116 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/meson",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "meson",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Meson build system skill for C/C++ projects. Use when setting up a Meson project, configuring build options, managing dependencies with the wrap system, cross-compiling, or integrating Meson with CI. ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/build-systems/meson",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/meson",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/meson/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/meson/references/meson-wrap.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "meson build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/meson/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "meson build"
+          },
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "meson build"
+          },
+          {
+            "id": "build-native",
+            "line": 67,
+            "detail": "meson install"
+          },
+          {
+            "id": "build-native",
+            "line": 69,
+            "detail": "meson install"
+          },
+          {
+            "id": "build-native",
+            "line": 229,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/meson/references/meson-wrap.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 81,
+            "detail": "meson build"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "cd99b6f695e77ec9fdfaa72ead46fa3af60bd5c930bc327b8c870eda1a0f8e99",
+  "omittedFiles": 0,
+  "outputHash": "54c2a81cd671519aae7ba73ff71ff76bb012a5d2934d6d8867b668b1c58867e4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:59.756Z"
+}
