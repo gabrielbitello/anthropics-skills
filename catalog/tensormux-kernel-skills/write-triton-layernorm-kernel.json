@@ -1,0 +1,50 @@
+{
+  "id": "tensormux-kernel-skills/write-triton-layernorm-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-triton-layernorm-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/triton/write-triton-layernorm-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/triton/write-triton-layernorm-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/write-triton-layernorm-kernel/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "6da308f723177e833d8aaa2d69d1442efcdeb359ae81eb815affc812ab9d56d0",
+  "omittedFiles": 0,
+  "outputHash": "9dabb34fe399838cda30e4460f9afdbf1d96d147c459c37438d32a4fec5e6c41",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:26.392Z"
+}
