@@ -1,0 +1,127 @@
+{
+  "id": "wshobson-agents/cicd-automation",
+  "sourceId": "wshobson-agents",
+  "name": "cicd-automation",
+  "version": "1.2.5",
+  "upstreamVersion": "1.2.5",
+  "category": "developer-tools",
+  "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+    "path": "plugins/cicd-automation",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/cicd-automation",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 1,
+    "agents": 5,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/cicd-automation/workflow-automate.md",
+        "blocks": 5,
+        "langs": [
+          "python",
+          "javascript",
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deployment-pipeline-design/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "dockerfile",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deployment-pipeline-design/references/advanced-strategies.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "sql",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/deployment-pipeline-design/references/details.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/secrets-management/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ead6fb44ad53ab7b6465c6d09f48de52b391657002496310fb88c729b12a73fe",
+  "omittedFiles": 0,
+  "outputHash": "b707ff45777958d4ebe0716bef40de51aef6cf49cf3a4d25431cd0c13d94eae2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/cloud-architect.md",
+      "line": 4,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/deployment-engineer.md",
+      "line": 4,
+      "detail": "model: haiku"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/devops-troubleshooter.md",
+      "line": 4,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/kubernetes-architect.md",
+      "line": 4,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/terraform-specialist.md",
+      "line": 4,
+      "detail": "model: opus"
+    }
+  ],
+  "compatWarningsTotal": 5,
+  "harvestedAt": "2026-12-22T06:48:06.140Z"
+}
