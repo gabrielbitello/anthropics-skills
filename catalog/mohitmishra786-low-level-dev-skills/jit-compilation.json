@@ -1,0 +1,66 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/jit-compilation",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "jit-compilation",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "JIT compilation skill for runtime code generation. Use when building LLVM ORC JIT, LLJIT, Cranelift JIT, inline caches, trampolines, or Rust dynasm codegen. Activates on queries about ORC JIT, LLJIT, ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compiler-internals/jit-compilation",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/jit-compilation",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/jit-compilation/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "cpp",
+          "bash",
+          "javascript",
+          "rust",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/jit-compilation/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 74,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "8b3bc0c31a78d7e621a3b78730243ce684244b94043bcf7f7ef7e4e0c7c8e102",
+  "omittedFiles": 0,
+  "outputHash": "c27769a3d7c2b2ad42b92f54ce9b9bb5add2979b41e536f871ddfbe0fa12ea13",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:06.356Z"
+}
