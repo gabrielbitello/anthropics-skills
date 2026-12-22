@@ -1,0 +1,80 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/binutils",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "binutils",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "GNU binutils skill for binary manipulation and analysis. Use when using ar for static libraries, strip or objcopy for binary processing, addr2line for converting addresses to source locations, strings",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/binaries/binutils",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/binaries/binutils",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/binutils/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/binutils/references/cheatsheet.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/binutils/references/cheatsheet.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 107,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 282,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 283,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "14783c46fbfa51582f09ddcb82c158d13682335ad6fa1d16fea0acbd8b13b426",
+  "omittedFiles": 0,
+  "outputHash": "c27f27d7bb503129577599eb22b42095181ba53b957bfc350cc2239a50c8acd2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:14.493Z"
+}
