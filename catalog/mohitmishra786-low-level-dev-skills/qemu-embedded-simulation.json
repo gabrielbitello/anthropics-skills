@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/qemu-embedded-simulation",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "qemu-embedded-simulation",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "QEMU embedded simulation skill for bare-metal MCU testing. Use when running ARM/RISC-V firmware in QEMU, selecting machine models, loading -kernel ELF, or GDB debugging without hardware. Activates on ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/qemu/qemu-embedded-simulation",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/qemu/qemu-embedded-simulation",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/qemu-embedded-simulation/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c4e5bd269e730c092c950baf53a0eadc7b72ae0e8f91425efe2b024f291508f1",
+  "omittedFiles": 0,
+  "outputHash": "436a7fb9b8d4f25067f9382626e53d058d770b1da64a1cee36fdbf1c9107d049",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:13.854Z"
+}
