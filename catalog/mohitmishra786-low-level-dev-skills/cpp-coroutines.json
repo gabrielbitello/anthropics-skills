@@ -1,0 +1,83 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cpp-coroutines",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cpp-coroutines",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "C++20 coroutines skill for understanding coroutine mechanics and debugging. Use when working with co_await, co_yield, co_return, implementing promise_type, understanding coroutine frame layout, debugg",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/low-level-programming/cpp-coroutines",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/cpp-coroutines",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cpp-coroutines/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "cpp",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cpp-coroutines/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 200,
+            "detail": "g++"
+          },
+          {
+            "id": "build-native",
+            "line": 202,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 231,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 297,
+            "detail": "g++"
+          },
+          {
+            "id": "build-native",
+            "line": 310,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "5e0edb00405a3e423e284c97efad36abe5a2118b22ab7dcded76d942e3cacbc4",
+  "omittedFiles": 0,
+  "outputHash": "73f2015b35274069ad452f00b8da586b7f5c08381d2f457105821846f5ecb460",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:52.415Z"
+}
