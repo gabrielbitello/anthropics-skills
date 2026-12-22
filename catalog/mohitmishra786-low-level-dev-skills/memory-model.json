@@ -1,0 +1,60 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/memory-model",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "memory-model",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "C++ and Rust memory model skill for concurrent programming. Use when understanding memory ordering, writing lock-free data structures, using std::atomic or Rust atomics, diagnosing data races, or sele",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/low-level-programming/memory-model",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/memory-model",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/memory-model/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "cpp",
+          "rust",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/memory-model/references/cpp-memory-ordering.md",
+        "blocks": 4,
+        "langs": [
+          "cpp"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2ec2201fd70fad17a8b792fb0822e5eb96217f2440f4a5f5c7192d7dc3e93861",
+  "omittedFiles": 0,
+  "outputHash": "ce1b3e3eeda814f0c32bf585a30f2b636cb8f21feff5739642180e5d6456181e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:53.345Z"
+}
