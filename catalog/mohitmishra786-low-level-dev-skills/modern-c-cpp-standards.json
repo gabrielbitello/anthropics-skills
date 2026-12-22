@@ -1,0 +1,84 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/modern-c-cpp-standards",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "modern-c-cpp-standards",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Modern C and C++ standards skill for C23, C2y and C++20/26. Use when a compiler upgrade changes the default language standard, migrating code to C23 or C++20, using C23 features such as nullptr, const",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compilers/modern-c-cpp-standards",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compilers/modern-c-cpp-standards",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-c-cpp-standards/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash",
+          "c",
+          "cpp"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/modern-c-cpp-standards/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 28,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 29,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f977aae74b8f39bc74f1a3c57cabfb2d768cba5cf6e34d1a5c4c74a8f0d26003",
+  "omittedFiles": 0,
+  "outputHash": "5dc78ea17f86876eb8c467162efeb2f9dff90216d984a06aff2f95071a426c53",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:57.498Z"
+}
