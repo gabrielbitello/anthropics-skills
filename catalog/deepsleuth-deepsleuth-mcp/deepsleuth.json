@@ -1,0 +1,68 @@
+{
+  "id": "deepsleuth-deepsleuth-mcp/deepsleuth",
+  "sourceId": "deepsleuth-deepsleuth-mcp",
+  "name": "deepsleuth",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Audits MCP servers and skills before they are installed and gates their tool calls.",
+  "source": {
+    "repo": "DeepSleuth/deepsleuth-mcp",
+    "commit": "03ba8b3c189bd566c06ec3db6dce4882830a462a",
+    "path": "",
+    "license": "Apache-2.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/DeepSleuth/deepsleuth-mcp/tree/03ba8b3c189bd566c06ec3db6dce4882830a462a",
+  "author": {
+    "name": "DeepSleuth",
+    "url": "https://github.com/DeepSleuth"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/audit-mcp-server/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "deepsleuth",
+        "command": "uvx"
+      }
+    ]
+  },
+  "rawHash": "a93e6dfdfe8b03d98428442a3b3248f392997f8a7e6854d15fbfb0a5922cb92d",
+  "omittedFiles": 0,
+  "outputHash": "88deb3a16586179861708073053352d3d5366fdf9a70c0a2cf57a9e9f4cd2d4b",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:52:15.583Z"
+}

@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "deepsleuth": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "security-scanner-deepsleuth-mcp==1.0.4",
+        "security-scanner-deepsleuth-mcp"
+      ]
+    }
+  }
+}

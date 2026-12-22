@@ -1,0 +1,11 @@
+{
+  "name": "deepsleuth",
+  "version": "0.1.0",
+  "description": "Audits MCP servers and skills before they are installed and gates their tool calls.",
+  "author": {
+    "name": "DeepSleuth",
+    "url": "https://github.com/DeepSleuth"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/DeepSleuth/deepsleuth-mcp/tree/03ba8b3c189bd566c06ec3db6dce4882830a462a"
+}
