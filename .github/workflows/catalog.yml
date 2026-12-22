@@ -15,6 +15,12 @@ on:
 permissions:
   contents: write
 
+# A burst of merges needs one regeneration, not one per push racing for the same commit:
+# only the run for the last push lands.
+concurrency:
+  group: catalog
+  cancel-in-progress: true
+
 jobs:
   catalog:
     runs-on: ubuntu-latest

@@ -8,6 +8,12 @@ on:
 permissions:
   contents: read
 
+# One run at a time per place: each pull request keeps its own, and a burst of merges to main
+# keeps only the run for its last push.
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test:
     runs-on: ubuntu-latest
