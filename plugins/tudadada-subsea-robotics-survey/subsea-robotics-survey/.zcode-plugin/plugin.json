@@ -1,0 +1,11 @@
+{
+  "name": "subsea-robotics-survey",
+  "version": "0.1.0",
+  "description": "Plans bathymetric surveys for autonomous underwater vehicles and ROVs.",
+  "author": {
+    "name": "tudadada",
+    "url": "https://github.com/tudadada"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/tudadada/subsea-robotics-survey/tree/d5c2a3215d6def4ba5f2fe822769ccafc1524b3a"
+}

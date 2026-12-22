@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "subsea-robotics-survey": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "subsea-robotics-survey@1.0.0"
+      ]
+    }
+  }
+}
