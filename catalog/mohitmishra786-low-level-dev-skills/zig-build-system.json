@@ -1,0 +1,134 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/zig-build-system",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "zig-build-system",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Zig build system skill for multi-file Zig projects. Use when writing or debugging build.zig files, adding executables or libraries, integrating C source files, configuring build-time options, running ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/zig/zig-build-system",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/zig/zig-build-system",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/zig-build-system/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zig-build-system/references/build-zig-patterns.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "zig build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zig-build-system/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 6,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 17,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 31,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 34,
+            "detail": "zig build"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zig-build-system/references/build-zig-patterns.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 17,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 138,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 180,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 214,
+            "detail": "zig build"
+          },
+          {
+            "id": "build-native",
+            "line": 217,
+            "detail": "zig build"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "746f383a9439803f4384a65d6d61b490eec8a8381c32bbadd19220bf71c96484",
+  "omittedFiles": 0,
+  "outputHash": "6e5e3acb0b91dd108f5408a093ee4fbcc9260166c37fe4fad2aa13f807643abc",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:02.414Z"
+}
