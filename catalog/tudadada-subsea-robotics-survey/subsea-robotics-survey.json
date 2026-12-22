@@ -1,0 +1,60 @@
+{
+  "id": "tudadada-subsea-robotics-survey/subsea-robotics-survey",
+  "sourceId": "tudadada-subsea-robotics-survey",
+  "name": "subsea-robotics-survey",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Plans bathymetric surveys for autonomous underwater vehicles and ROVs.",
+  "source": {
+    "repo": "tudadada/subsea-robotics-survey",
+    "commit": "d5c2a3215d6def4ba5f2fe822769ccafc1524b3a",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tudadada/subsea-robotics-survey/tree/d5c2a3215d6def4ba5f2fe822769ccafc1524b3a",
+  "author": {
+    "name": "tudadada",
+    "url": "https://github.com/tudadada"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "subsea-robotics-survey",
+        "command": "npx"
+      }
+    ]
+  },
+  "rawHash": "f958b13d1ce8d7d2925a3bd6b1aab1351d999d73eeb63398b2d04d53c7dbbc52",
+  "omittedFiles": 0,
+  "outputHash": "c622d81476235480f086e59f79860cc1eeb7a33e79330b0b59b639abfeac6d84",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:52:17.972Z"
+}
