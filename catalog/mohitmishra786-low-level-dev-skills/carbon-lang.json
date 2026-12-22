@@ -1,0 +1,73 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/carbon-lang",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "carbon-lang",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Carbon language skill for C++ interop and toolchain. Use when evaluating Carbon syntax, bidirectional C++ interop, building carbon-toolchain, or comparing Carbon vs C++. Activates on queries about Car",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/languages/carbon-lang",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/languages/carbon-lang",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/carbon-lang/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "cpp"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/carbon-lang/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 41,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 104,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 195,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "e9046b06c63a04dc34565d239747d6499a5e0eb26f18c246735ae29ed03c648b",
+  "omittedFiles": 0,
+  "outputHash": "a634e252bb6e80bdc2e98d2e7ff59de6fafde8bfcb2efe8eaed643fb3e759755",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:19.110Z"
+}
