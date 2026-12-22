@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/write-cuda-softmax-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-cuda-softmax-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/cuda/write-cuda-softmax-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/write-cuda-softmax-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "436ebc00cb04d00c3f2b771b2d0fa84bc22490c781a9c49a4ca9166635b1919d",
+  "omittedFiles": 0,
+  "outputHash": "4d2741d68f7a002fecc96cd55ab26ac947d28b314c2a8cb1c19f3ebf87875c23",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:25.421Z"
+}
