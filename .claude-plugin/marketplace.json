@@ -891,58 +891,6 @@
       "icon": "https://github.com/lijigang.png"
     },
     {
-      "name": "awake",
-      "source": "./plugins/localixai-plugins/awake",
-      "version": "0.3.0",
-      "description": "Keeps the computer awake while an agent works, and lets it sleep when the agent goes quiet.",
-      "category": "other",
-      "homepage": "https://github.com/localixai/plugins/tree/bfb6304c04c23af95682ac134416d0c24894d7ae/plugins/awake",
-      "author": {
-        "name": "localixai",
-        "url": "https://github.com/localixai"
-      },
-      "icon": "https://github.com/localixai.png"
-    },
-    {
-      "name": "dispatch",
-      "source": "./plugins/localixai-plugins/dispatch",
-      "version": "0.1.3",
-      "description": "Sends each task to the agent that already did the work: finds the subagent or past session that knows it, wakes it with its memory, and queues the rest by priority.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/localixai/plugins/tree/883b7af3d3b5a960c5807d4ee23272e415130d2e/plugins/dispatch",
-      "author": {
-        "name": "localixai",
-        "url": "https://github.com/localixai"
-      },
-      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/dispatch/.claude-plugin/icon.png"
-    },
-    {
-      "name": "localix-loop",
-      "source": "./plugins/localixai-plugins/localix-loop",
-      "version": "0.1.1",
-      "description": "An agent loop for Claude Code where \"done\" means proven: a hook runs your checks after every change, keeps only what improves the score, and rolls back the rest.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/localixai/plugins/tree/883b7af3d3b5a960c5807d4ee23272e415130d2e/plugins/localix-loop",
-      "author": {
-        "name": "localixai",
-        "url": "https://github.com/localixai"
-      },
-      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/localix-loop/.claude-plugin/icon.png"
-    },
-    {
-      "name": "test-anything",
-      "source": "./plugins/localixai-plugins/test-anything",
-      "version": "0.1.0",
-      "description": "Your agent tests any app: it explores a web app, or a native one on macOS, Linux, Android or iPhone, reports bugs with video and evidence, and leaves flows that replay with no model.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/localixai/plugins/tree/bfb6304c04c23af95682ac134416d0c24894d7ae/plugins/test-anything",
-      "author": {
-        "name": "localixai",
-        "url": "https://github.com/localixai"
-      },
-      "icon": "https://github.com/localixai.png"
-    },
-    {
       "name": "mattpocock-skills",
       "source": "./plugins/mattpocock-skills/mattpocock-skills",
       "version": "1.3.1",
@@ -1396,19 +1344,6 @@
         "url": "https://github.com/sandbaseai"
       },
       "icon": "https://github.com/sandbaseai.png"
-    },
-    {
-      "name": "agent-starter",
-      "source": "./plugins/sneg55-agent-starter/agent-starter",
-      "version": "0.5.0",
-      "description": "Skills, hooks, templates, and engineering guides for bootstrapping AI-agent-friendly projects, with a per-project self-improvement loop. Bundles the /new-project and /adopt-project scaffolding skills ",
-      "category": "template",
-      "homepage": "https://github.com/sneg55/agent-starter/tree/5d319e2f0c5ea4c566269a0c0d440d17ec556de9",
-      "author": {
-        "name": "sneg55",
-        "url": "https://github.com/sneg55"
-      },
-      "icon": "https://github.com/sneg55.png"
     },
     {
       "name": "stripe",
@@ -1963,32 +1898,6 @@
       "description": "REST and GraphQL API scaffolding, framework selection, backend architecture, and API generation",
       "category": "developer-tools",
       "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/api-scaffolding",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
-      "name": "backend-development",
-      "source": "./plugins/wshobson-agents/backend-development",
-      "version": "1.3.4",
-      "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development",
-      "category": "developer-tools",
-      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/backend-development",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
-      "name": "cicd-automation",
-      "source": "./plugins/wshobson-agents/cicd-automation",
-      "version": "1.2.4",
-      "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration",
-      "category": "developer-tools",
-      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/cicd-automation",
       "author": {
         "name": "wshobson",
         "url": "https://github.com/wshobson"

@@ -669,6 +669,279 @@
       "maxPlugins": 5,
       "discovered": true,
       "addedAt": "2026-12-21"
+    },
+    {
+      "repo": "mohitmishra786/low-level-dev-skills",
+      "kind": "skills",
+      "paths": [
+        "skills/baremetal",
+        "skills/rust",
+        "skills/low-level-programming",
+        "skills/kernel-dev",
+        "skills/compilers",
+        "skills/build-systems",
+        "skills/profilers",
+        "skills/zig",
+        "skills/gpu",
+        "skills/compiler-internals",
+        "skills/runtimes",
+        "skills/debuggers",
+        "skills/kernel",
+        "skills/embedded",
+        "skills/computer-architecture",
+        "skills/qemu",
+        "skills/binaries",
+        "skills/virtualization",
+        "skills/security",
+        "skills/platform",
+        "skills/observability",
+        "skills/hpc",
+        "skills/async-io",
+        "skills/languages",
+        "skills/allocators"
+      ],
+      "maxPlugins": 150,
+      "why": "Low-level engineering skills, two directories deep: assembly (x86, ARM, RISC-V), compilers, kernels, bare metal, linkers, debuggers, allocators. Found through skills.sh, which the topic search never reaches; everything the repository has is taken.",
+      "discovered": true
+    },
+    {
+      "repo": "tensormux/kernel-skills",
+      "kind": "skills",
+      "paths": [
+        "skills/inference",
+        "skills/cuda",
+        "skills/triton",
+        "skills/patterns",
+        "skills/quantization",
+        "skills/portability"
+      ],
+      "maxPlugins": 35,
+      "why": "CUDA, Triton and quantized-kernel playbooks, with measured results kept under proof/.",
+      "discovered": true
+    },
+    {
+      "repo": "cameronfreer/lean4-skills",
+      "kind": "marketplace",
+      "include": [
+        "lean4",
+        "lean4-contribute"
+      ],
+      "why": "Lean 4 proof writing, library design and contribution.",
+      "discovered": true
+    },
+    {
+      "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "kind": "marketplace",
+      "include": [
+        "context-engineering"
+      ],
+      "why": "Context and harness engineering: compaction profiling, instruction-surface security, token compression.",
+      "discovered": true
+    },
+    {
+      "repo": "xberg-io/tree-sitter-language-pack",
+      "kind": "marketplace",
+      "include": [
+        "tree-sitter-language-pack"
+      ],
+      "why": "Tree-sitter grammars for 426 languages with syntax-aware chunking, as an MCP server.",
+      "discovered": true
+    },
+    {
+      "repo": "cyberkaida/reverse-engineering-assistant",
+      "kind": "marketplace",
+      "include": [
+        "ReVa"
+      ],
+      "why": "ReVa: binary analysis and reverse engineering on Ghidra, as an MCP server.",
+      "discovered": true
+    },
+    {
+      "repo": "polygraphso/litmus",
+      "kind": "marketplace",
+      "include": [
+        "polygraph"
+      ],
+      "why": "Grades MCP servers A-F on tool-output injection, egress and sensitive data.",
+      "discovered": true
+    },
+    {
+      "repo": "tylabs/malwaretracker-mcp",
+      "kind": "marketplace",
+      "include": [
+        "malwaretracker"
+      ],
+      "why": "Scans PDFs, Office files and RAG inputs for weaponized malware and prompt injection.",
+      "discovered": true
+    },
+    {
+      "repo": "trailofbits/skills",
+      "kind": "marketplace",
+      "license": "CC-BY-SA-4.0",
+      "include": [
+        "constant-time-analysis",
+        "property-based-testing",
+        "trailmark",
+        "zeroize-audit",
+        "building-secure-contracts",
+        "burpsuite-project-parser",
+        "dimensional-analysis",
+        "dwarf-expert",
+        "entry-point-analyzer",
+        "mutation-testing",
+        "static-analysis",
+        "supply-chain-risk-auditor",
+        "vulnerability-triage-brocards",
+        "writing-lean-proofs",
+        "yara-authoring"
+      ],
+      "why": "Trail of Bits' security skills: property-based and mutation testing, DWARF and binary analysis, YARA authoring, supply-chain and smart-contract audits. CC-BY-SA-4.0 is share-alike and outside the allowlist; the user accepted it for this source on 2026-12-22. The include list is what scripts/triage.mjs source scores 2 or more, minus let-fate-decide.",
+      "discovered": true
+    },
+    {
+      "repo": "LaurieWired/GhidraMCP",
+      "kind": "mcp",
+      "name": "ghidra-mcp",
+      "description": "MCP server for Ghidra: decompile, rename, and list the functions and imports of a binary.",
+      "mcp": {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "git+https://github.com/LaurieWired/GhidraMCP@{commit}",
+          "ghidra-mcp",
+          "--ghidra-server",
+          "http://127.0.0.1:8080/"
+        ]
+      },
+      "why": "Wrapped on the user's decision (2026-12-22). Needs Ghidra with the GhidraMCP extension listening on 127.0.0.1:8080.",
+      "discovered": true
+    },
+    {
+      "repo": "eunomia-bpf/MCPtrace",
+      "kind": "mcp",
+      "name": "mcptrace",
+      "description": "Gives an agent kernel tracing through bpftrace, with a time limit on every program.",
+      "mcp": {
+        "command": "bpftrace-mcp-server",
+        "args": []
+      },
+      "why": "Wrapped on the user's decision (2026-12-22). The binary comes from cargo install bpftrace-mcp-server (0.1.1) and runs bpftrace as root; nothing is downloaded by the plugin.",
+      "discovered": true
+    },
+    {
+      "repo": "crystaldba/postgres-mcp",
+      "kind": "mcp",
+      "name": "postgres-mcp",
+      "description": "Explains Postgres queries and tries hypothetical indexes; read-only unless the configuration is changed.",
+      "mcp": {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "postgres-mcp==0.3.0",
+          "postgres-mcp",
+          "--access-mode=restricted"
+        ],
+        "env": {
+          "DATABASE_URI": "${DATABASE_URI}"
+        }
+      },
+      "why": "Wrapped on the user's decision (2026-12-22). Restricted (read-only) access mode; the connection string comes from the user's DATABASE_URI.",
+      "discovered": true
+    },
+    {
+      "repo": "Chimera-Protocol/csl-core",
+      "kind": "mcp",
+      "name": "csl-core",
+      "description": "Policy engine for agents whose constraints are checked by the Z3 solver.",
+      "mcp": {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "csl-core[mcp]==0.6.9",
+          "csl-core-mcp"
+        ]
+      },
+      "why": "Wrapped on the user's decision (2026-12-22).",
+      "discovered": true
+    },
+    {
+      "repo": "DeepSleuth/deepsleuth-mcp",
+      "kind": "mcp",
+      "name": "deepsleuth",
+      "description": "Audits MCP servers and skills before they are installed and gates their tool calls.",
+      "mcp": {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "security-scanner-deepsleuth-mcp==1.0.4",
+          "security-scanner-deepsleuth-mcp"
+        ]
+      },
+      "why": "Wrapped on the user's decision (2026-12-22).",
+      "discovered": true
+    },
+    {
+      "repo": "NyxToolsDev/dicom-hl7-mcp-server",
+      "kind": "mcp",
+      "name": "dicom-hl7-mcp",
+      "description": "Bridges DICOM, HL7 v2 and FHIR: reference lookups, PACS queries, PHI redaction.",
+      "mcp": {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "dicom-hl7-mcp==0.2.0",
+          "dicom-hl7-mcp"
+        ]
+      },
+      "why": "Wrapped on the user's decision (2026-12-22). Only the free reference tools work without a license; mapping, Mirth and PACS tools need one from the publisher.",
+      "discovered": true
+    },
+    {
+      "repo": "tudadada/subsea-robotics-survey",
+      "kind": "mcp",
+      "name": "subsea-robotics-survey",
+      "description": "Plans bathymetric surveys for autonomous underwater vehicles and ROVs.",
+      "mcp": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "subsea-robotics-survey@1.0.0"
+        ]
+      },
+      "why": "Wrapped on the user's decision (2026-12-22).",
+      "discovered": true
+    },
+    {
+      "repo": "geezoria/FLStudioMCP",
+      "kind": "mcp",
+      "name": "flstudio-mcp",
+      "description": "Controls FL Studio from an agent: transport, mixer, piano roll, with checkpoints to roll back to.",
+      "mcp": {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "flmcp-studio==2.0.0",
+          "flmcp-studio"
+        ]
+      },
+      "why": "Wrapped on the user's decision (2026-12-22). Needs FL Studio 2024+ and a first run of `uvx flmcp-studio install`; on Windows mostly.",
+      "discovered": true
+    },
+    {
+      "repo": "Ranch-Hand-Robotics/rde-mcp-ros-2",
+      "kind": "mcp",
+      "name": "rde-mcp-ros2",
+      "description": "Drives ROS 2 from an agent: nodes, topics, services and the system, some thirty tools.",
+      "mcp": {
+        "command": "uvx",
+        "args": [
+          "--from",
+          "git+https://github.com/Ranch-Hand-Robotics/rde-mcp-ros-2@{commit}",
+          "rde-mcp-ros2"
+        ]
+      },
+      "why": "Wrapped on the user's decision (2026-12-22). Needs a sourced ROS 2 environment.",
+      "discovered": true
     }
   ],
   "blocked": {
