@@ -1,0 +1,95 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/embedded-rust",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "embedded-rust",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Embedded Rust skill for bare-metal microcontroller development. Use when using probe-rs or cargo-embed for flashing and debugging, setting up defmt logging, using the RTIC framework, configuring corte",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/embedded/embedded-rust",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/embedded/embedded-rust",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/embedded-rust/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "rust",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/embedded-rust/references/embedded-rust-targets.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/embedded-rust/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 123,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "remote-code",
+        "path": "skills/embedded-rust/SKILL.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 103,
+            "detail": "curl --proto '=https' --tlsv1.2 -lssf https://github.com/probe-rs/probe-rs/releases/latest/download/probe-rs-tools-insta"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/embedded-rust/references/embedded-rust-targets.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 32,
+            "detail": "chmod +x espup-x"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ad6a93149a9b850c9c18da4733c3f750bd6bb316faeba07c33a479269dd74080",
+  "omittedFiles": 0,
+  "outputHash": "d5d83b06fd34240a8ecbeddc05f521c2b9fdb5a02a7c01bacfee694febd2e6fe",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:11.346Z"
+}
