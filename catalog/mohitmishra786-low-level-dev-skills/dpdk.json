@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/dpdk",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "dpdk",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "DPDK skill for userspace packet I/O. Use when initializing EAL, configuring PMD drivers, using mbuf pools and rte_ring, setting up huge pages, RSS, or testpmd validation. Activates on queries about DP",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/async-io/dpdk",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/async-io/dpdk",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/dpdk/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2268d4ec3c9621b861fe78390119048d5f68f3c1aaa96817c3f21538b6441d33",
+  "omittedFiles": 0,
+  "outputHash": "d7fc99c8c2b96599c68f76a98ca68a301764efb3f96b34e003e316c8f8b3f253",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:18.723Z"
+}
