@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/stm32-baremetal",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "stm32-baremetal",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "template",
+  "description": "STM32 bare-metal skill for CMSIS-only MCU projects. Use when scaffolding STM32 firmware without HAL, configuring clocks/RCC, using CMSIS headers, or building with arm-none-eabi-gcc. Activates on queri",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/baremetal/stm32-baremetal",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/stm32-baremetal",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/stm32-baremetal/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "c",
+          "makefile"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "622d1c85fca7aa9905f8170662b727364637014b4608d26dd8e268fd39dd1db8",
+  "omittedFiles": 0,
+  "outputHash": "ba186a9e71f6e93f0cabfb8904a1ad0ee6314ef7b4d8e280e0a70f573d46778b",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:48.402Z"
+}
