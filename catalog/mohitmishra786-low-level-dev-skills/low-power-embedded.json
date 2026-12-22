@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/low-power-embedded",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "low-power-embedded",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Low-power embedded skill for sleep modes and energy optimization. Use when configuring MCU sleep/stop/standby, peripheral clock gating, wake-up sources, or measuring firmware current draw. Activates o",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/baremetal/low-power-embedded",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/low-power-embedded",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/low-power-embedded/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "4e77fc6ad6156b0bdcd4a7837a7a3cd95f2e8be04bf735b3d2abcce0c80a8667",
+  "omittedFiles": 0,
+  "outputHash": "9f8af9f0bbc50b30ca9a3c5f052529ad63f304221032c29d5f210fe16782e312",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:47.513Z"
+}
