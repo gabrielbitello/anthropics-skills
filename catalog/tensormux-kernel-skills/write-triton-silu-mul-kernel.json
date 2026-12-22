@@ -1,0 +1,50 @@
+{
+  "id": "tensormux-kernel-skills/write-triton-silu-mul-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-triton-silu-mul-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/inference/write-triton-silu-mul-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/inference/write-triton-silu-mul-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/write-triton-silu-mul-kernel/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b6bf5dba85d1328fc9bcf3887ad1794c262885246284fa571b839f2c140b02a7",
+  "omittedFiles": 0,
+  "outputHash": "6411214de96fe72c189eed31a8e2a7d8eaab42345c20e7f9f8ae33cfcbbd8cb7",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:23.209Z"
+}
