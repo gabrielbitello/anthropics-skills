@@ -1,0 +1,59 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-unsafe",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-unsafe",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Rust unsafe code skill for systems programming. Use when writing or reviewing unsafe Rust, understanding what operations require unsafe, implementing safe abstractions over unsafe code, auditing unsaf",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-unsafe",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-unsafe",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-unsafe/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-unsafe/references/unsafe-patterns.md",
+        "blocks": 10,
+        "langs": [
+          "rust",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "e8804b5dcc77d8399fd8eb6dbde09ac7a296fb019688ca59b08887d385593ab7",
+  "omittedFiles": 0,
+  "outputHash": "006ff14ba79f456c058bbc21b74afd692eddf56909af69b8bb6ed2fc6f6268c0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:51.276Z"
+}
