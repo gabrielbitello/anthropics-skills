@@ -1,0 +1,104 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/build-acceleration",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "build-acceleration",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Build acceleration skill for C/C++ projects. Use when reducing compilation times with ccache, sccache, distcc, unity builds, precompiled headers, split DWARF, or IWYU. Covers caching strategies, distr",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/build-systems/build-acceleration",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/build-acceleration",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/build-acceleration/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash",
+          "c",
+          "cpp"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/build-acceleration/references/ccache-config.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/build-acceleration/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 33,
+            "detail": "ninja build"
+          },
+          {
+            "id": "build-native",
+            "line": 78,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 152,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 153,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 165,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/build-acceleration/references/ccache-config.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 46,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bd16da0ef27e546d2e5e3b907ab6f65ebb67e1461a447eea1a4053948df94b4d",
+  "omittedFiles": 0,
+  "outputHash": "caa68bb5d28db85c18d981f7da3339286fb9ab79a1a8ed33cd3c4c1946e2ad69",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:58.486Z"
+}
