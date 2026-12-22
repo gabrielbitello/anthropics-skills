@@ -1,0 +1,135 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/bazel",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "bazel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Bazel build system skill for C/C++ projects. Use when writing BUILD files with cc_library and cc_binary rules, registering toolchains, configuring remote execution, debugging sandbox issues, using que",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/build-systems/bazel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/build-systems/bazel",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/bazel/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/bazel/references/bazel-cpp-toolchain.md",
+        "blocks": 3,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "bazel build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/bazel/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "bazel build"
+          },
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "bazel build"
+          },
+          {
+            "id": "build-native",
+            "line": 77,
+            "detail": "bazel build"
+          },
+          {
+            "id": "build-native",
+            "line": 78,
+            "detail": "bazel build"
+          },
+          {
+            "id": "build-native",
+            "line": 188,
+            "detail": "bazel build"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/bazel/references/bazel-cpp-toolchain.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 19,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 24,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 77,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 82,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "720c595f47a16f161ff1240bc554e515ca2c09e136570648048bff07fc4d053e",
+  "omittedFiles": 0,
+  "outputHash": "ed4f1aaef8be5bf7fdf798fe0c33c5358ac9da99e1a5fb8b2bd6aaa302bdb0db",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:58.256Z"
+}
