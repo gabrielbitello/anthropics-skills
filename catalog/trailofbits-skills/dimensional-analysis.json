@@ -1,0 +1,69 @@
+{
+  "id": "trailofbits-skills/dimensional-analysis",
+  "sourceId": "trailofbits-skills",
+  "name": "dimensional-analysis",
+  "version": "3.2.0",
+  "upstreamVersion": "3.2.0",
+  "category": "developer-tools",
+  "description": "Audits code for unit and decimal-scaling bugs and annotates it with dimensional comments recording the units of each value. Use when someone asks to audit or review code for unit confusion, decimals o",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/dimensional-analysis",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/dimensional-analysis",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 5,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash",
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/dimension-discoverer.md",
+        "blocks": 1,
+        "langs": [
+          "rust"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/dimensional-analysis/.calcifier/recipe.py"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "83a0e5ea09a18bc1cb95792b813dbf9562b8c98eced890a94feb50b713caa1e0",
+  "omittedFiles": 0,
+  "outputHash": "91cb1c2b3e6b5f9c8f91d65ba3cb51efcf5a2cb2c12a002c145e50431262ae29",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/dimensional-analysis/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-22T06:52:03.022Z"
+}
