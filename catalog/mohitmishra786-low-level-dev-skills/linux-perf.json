@@ -1,0 +1,119 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/linux-perf",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "linux-perf",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Linux perf profiler skill for CPU performance analysis. Use when collecting sampling profiles with perf record, generating perf report, measuring hardware counters (cache misses, branch mispredicts, I",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/profilers/linux-perf",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/profilers/linux-perf",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/linux-perf/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/linux-perf/references/events.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/linux-perf/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 45,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 198,
+            "detail": "gcc"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/linux-perf/SKILL.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 30,
+            "detail": "es root"
+          },
+          {
+            "id": "es-identity-override",
+            "line": 187,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 30,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 187,
+            "detail": "es root"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/linux-perf/references/events.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 72,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 72,
+            "detail": "es root"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "3ccff46cbc2b751052e9a4943fe51abbc0ab49ac6c80081c629896531940773c",
+  "omittedFiles": 0,
+  "outputHash": "1b160e800377ca7745d1f9969fd4e95d9a5271043083875925c9d90501f7ad3e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:01.396Z"
+}
