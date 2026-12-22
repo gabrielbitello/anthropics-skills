@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/datasheet-and-refmanual-reading",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "datasheet-and-refmanual-reading",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Datasheet and reference manual reading skill for embedded engineers. Use when extracting pinouts, electrical limits, register maps, clock trees, or timing from MCU documentation. Activates on queries ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/baremetal/datasheet-and-refmanual-reading",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/baremetal/datasheet-and-refmanual-reading",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/datasheet-and-refmanual-reading/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "c"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ecbbe00d24adb6635d07af7ab3fe927679231a2699d57275e0285557db7b5d5d",
+  "omittedFiles": 0,
+  "outputHash": "6328c7653e3cf8953ee4349e575ff88de34203107c9c29bef0e3d14d0eff8cae",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:46.697Z"
+}
