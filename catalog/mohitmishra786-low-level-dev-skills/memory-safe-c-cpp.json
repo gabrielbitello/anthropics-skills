@@ -1,0 +1,83 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/memory-safe-c-cpp",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "memory-safe-c-cpp",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Memory-safe C and C++ skill for hardening existing code without a rewrite. Use when choosing between -fhardened, FORTIFY, bounds annotations, library hardening, Arm MTE, hardened allocators, Fil-C or ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/security/memory-safe-c-cpp",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/security/memory-safe-c-cpp",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/memory-safe-c-cpp/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/memory-safe-c-cpp/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 31,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 32,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 49,
+            "detail": "gcc"
+          }
+        ],
+        "total": 6
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "bad9c9aa290f1cc383518937f702fd5fbeab396e052347a051efa36bd50bcd16",
+  "omittedFiles": 0,
+  "outputHash": "0420f69e73a6bc6702977a10c80dbb470f0d0ebec84ea9a5480ceb7371ed9c3b",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:16.270Z"
+}
