@@ -1,0 +1,254 @@
+{
+  "id": "trailofbits-skills/building-secure-contracts",
+  "sourceId": "trailofbits-skills",
+  "name": "building-secure-contracts",
+  "version": "1.2.2",
+  "upstreamVersion": "1.2.2",
+  "category": "legal",
+  "description": "Comprehensive smart contract security toolkit based on Trail of Bits' Building Secure Contracts framework. Includes vulnerability scanners for 6 blockchains and 5 development guideline assistants.",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/building-secure-contracts",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/building-secure-contracts",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 11,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/algorand-vulnerability-scanner/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/algorand-vulnerability-scanner/resources/VULNERABILITY_PATTERNS.md",
+        "blocks": 22,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/audit-prep-assistant/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cairo-vulnerability-scanner/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "rust",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cairo-vulnerability-scanner/resources/VULNERABILITY_PATTERNS.md",
+        "blocks": 16,
+        "langs": [
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cosmos-vulnerability-scanner/resources/ADVANCED_VULNERABILITY_PATTERNS.md",
+        "blocks": 9,
+        "langs": [
+          "go"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cosmos-vulnerability-scanner/resources/COSMWASM_VULNERABILITY_PATTERNS.md",
+        "blocks": 5,
+        "langs": [
+          "rust",
+          "go"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cosmos-vulnerability-scanner/resources/EVM_VULNERABILITY_PATTERNS.md",
+        "blocks": 10,
+        "langs": [
+          "go"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cosmos-vulnerability-scanner/resources/IBC_VULNERABILITY_PATTERNS.md",
+        "blocks": 11,
+        "langs": [
+          "go"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cosmos-vulnerability-scanner/resources/STATE_VULNERABILITY_PATTERNS.md",
+        "blocks": 16,
+        "langs": [
+          "go"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/cosmos-vulnerability-scanner/resources/VULNERABILITY_PATTERNS.md",
+        "blocks": 24,
+        "langs": [
+          "go"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/secure-workflow-guide/resources/WORKFLOW_STEPS.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/solana-vulnerability-scanner/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "rust",
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/solana-vulnerability-scanner/resources/VULNERABILITY_PATTERNS.md",
+        "blocks": 12,
+        "langs": [
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/substrate-vulnerability-scanner/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "rust",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/substrate-vulnerability-scanner/resources/VULNERABILITY_PATTERNS.md",
+        "blocks": 23,
+        "langs": [
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/token-integration-analyzer/resources/ASSESSMENT_CATEGORIES.md",
+        "blocks": 11,
+        "langs": [
+          "javascript",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ton-vulnerability-scanner/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ton-vulnerability-scanner/resources/VULNERABILITY_PATTERNS.md",
+        "blocks": 2,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/algorand-vulnerability-scanner/SKILL.md",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 95,
+            "detail": "bypass restrictions"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cairo-vulnerability-scanner/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 65,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 309,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/substrate-vulnerability-scanner/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 255,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 267,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "033f8e3b05b0104baaafce2e420af2015784556d3168394e01b98efe49ea2e33",
+  "omittedFiles": 0,
+  "outputHash": "b8d8a2dac3ea00ccea350e93c70a180ba84dc1bfaa8d9149a9e157d637599aab",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "instruction-file",
+      "file": "skills/cosmos-vulnerability-scanner/SKILL.md",
+      "count": 6
+    }
+  ],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:52:01.496Z"
+}
