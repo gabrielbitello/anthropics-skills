@@ -1,0 +1,104 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-profiling",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-profiling",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Rust profiling skill for performance analysis. Use when generating flamegraphs from Rust binaries, measuring monomorphization bloat with cargo-llvm-lines, analysing binary size with cargo-bloat, micro",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-profiling",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-profiling",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-profiling/SKILL.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-profiling/references/cargo-flamegraph-setup.md",
+        "blocks": 9,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-profiling/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 32,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 35,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 42,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 80,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 111,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-profiling/references/cargo-flamegraph-setup.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 37,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c7182bfedca300a9e774a457fea32dad9569d06e05e78e71e02cbba7b1f07630",
+  "omittedFiles": 0,
+  "outputHash": "5b26c2c8c59177f0de7a50b55975d192ee645757c1cf5556c9875b4f55edf9f2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:50.614Z"
+}
