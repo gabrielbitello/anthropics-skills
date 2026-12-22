@@ -1,0 +1,103 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/simd-intrinsics",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "simd-intrinsics",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "SIMD intrinsics skill for x86 (SSE/AVX) and ARM (NEON) vectorization. Use when reading auto-vectorization reports, writing SSE2/AVX2/NEON intrinsics, checking CPU feature flags at runtime, choosing be",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/low-level-programming/simd-intrinsics",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/simd-intrinsics",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/simd-intrinsics/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/simd-intrinsics/references/intel-intrinsics-guide.md",
+        "blocks": 2,
+        "langs": [
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/simd-intrinsics/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 26,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 30,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 32,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 33,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/simd-intrinsics/references/intel-intrinsics-guide.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 116,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f795cbae73def8152266c1874abadba36a5a4bb5a74b59f132344bf99173bd4f",
+  "omittedFiles": 0,
+  "outputHash": "3a92160d465cb459e86d4dd98e6ca8a10be3c3d2c5acd5b32eb00b5189bc0186",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:53.780Z"
+}
