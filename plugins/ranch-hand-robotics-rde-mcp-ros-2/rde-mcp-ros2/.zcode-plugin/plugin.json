@@ -1,0 +1,11 @@
+{
+  "name": "rde-mcp-ros2",
+  "version": "0.1.0",
+  "description": "Drives ROS 2 from an agent: nodes, topics, services and the system, some thirty tools.",
+  "author": {
+    "name": "Ranch-Hand-Robotics",
+    "url": "https://github.com/Ranch-Hand-Robotics"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Ranch-Hand-Robotics/rde-mcp-ros-2/tree/a29277e7074bf2492b6ae2576704d37efde50d39"
+}

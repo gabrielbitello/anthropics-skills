@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "rde-mcp-ros2": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/Ranch-Hand-Robotics/rde-mcp-ros-2@a29277e7074bf2492b6ae2576704d37efde50d39",
+        "rde-mcp-ros2"
+      ]
+    }
+  }
+}
