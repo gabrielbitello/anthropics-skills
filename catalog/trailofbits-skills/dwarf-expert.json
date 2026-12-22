@@ -1,0 +1,83 @@
+{
+  "id": "trailofbits-skills/dwarf-expert",
+  "sourceId": "trailofbits-skills",
+  "name": "dwarf-expert",
+  "version": "1.1.2",
+  "upstreamVersion": "1.1.2",
+  "category": "developer-tools",
+  "description": "Analyze DWARF debug information: parse and search DIEs with dwarfdump and readelf, verify debug info integrity, and write DWARF parsing code",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/dwarf-expert",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/dwarf-expert",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/dwarf-expert/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 77,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 78,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 79,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "63ef4b2592b6d5397f20c5a5c6c9e448b81329e903107bef7aa7e32f82390102",
+  "omittedFiles": 0,
+  "outputHash": "a8a0eea04dd7dd637680a40186ab5d374736634d476e53e3f228af93d745b54f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/dwarf-expert/SKILL.md",
+      "detail": "effort"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/dwarf-expert/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-22T06:52:03.643Z"
+}
