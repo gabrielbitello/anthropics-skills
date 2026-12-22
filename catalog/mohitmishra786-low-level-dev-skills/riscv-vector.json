@@ -1,0 +1,83 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/riscv-vector",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "riscv-vector",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "RISC-V Vector (RVV 1.0) skill for vector-length-agnostic SIMD on RISC-V. Use when writing RVV intrinsics or assembly, choosing SEW and LMUL, checking whether the compiler autovectorized a loop, testin",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/low-level-programming/riscv-vector",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/low-level-programming/riscv-vector",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/riscv-vector/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/riscv-vector/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 81,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 88,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 89,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 152,
+            "detail": "gcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a9e35ac38dfcef8c8e786305bc3a3e50b62a58a6784c60fbfcd6a099f096aed1",
+  "omittedFiles": 0,
+  "outputHash": "1d074aa09aea14a6309b7678463e554a74404a56b322e4d24d6273b2ae3ac641",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:53.568Z"
+}
