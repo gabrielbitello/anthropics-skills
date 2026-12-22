@@ -1,0 +1,72 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-sanitizers-miri",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-sanitizers-miri",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Rust sanitizers and Miri skill for memory safety validation. Use when running AddressSanitizer or ThreadSanitizer on Rust code, interpreting sanitizer reports, using Miri to detect undefined behaviour",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-sanitizers-miri",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-sanitizers-miri",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-sanitizers-miri/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-sanitizers-miri/references/miri-ub-patterns.md",
+        "blocks": 7,
+        "langs": [
+          "rust",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-sanitizers-miri/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 63,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "7173e21f3dadcb53508ac66495db43af94ecfef41be4732a05a0a777fec66b3f",
+  "omittedFiles": 0,
+  "outputHash": "0788eb49717595644bbe0a02787ef7d8ea0c166ef3deef0f7d37e3934dda5dc2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:50.823Z"
+}
