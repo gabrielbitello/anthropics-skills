@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/write-fp8-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-fp8-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/quantization/write-fp8-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/quantization/write-fp8-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b9f62204ce396101cea2536a160b0bc717896d3cf2ab9f50d0a94eafb7c80f62",
+  "omittedFiles": 0,
+  "outputHash": "edba133da33f5e92a3b77e502072a39d27f3c2c4770e484562519085984595be",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:28.150Z"
+}
