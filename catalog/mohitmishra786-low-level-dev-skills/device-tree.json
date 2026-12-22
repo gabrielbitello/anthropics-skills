@@ -1,0 +1,51 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/device-tree",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "device-tree",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Device tree skill for Linux hardware description. Use when writing DTS/DTSI, bindings, overlays, phandles, or debugging OF platform probe failures. Activates on queries about device tree, DTS syntax, ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel-dev/device-tree",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/device-tree",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/device-tree/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d37e5753c84bbc0510f5532436fed885caed036241e53544c995f167998121ab",
+  "omittedFiles": 0,
+  "outputHash": "a447c9c574803abfd9ca6ec9f0bcda09551b02cdc03808b6b8a517322f3395f2",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:54.200Z"
+}
