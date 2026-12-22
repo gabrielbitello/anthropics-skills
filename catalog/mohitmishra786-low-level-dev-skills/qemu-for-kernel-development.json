@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/qemu-for-kernel-development",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "qemu-for-kernel-development",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "QEMU kernel development skill for driver and kernel testing. Use when booting custom kernels in QEMU, Buildroot/Yocto rootfs, virtio devices, or NFS root for driver iteration. Activates on queries abo",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/kernel-dev/qemu-for-kernel-development",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/kernel-dev/qemu-for-kernel-development",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/qemu-for-kernel-development/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d945718da20b3f8ebae8d08a4709d04e352789c09cbcbd32aba4f78cfe4fccb5",
+  "omittedFiles": 0,
+  "outputHash": "5f2a7768ab28b8b39c45fca58ee2eaf36e171ad7b8e1498e17f723372ba330a8",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:50:55.436Z"
+}
