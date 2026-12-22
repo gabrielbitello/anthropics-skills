@@ -91,6 +91,12 @@ verdict with `scripts/review.mjs`:
 | `security-rejected` | harmful behaviour found, or too little to judge |
 | `security-review-error` | inconclusive: the reviewer could not decide; still waiting |
 
+The material is what would run behind each gate reason, and the instruction files of the plugin
+that the gate did not point at; a file too long for one read comes in pages. It is read in
+batches (`plan`, `combine`): ten small prose-only materials in one file, a script, a hook, a
+server or a long material on its own. The reading is the same as file by file — what a review
+costs is the calls, each of which carries the context again, not the text.
+
 `scripts/review.mjs` fails closed. It publishes a verdict only for the commit its material
 was prepared from, and the review comment records that commit in full. It merges only when
 the head of the pull request is that commit and its checks are green. A push after the
@@ -233,5 +239,10 @@ node scripts/harvest.mjs                                                    # wr
 node scripts/generate-marketplace.mjs                                       # rebuild marketplace.json
 node scripts/gate-pr.mjs [--max 10] [--dry-run]                             # pull requests for gated plugins
 node scripts/review.mjs list                                                # what waits for a review
-node scripts/review.mjs material|publish|merge --pr N                       # prepare, record, merge
+node scripts/review.mjs material                                            # what to read, for every one waiting
+node scripts/review.mjs plan                                                # batches, pull requests of their own, parts
+node scripts/review.mjs combine                                             # one file per job
+node scripts/review.mjs split                                               # the verdicts of the batches, one verdict.json each
+node scripts/review.mjs publish                                             # record every verdict
+node scripts/review.mjs merge                                               # merge every approved one
 ```

@@ -5,24 +5,29 @@
 // straight out of the pull request's commit.
 //
 //   node scripts/review.mjs list                       what is waiting for a review
-//   node scripts/review.mjs material --pr 12           what to read, under .harvest/reviews/12/
-//   node scripts/review.mjs show --pr 12 --path PATH   one more file of the pull request
-//   node scripts/review.mjs publish --pr 12            labels and comment from verdict.json
-//   node scripts/review.mjs merge --pr 12              merge exactly the commit that was reviewed
+//   node scripts/review.mjs material [--pr N]          what to read, under .harvest/reviews/N/ (every one waiting)
+//   node scripts/review.mjs show --pr N --path PATH   one more file of the pull request
+//   node scripts/review.mjs plan                       who reads what: batches, pull requests of their own, parts
+//   node scripts/review.mjs combine                    one file per job of the plan
+//   node scripts/review.mjs split                      the verdicts of the batches, one verdict.json each
+//   node scripts/review.mjs publish [--pr N]           labels and comment from verdict.json (every one ready)
+//   node scripts/review.mjs merge [--pr N]             merge exactly the commits that were reviewed (every approved one)
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { jobsOf, combine, plan, split } from './lib/batch.mjs';
 import { executableBlocks } from './lib/gate.mjs';
 import { LABELS, checkPr, ensureLabels, gh, prView, reviewComment, setLabels, upsertComment } from './lib/pr.mjs';
-import { decodeText, readJson, sha256 } from './lib/util.mjs';
+import { decodeText, readJson, sha256, writeJson } from './lib/util.mjs';
 
 const ROOT = fileURLToPath(new URL('..', import.meta.url)).replace(/\/$/, '');
 const MAX_FILE_CHARS = 80_000;
 const HIT_CONTEXT = 8;
 // gh cuts a list at --limit without saying so: a list that came back full is refused, not shown as whole.
 const LIST_LIMIT = 1000;
-const INSTRUCTION_FILE = /^(SKILL\.md|(agents|commands)\/.*\.md)$/;
+// What the plugin tells the agent: its skill, and the agents and commands it ships.
+const INSTRUCTION_FILE = /^(SKILL\.md|skills\/[^/]+\/SKILL\.md|(agents|commands)\/.*\.md)$/;
 const PIPELINE_CODE = /^(scripts\/.*\.mjs|\.github\/workflows\/.*\.ya?ml)$/;
 const BRANCH = /^gate\/([a-z0-9][a-z0-9._-]*)--(.+)$/;
 const TARGET_LABEL = { safe: LABELS.approved, unsafe: LABELS.rejected, inconclusive: LABELS.error };
@@ -38,7 +43,23 @@ const git = (cwd, args, encoding = 'utf8') => {
 const reviewsDirOf = (cwd) => join(cwd, '.harvest', 'reviews');
 const padded = (n) => `${String(n).padStart(4, ' ')}| `;
 const numbered = (text) => text.replace(/\n$/, '').split('\n').map((line, i) => `${padded(i + 1)}${line}`).join('\n');
-const clip = (text, max = MAX_FILE_CHARS) => (text.length > max ? `${text.slice(0, max)}\n… (truncated at ${max} characters: use "review.mjs show" to read the rest)` : text);
+// A long item is written in pages that fit, each cut at a line boundary: nothing is left out.
+function pages(text, max = MAX_FILE_CHARS) {
+  const out = [];
+  let page = [];
+  let size = 0;
+  for (const line of text.replace(/\n$/, '').split('\n')) {
+    if (page.length && size + line.length + 1 > max) {
+      out.push(page.join('\n'));
+      page = [];
+      size = 0;
+    }
+    page.push(line);
+    size += line.length + 1;
+  }
+  out.push(page.join('\n'));
+  return out;
+}
 
 // Model output is untrusted markdown: no HTML, no @mentions, bounded length.
 const clean = (text, max = 1000) => String(text ?? '').replace(/<[^>]*>/g, '').replace(/@/g, '`@`').slice(0, max);
@@ -73,16 +94,16 @@ export function pluginItems(entry, read, changed = []) {
     } else if (reason.hits) {
       items.push({ path, lang: `lines around the detector hits (${reason.hits.map((h) => h.id).join(', ')})`, text: excerpts(text, reason.hits.map((h) => h.line)) });
     } else {
-      items.push({ path, lang: reason.kind, text: numbered(clip(text)) });
+      items.push({ path, lang: reason.kind, text: numbered(text) });
     }
   }
-  // Nothing executable, but the source is untrusted: read what the plugin tells the agent.
-  if (!items.length) {
-    for (const path of changed.filter((p) => p.startsWith(`${at}/`) && INSTRUCTION_FILE.test(p.slice(at.length + 1))).sort()) {
-      const bytes = read(path);
-      const text = bytes ? decodeText(bytes) : null;
-      if (text !== null) items.push({ path, lang: 'instructions', text: numbered(clip(text)) });
-    }
+  // What the plugin tells the agent and no gate reason pointed at: everything from a discovered
+  // source waits for a review, code or not, and the gate may have seen only part of a skill.
+  const covered = new Set(items.map((item) => item.path));
+  for (const path of changed.filter((p) => p.startsWith(`${at}/`) && INSTRUCTION_FILE.test(p.slice(at.length + 1)) && !covered.has(p)).sort()) {
+    const bytes = read(path);
+    const text = bytes ? decodeText(bytes) : null;
+    if (text !== null) items.push({ path, lang: 'instructions', text: numbered(text) });
   }
   return items;
 }
@@ -107,7 +128,7 @@ export function collect({ changed, read }) {
     } else if (PIPELINE_CODE.test(path)) {
       const bytes = read(path);
       const text = bytes ? decodeText(bytes) : null;
-      if (text !== null) items.push({ path, lang: 'harvester code', text: numbered(clip(text)) });
+      if (text !== null) items.push({ path, lang: 'harvester code', text: numbered(text) });
     }
   }
   return { items, plugins };
@@ -144,12 +165,15 @@ export function material(pr, { cwd = ROOT, reviewsDir = reviewsDirOf(cwd) } = {}
   const dir = join(reviewsDir, pr);
   rmSync(dir, { recursive: true, force: true });
   mkdirSync(dir, { recursive: true });
-  const files = items.map((item, i) => {
-    const file = `${String(i + 1).padStart(2, '0')}-${item.path.replace(/[^\w.-]+/g, '_')}.txt`;
-    const truncated = item.text.length > MAX_FILE_CHARS;
-    writeFileSync(join(dir, file), `### FILE: ${item.path} (${item.lang})\n\n${clip(item.text)}\n`);
-    return { file, path: item.path, lang: item.lang, chars: item.text.length, ...(truncated ? { truncated: true } : {}) };
-  });
+  const files = [];
+  for (const item of items) {
+    pages(item.text).forEach((page, n, all) => {
+      const file = `${String(files.length + 1).padStart(2, '0')}-${item.path.replace(/[^\w.-]+/g, '_')}.txt`;
+      const lang = all.length > 1 ? `${item.lang} (page ${n + 1} of ${all.length})` : item.lang;
+      writeFileSync(join(dir, file), `### FILE: ${item.path} (${lang})\n\n${page}\n`);
+      files.push({ file, path: item.path, lang, chars: page.length });
+    });
+  }
   const manifest = { pr: Number(pr), sha, generatedAt: new Date().toISOString(), items: files, plugins: plugins.map(summaryOf) };
   writeFileSync(join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   return manifest;
@@ -330,6 +354,35 @@ export function merge(pr) {
   return 'merged';
 }
 
+// GitHub refuses a merge while it is still recomputing a pull request after another merge moved
+// main: that refusal deserves a pause and another try. Any other is the tool's own, and is reported.
+const TRANSIENT = /Base branch was modified/;
+
+// Every approved pull request, a few at a time. Each still goes through merge(), with every refusal it makes.
+async function mergeAll(numbers) {
+  let next = 0;
+  const failed = new Map();
+  const worker = async () => {
+    for (let number; (number = numbers[next++]) !== undefined;) {
+      for (let attempt = 1; ; attempt++) {
+        try {
+          merge(String(number));
+          break;
+        } catch (err) {
+          if (!TRANSIENT.test(err.message) || attempt === 8) {
+            failed.set(number, err.message);
+            break;
+          }
+          await new Promise((resolve) => setTimeout(resolve, 1500 * attempt));
+        }
+      }
+    }
+  };
+  await Promise.all([worker(), worker(), worker()]);
+  console.log(`merged ${numbers.length - failed.size} of ${numbers.length}`);
+  for (const [number, message] of failed) console.log(`#${number}: ${message}`);
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const value = (flag) => (args.includes(flag) ? args[args.indexOf(flag) + 1] : null);
@@ -343,23 +396,43 @@ async function main() {
     console.log(rows.length ? `\n${rows.length} pull requests. Details in .harvest/reviews/pending.json` : 'no open pull request carries the harvest label');
     return;
   }
-  const pr = checkPr(value('--pr'));
+  const reviewsDir = reviewsDirOf(ROOT);
+  const pr = value('--pr') ? checkPr(value('--pr')) : null;
   if (command === 'material') {
-    const manifest = material(pr);
-    for (const item of manifest.items) console.log(`${item.file}  ${item.path}  (${item.lang}, ${item.chars} caracteres)`);
-    console.log(`\ncommit ${manifest.sha.slice(0, 7)}, ${manifest.items.length} arquivos em .harvest/reviews/${pr}/`);
+    for (const number of pr ? [pr] : list().filter((r) => r.state === 'to review').map((r) => String(r.number))) {
+      const manifest = material(number);
+      for (const item of manifest.items) console.log(`${item.file}  ${item.path}  (${item.lang}, ${item.chars} caracteres)`);
+      console.log(`\ncommit ${manifest.sha.slice(0, 7)}, ${manifest.items.length} arquivos em .harvest/reviews/${number}/`);
+    }
+  } else if (command === 'plan') {
+    const { batches, own, other } = plan(list(), { reviewsDir });
+    const jobs = jobsOf({ batches, own });
+    writeJson(join(reviewsDir, 'plan.json'), { batches, own, other, jobs });
+    console.log(`${batches.length} lotes com ${batches.flat().length} materiais pequenos; ${own.length} para ler sozinhos, ${own.filter((o) => o.parts).length} deles em ${jobs.filter((job) => job.kind === 'part').length} partes`);
+    for (const job of jobs) console.log(`${job.kind.padEnd(5)} ${job.file}  ->  ${job.output}`);
+    if (other.length) console.log(`fora da espera: ${other.map((o) => `#${o.pr} ${o.state}`).join(', ')}`);
+  } else if (command === 'combine') {
+    for (const job of readJson(join(reviewsDir, 'plan.json')).jobs) console.log(combine(reviewsDir, job));
+  } else if (command === 'split') {
+    const { done, refused } = split(reviewsDir);
+    console.log(`verdict.json escrito para ${done.length} pull requests: ${done.sort((a, b) => a - b).map((n) => `#${n}`).join(', ')}`);
+    for (const line of refused) console.log(`deixado como está: ${line}`);
   } else if (command === 'show') {
     const path = value('--path');
+    if (!pr) throw new Error('--pr is required');
     if (!path) throw new Error('--path is required');
     console.log(show(pr, path));
   } else if (command === 'publish') {
-    const outcome = publish(pr);
-    console.log(renderComment(outcome));
-    console.log(`verdict: ${outcome.kind}`);
+    for (const number of pr ? [pr] : list().filter((r) => r.state === 'ready to publish').map((r) => String(r.number))) {
+      const outcome = publish(number);
+      if (pr) console.log(renderComment(outcome));
+      console.log(`#${number} verdict: ${outcome.kind}`);
+    }
   } else if (command === 'merge') {
-    console.log(merge(pr));
+    if (pr) console.log(merge(pr));
+    else await mergeAll(list().filter((r) => r.state === 'approved').map((r) => r.number));
   } else {
-    throw new Error('commands: list, material --pr N, show --pr N --path PATH, publish --pr N, merge --pr N');
+    throw new Error('commands: list, material [--pr N], show --pr N --path PATH, plan, combine, split, publish [--pr N], merge [--pr N]');
   }
 }
 

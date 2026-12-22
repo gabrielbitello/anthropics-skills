@@ -82,6 +82,19 @@ test('the material holds exactly what the gate reasons point at, and nothing of 
     'catalog/acme-mkt/writer.json': JSON.stringify(forced), 'plugins/acme-mkt/writer/agents/voice.md': '---\nname: voice\n---\nSpeak.', 'plugins/acme-mkt/writer/README.md': 'about',
   }) });
   assert.deepEqual(untrusted.items.map((i) => i.path), ['plugins/acme-mkt/writer/agents/voice.md']);
+
+  // The skill of a discovered source, under skills/ where the harvester puts it: all there is to read.
+  const nested = collect({ changed: ['catalog/acme-mkt/writer.json', 'plugins/acme-mkt/writer/skills/writer/SKILL.md', 'plugins/acme-mkt/writer/LICENSE'], read: readFrom({
+    'catalog/acme-mkt/writer.json': JSON.stringify(forced), 'plugins/acme-mkt/writer/skills/writer/SKILL.md': '---\nname: writer\n---\nWrite.', 'plugins/acme-mkt/writer/LICENSE': 'MIT',
+  }) });
+  assert.deepEqual(nested.items.map((i) => [i.path, i.lang]), [['plugins/acme-mkt/writer/skills/writer/SKILL.md', 'instructions']]);
+
+  // The gate saw the server and not the skill beside it: both are read.
+  const partial = { ...entry, gate: { decision: 'review', reasons: [{ kind: 'mcp', path: '.mcp.json' }] } };
+  const beside = collect({ changed: ['catalog/acme-mkt/runner.json', `${AT}/.mcp.json`, `${AT}/skills/other/SKILL.md`, `${AT}/README.md`], read: readFrom({
+    'catalog/acme-mkt/runner.json': JSON.stringify(partial), [`${AT}/.mcp.json`]: '{}', [`${AT}/skills/other/SKILL.md`]: '---\nname: other\n---\nProse only.',
+  }) });
+  assert.deepEqual(beside.items.map((i) => i.path), [`${AT}/.mcp.json`, `${AT}/skills/other/SKILL.md`]);
 });
 
 test('a file the pull request does not carry is skipped, not invented', () => {
@@ -111,6 +124,17 @@ test('material reads the files straight out of the pull request commit', (t) => 
   // A file outside the pull request diff is still readable, and nothing was checked out.
   assert.equal(show('7', 'README.md', { cwd: world.clone, reviewsDir }), '   1| # Base repository readme');
   assert.match(readFileSync(join(world.clone, 'README.md'), 'utf8'), /# Base/);
+});
+
+test('a file too long for one read comes in pages, and nothing is left out', (t) => {
+  const long = `${Array.from({ length: 3000 }, (_, i) => `echo line ${i} of a long script`).join('\n')}\n`;
+  const world = gitWorld(t, { ...prFiles, [`${AT}/scripts/run.sh`]: long });
+  const reviewsDir = join(world.clone, '.harvest', 'reviews');
+  const pages = material('7', { cwd: world.clone, reviewsDir }).items.filter((i) => i.path === `${AT}/scripts/run.sh`);
+  assert.deepEqual(pages.map((i) => i.lang), ['script (page 1 of 2)', 'script (page 2 of 2)']);
+  const body = (item) => readFileSync(join(reviewsDir, '7', item.file), 'utf8').split('\n').slice(2).join('\n').trimEnd();
+  assert.equal(pages.map(body).join('\n'), long.trimEnd().split('\n').map((line, i) => `${String(i + 1).padStart(4, ' ')}| ${line}`).join('\n'));
+  assert.match(body(pages[1]), /3000\| echo line 2999/);
 });
 
 test('list says what each open pull request is waiting for', (t) => {
