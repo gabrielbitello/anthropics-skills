@@ -1,0 +1,74 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/sched-ext",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "sched-ext",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "sched_ext skill for Linux CPU schedulers written in BPF. Use when enabling CONFIG_SCHED_CLASS_EXT, running scx schedulers such as scx_lavd or scx_bpfland, writing a custom BPF scheduler with dispatch ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/observability/sched-ext",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/observability/sched-ext",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/sched-ext/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "c",
+          "rust"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/sched-ext/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 87,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 93,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 202,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f566d91a04467c695462e9b1e2725321a0ec0e3f47b2721a7dbe5e2c4bfbca74",
+  "omittedFiles": 0,
+  "outputHash": "f85437829123a198d4f5f7c8df03ada2b57422e31d478e6cea93fa71d60d7f85",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:17.720Z"
+}
