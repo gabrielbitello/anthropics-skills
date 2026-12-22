@@ -1,0 +1,74 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/rust-no-std",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "rust-no-std",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Guide no_std Rust development for embedded and bare-metal targets. Use when writing #![no_std] crates, understanding core vs alloc vs std, implementing custom global allocators, selecting panic handle",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/rust/rust-no-std",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/rust/rust-no-std",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/rust-no-std/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "rust",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/rust-no-std/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 235,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "3817054c0755b21898c921a8c5e393652be993f5266913b6b2e95beab388ae1a",
+  "omittedFiles": 0,
+  "outputHash": "b14106476ef814b95fb5db6ce711e7f5aec6447b16aa3266029263bbc14dcaa6",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/rust-no-std/SKILL.md",
+      "detail": "user-invocable"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/rust-no-std/SKILL.md",
+      "detail": "triggers"
+    }
+  ],
+  "compatWarningsTotal": 2,
+  "harvestedAt": "2026-12-22T06:50:50.390Z"
+}
