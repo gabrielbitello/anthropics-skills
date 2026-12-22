@@ -1,0 +1,83 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/arm-sve",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "arm-sve",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "ARM SVE skill for scalable vector extension programming. Use when writing SVE intrinsics, predicate registers, VLA loops with svcnt, auto-vectorization with -march=armv9-a+sve2, or debugging SVE in GD",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/platform/arm-sve",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/platform/arm-sve",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/arm-sve/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/arm-sve/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 17,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 69,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 100,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 101,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 103,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fb9b7bb2ebb9d1d8403d1b78114c8b0f5f2f2fe0403598bad46236fef0841ecd",
+  "omittedFiles": 0,
+  "outputHash": "1e0e46692af45216d19ed6b4bef2b610f15c4977fb13d19957eb5da494f898d5",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:16.850Z"
+}
