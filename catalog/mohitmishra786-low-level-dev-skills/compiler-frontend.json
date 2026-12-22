@@ -1,0 +1,63 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/compiler-frontend",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "compiler-frontend",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Compiler frontend skill for lexing, parsing, and type checking. Use when building a lexer/parser, designing AST nodes, implementing symbol tables, type checking, error recovery, or emitting LLVM IR. A",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/compiler-internals/compiler-frontend",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/compiler-internals/compiler-frontend",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/compiler-frontend/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/compiler-frontend/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 81,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "303dcebc30d5b9f60aee10a97296183d0a1e9b7a0f5f9d655e8be57fcbb3f6b8",
+  "omittedFiles": 0,
+  "outputHash": "e1c4092575ed96baacdc9646e9e426198c7298891ff80ad972460a9ddf1c96fb",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:05.923Z"
+}
