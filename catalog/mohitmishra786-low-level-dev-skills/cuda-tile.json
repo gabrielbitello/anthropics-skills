@@ -1,0 +1,96 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/cuda-tile",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "cuda-tile",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "CUDA Tile skill for tile-based GPU kernels with cuTile Python and the CUDA Tile C++ API. Use when writing cuTile kernels with ct.load/ct.store/ct.mma, compiling C++ tile kernels with nvcc --enable-til",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/gpu/cuda-tile",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/gpu/cuda-tile",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/cuda-tile/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "bash",
+          "python",
+          "cpp"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": ".zcode-plugin/plugin.json",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 4,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/cuda-tile/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 3,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 16,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 42,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 50,
+            "detail": "nvcc"
+          },
+          {
+            "id": "build-native",
+            "line": 193,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 5
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "5c1d3ea63f32e2ccdad032895702be65288a3a8eba6b827d0bdad0e24aed46a5",
+  "omittedFiles": 0,
+  "outputHash": "8e99e7d053d08b57905e97e89ecd5843faf586a93015b47919d2fe4b746aba96",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:04.711Z"
+}
