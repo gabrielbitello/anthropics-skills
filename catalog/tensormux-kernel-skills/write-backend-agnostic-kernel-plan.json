@@ -1,0 +1,50 @@
+{
+  "id": "tensormux-kernel-skills/write-backend-agnostic-kernel-plan",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-backend-agnostic-kernel-plan",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/portability/write-backend-agnostic-kernel-plan",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/portability/write-backend-agnostic-kernel-plan",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/write-backend-agnostic-kernel-plan/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "cpp"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "88d6bc4baafda5ee7c9c0e34680a63128bcf5aaf10d0688c20b8a014929f4c0f",
+  "omittedFiles": 0,
+  "outputHash": "f320c58b3af2b6a5dea99e00803d03e8b63f8ddda3ef0f2a824a4f7a958a8405",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:29.027Z"
+}
