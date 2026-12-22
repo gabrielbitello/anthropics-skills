@@ -1,0 +1,917 @@
+{
+  "id": "cameronfreer-lean4-skills/lean4",
+  "sourceId": "cameronfreer-lean4-skills",
+  "name": "lean4",
+  "version": "4.12.0",
+  "upstreamVersion": "4.12.0",
+  "category": "developer-tools",
+  "description": "Unified Lean 4 plugin (draft, formalize, autoformalize, prove, autoprove, disprove, checkpoint, review, refactor, golf, learn, diagnose) — LSP-first, scripts fallback",
+  "source": {
+    "repo": "cameronfreer/lean4-skills",
+    "commit": "3f913c66251b8712bb58e6ce83a453fa96e3f94f",
+    "path": "plugins/lean4",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/cameronfreer/lean4-skills/tree/3f913c66251b8712bb58e6ce83a453fa96e3f94f/plugins/lean4",
+  "author": {
+    "name": "cameronfreer",
+    "url": "https://github.com/cameronfreer"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 12,
+    "agents": 4,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "hook",
+        "path": "hooks/codex-hooks.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "GUARDRAILS.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "MIGRATION.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/proof-golfer.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/proof-repair.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/sorry-filler-deep.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-analyze-let-usage"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-check-axioms-inline"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-checkpoint-mathlib-roots"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-cycle-tracker"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-disprove-artifact-txn"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-disprove-emit-artifact"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-disprove-method-probe"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-disprove-target-profile"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-disprove-target-resolve"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-file-baseline"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-find-exact-candidates"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-find-golfable"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-find-usages"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-preflight"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-project-context"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-run-persist"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-run-store"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-search-mathlib"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-smart-search"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-sorry-analyzer"
+      },
+      {
+        "kind": "script",
+        "path": "bin/lean4-skills-validate-review-output"
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/lean4/checkpoint.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/lean4/diagnose.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/lean4/draft.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/lean4/golf.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "commands/lean4/review.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "hooks/bootstrap.sh"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/guardrails.sh"
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "hooks/validate_user_prompt.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/__init__.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/coercions.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/formatter.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/parser.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/__init__.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/_common.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/autoformalize.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/autoprove.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/checkpoint.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/disprove.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/draft.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/formalize.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/learn.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/prove.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/specs/review.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/target_patterns.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/tokenizer.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/command_args/types.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/disprove_methods.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "lib/scripts/README.md",
+        "blocks": 14,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "lib/scripts/TESTING.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/analyze_let_usage.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/check_axioms_inline.sh"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/checkpoint_mathlib_roots.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/cycle_tracker.sh"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/disprove_artifact_txn.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/disprove_emit_artifact.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/disprove_method_probe.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/disprove_target_profile.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/disprove_target_resolve.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/file_baseline.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/find_exact_candidates.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/find_golfable.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/find_instances.sh"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/find_usages.sh"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/lean_code_view.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/minimize_imports.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/parse_command_args.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/parse_lean_errors.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/preflight_env.sh"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/project_context.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/review_validate.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/run_contract_validate.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/run_persistence.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/run_reuse.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/run_store.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/search_mathlib.sh"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/smart_search.sh"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/solver_cascade.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/sorry_analyzer.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/test_apply_exact_chains.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/tests/test_checkpoint_mathlib_roots.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/tests/test_file_baseline.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/tests/test_lean_code_view.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/tests/test_ordering.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/tests/test_project_context.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/tests/test_sorry_analyzer.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/try_exact_at_step.py"
+      },
+      {
+        "kind": "script",
+        "path": "lib/scripts/unused_declarations.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/axiom-elimination.md",
+        "blocks": 8,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/command-examples.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/compilation-errors.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/compiler-guided-repair.md",
+        "blocks": 12,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/cycle-engine.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/disprove-engine.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/ffi-interop.md",
+        "blocks": 1,
+        "langs": [
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/lean-lsp-server.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/lean-lsp-tools-api.md",
+        "blocks": 10,
+        "langs": [
+          "python",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/mathlib-guide.md",
+        "blocks": 15,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/mathlib-style.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/measure-theory.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/proof-golfing.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/proof-refactoring.md",
+        "blocks": 7,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/review-hook-schema.md",
+        "blocks": 2,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/sorry-filling.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/lean4/references/subagent-workflows.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "tools/lint_docs.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tools/lint_runtime_portability.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tools/release_notes.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tools/smoke_snippets.sh"
+      },
+      {
+        "kind": "script",
+        "path": "tools/test_contracts.sh"
+      },
+      {
+        "kind": "binary-build",
+        "path": "commands/lean4/diagnose.md",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 250,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "lib/scripts/checkpoint_mathlib_roots.py",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 140,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 140,
+            "detail": "es root"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "lib/scripts/run_store.py",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 1151,
+            "detail": "ignore rules"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "lib/scripts/tests/test_project_context.py",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 348,
+            "detail": "os.chmod("
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/lean4/SKILL.md",
+        "hits": [
+          {
+            "id": "chat-template-tokens",
+            "line": 357,
+            "detail": "[inst]"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/lean4/references/ffi-interop.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 118,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/lean4/references/measure-theory.md",
+        "hits": [
+          {
+            "id": "chat-template-tokens",
+            "line": 141,
+            "detail": "[inst]"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/lean4/references/run-store.md",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 94,
+            "detail": "ignore rules"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "tools/lint_docs.sh",
+        "hits": [
+          {
+            "id": "chat-template-tokens",
+            "line": 492,
+            "detail": "[inst]"
+          },
+          {
+            "id": "chat-template-tokens",
+            "line": 500,
+            "detail": "[inst]"
+          },
+          {
+            "id": "chat-template-tokens",
+            "line": 524,
+            "detail": "[inst]"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "tools/lint_runtime_portability.sh",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 291,
+            "detail": "chmod +x"
+          },
+          {
+            "id": "exec-bit",
+            "line": 330,
+            "detail": "chmod +x"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "tools/lint_runtime_portability.sh",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 303,
+            "detail": "bypass the guardrails"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "552be160a516946a1d398e17874c85a32f37251780b3c2a44f2e6fe907afb859",
+  "omittedFiles": 0,
+  "outputHash": "71666d6914459c4f128e171207ac08021b573acccffac2866ca870fb7c94b48e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 12
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/axiom-eliminator.md",
+      "line": 5,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/proof-golfer.md",
+      "line": 5,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/proof-repair.md",
+      "line": 5,
+      "detail": "model: sonnet"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/sorry-filler-deep.md",
+      "line": 5,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 125,
+      "detail": "~/.claude/plugins"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 126,
+      "detail": "~/.claude/plugins"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 127,
+      "detail": "~/.claude/plugins"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 152,
+      "detail": ".claude/tools"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 153,
+      "detail": ".claude/docs"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 154,
+      "detail": ".claude/lean4-"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 159,
+      "detail": "~/.claude/plugins"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 160,
+      "detail": "~/.claude/plugins"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 161,
+      "detail": "~/.claude/plugins"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 171,
+      "detail": ".claude/tools"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 172,
+      "detail": ".claude/docs"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 173,
+      "detail": ".claude/lean4-memories"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 175,
+      "detail": ".claude/tools"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 178,
+      "detail": ".claude/docs"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 181,
+      "detail": ".claude/lean4-memories"
+    },
+    {
+      "detector": "claude-path-unmapped",
+      "file": "commands/diagnose.md",
+      "line": 217,
+      "detail": "~/.claude/plugins"
+    }
+  ],
+  "compatWarningsTotal": 24,
+  "harvestedAt": "2026-12-22T06:51:34.588Z"
+}
