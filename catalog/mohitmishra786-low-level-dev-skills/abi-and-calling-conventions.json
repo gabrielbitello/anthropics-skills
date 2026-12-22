@@ -1,0 +1,63 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/abi-and-calling-conventions",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "abi-and-calling-conventions",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "ABI and calling conventions skill for cross-language boundaries. Use when explaining System V AMD64, ARM AAPCS, RISC-V psABI, stack frames, variadic calls, or FFI register rules. Activates on queries ",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/computer-architecture/abi-and-calling-conventions",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/abi-and-calling-conventions",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/abi-and-calling-conventions/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/abi-and-calling-conventions/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 85,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "44542b55a213ff957366db90a48f9e9b96ea3cace8e00b8d80894c9aa4799b25",
+  "omittedFiles": 0,
+  "outputHash": "600da4361791f60fc68effb46b512694caff3a421007a8a46a21d07a3c654c4e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:12.544Z"
+}
