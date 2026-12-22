@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/write-cuda-layernorm-kernel",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "write-cuda-layernorm-kernel",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/cuda/write-cuda-layernorm-kernel",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/write-cuda-layernorm-kernel",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f355e5c53a42769332c9ea72767f68a05410f0f7d240b4ec37b228529bdbbe6f",
+  "omittedFiles": 0,
+  "outputHash": "fbda8e1037558a162c9d0a0858de35fd80b2f78d3ff4eff902c6703b354f211c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:24.959Z"
+}
