@@ -1,0 +1,82 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/ebpf",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "ebpf",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "eBPF skill for Linux observability and networking. Use when writing eBPF programs with libbpf or bpftrace, attaching kprobes/tracepoints/XDP hooks, debugging verifier errors, working with eBPF maps, o",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/observability/ebpf",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/observability/ebpf",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/ebpf/SKILL.md",
+        "blocks": 14,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/ebpf/references/ebpf-map-types.md",
+        "blocks": 5,
+        "langs": [
+          "c",
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/ebpf/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 99,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 102,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 288,
+            "detail": "gcc"
+          }
+        ],
+        "total": 3
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b1ebe8d580623a1525292dbcee9404291d169891b2e07d13bd4b9117a4798b12",
+  "omittedFiles": 0,
+  "outputHash": "07d992e3859b7d40e6de1e25b9b17247132d0cca89f27a17074ed977ed999b13",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:17.273Z"
+}
