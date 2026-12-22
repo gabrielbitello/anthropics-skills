@@ -1,0 +1,63 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/numa-programming",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "numa-programming",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "NUMA programming skill for multi-socket memory locality. Use when detecting NUMA topology, binding processes with numactl, using libnuma API, building NUMA-aware data structures, or measuring remote a",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/allocators/numa-programming",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/allocators/numa-programming",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/numa-programming/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/numa-programming/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 101,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "1527f6eaa259ab8b52bf37aa5dd83168b62f47eaf5f0fb54bab82697f4b7e000",
+  "omittedFiles": 0,
+  "outputHash": "19b6050660bf3a895fd6c15a30e77c1dd23697f892c79e8b901392c9645e4ad8",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:19.717Z"
+}
