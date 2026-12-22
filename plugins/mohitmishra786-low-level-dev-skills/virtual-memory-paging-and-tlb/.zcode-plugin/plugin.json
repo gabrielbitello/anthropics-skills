@@ -1,0 +1,11 @@
+{
+  "name": "virtual-memory-paging-and-tlb",
+  "version": "0.1.0",
+  "description": "Virtual memory skill for paging, page tables, and TLB. Use when explaining page faults, multi-level page tables, TLB behavior, or virtual vs physical addressing. Activates on queries about virtual mem",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/virtual-memory-paging-and-tlb"
+}

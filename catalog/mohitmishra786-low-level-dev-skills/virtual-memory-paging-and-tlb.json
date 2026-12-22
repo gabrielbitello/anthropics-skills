@@ -1,0 +1,50 @@
+{
+  "id": "mohitmishra786-low-level-dev-skills/virtual-memory-paging-and-tlb",
+  "sourceId": "mohitmishra786-low-level-dev-skills",
+  "name": "virtual-memory-paging-and-tlb",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Virtual memory skill for paging, page tables, and TLB. Use when explaining page faults, multi-level page tables, TLB behavior, or virtual vs physical addressing. Activates on queries about virtual mem",
+  "source": {
+    "repo": "mohitmishra786/low-level-dev-skills",
+    "commit": "92ded2dd7e5bd291ad798571dfca5b226b229a2c",
+    "path": "skills/computer-architecture/virtual-memory-paging-and-tlb",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/mohitmishra786/low-level-dev-skills/tree/92ded2dd7e5bd291ad798571dfca5b226b229a2c/skills/computer-architecture/virtual-memory-paging-and-tlb",
+  "author": {
+    "name": "mohitmishra786",
+    "url": "https://github.com/mohitmishra786"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/virtual-memory-paging-and-tlb/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2d64666074685b41220367c8511c47105bb2539c04462c5547a1e2e0e0becc96",
+  "omittedFiles": 0,
+  "outputHash": "ff8c39eb4e4348c73c16a2cb4c9221e5755a8337868459c99b32887a9a145d67",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:13.403Z"
+}
