@@ -1,0 +1,42 @@
+{
+  "id": "tensormux-kernel-skills/debug-cuda-kernel-correctness",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "debug-cuda-kernel-correctness",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/cuda/debug-cuda-kernel-correctness",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/cuda/debug-cuda-kernel-correctness",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "206074daa3ad1e571615659c0524f72886f2f7144c5bacb3193c465b94685d81",
+  "omittedFiles": 0,
+  "outputHash": "807f52de6d1f412f327fe986c15884f9a7201fb3d4fd4181a7c254b2a48c4efd",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:24.110Z"
+}
