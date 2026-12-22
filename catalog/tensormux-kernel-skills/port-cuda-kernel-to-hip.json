@@ -1,0 +1,54 @@
+{
+  "id": "tensormux-kernel-skills/port-cuda-kernel-to-hip",
+  "sourceId": "tensormux-kernel-skills",
+  "name": "port-cuda-kernel-to-hip",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "",
+  "source": {
+    "repo": "tensormux/kernel-skills",
+    "commit": "7b7337a123f8711aa8e3d0452351d8fd30dde4b7",
+    "path": "skills/portability/port-cuda-kernel-to-hip",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/tensormux/kernel-skills/tree/7b7337a123f8711aa8e3d0452351d8fd30dde4b7/skills/portability/port-cuda-kernel-to-hip",
+  "author": {
+    "name": "tensormux",
+    "url": "https://github.com/tensormux"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "binary-build",
+        "path": "skills/port-cuda-kernel-to-hip/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 79,
+            "detail": "nvcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "e00da3d3f56836736bbf0b1406615d32cc253857c5b3c6c43713906e2587267e",
+  "omittedFiles": 0,
+  "outputHash": "871e75b283c3888ce0f32e80f127560ad9bddb46ed45cc271686e6c5c848dfc1",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-22T06:51:28.586Z"
+}
