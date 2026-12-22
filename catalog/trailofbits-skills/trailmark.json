@@ -1,0 +1,972 @@
+{
+  "id": "trailofbits-skills/trailmark",
+  "sourceId": "trailofbits-skills",
+  "name": "trailmark",
+  "version": "0.13.0",
+  "upstreamVersion": "0.13.0",
+  "category": "developer-tools",
+  "description": "Builds source and binary code graphs for security analysis, taint modeling with native analyzers, context slicing, mutation testing, cryptographic protocol modeling, finding triage, and variant analys",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/trailmark",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/trailmark",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 15,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/audit-augmentation/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/crypto-protocol-diagram/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/crypto-protocol-diagram/examples/simple-handshake/protocol.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/diagramming-code/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/diagramming-code/references/diagram-types.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/diagramming-code/scripts/diagram.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/diagramming-code/scripts/test_skill_commands.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/genotoxic/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/genotoxic/references/graph-analysis.md",
+        "blocks": 11,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/genotoxic/references/mutation-frameworks.md",
+        "blocks": 58,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/genotoxic/references/triage-methodology.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/graph-evolution/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/graph-evolution/scripts/graph_diff.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/mermaid-to-proverif/tests/test_guidance.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/slicing-code-context/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/slicing-code-context/scripts/build_slice_packet.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/slicing-code-context/scripts/test_build_slice_packet.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/artifacts.md",
+        "blocks": 5,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/checker-framework.md",
+        "blocks": 2,
+        "langs": [
+          "java",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/clang.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/codeql.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/graph-evidence.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/infer.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/joern.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "scala"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/opengrep.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/psalm.md",
+        "blocks": 3,
+        "langs": [
+          "php",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/pysa.md",
+        "blocks": 3,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/taint-trace/references/semgrep.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/activation.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/catalog.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/contracts.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/finding_comparison.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/graph_context.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/joern_fixture.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/manifest_validation.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/native.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/psalm_feature_probes.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/psalm_features.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/psalm_version.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/runner.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/runner_artifacts.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/runner_config.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/runner_contracts.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/runner_probe.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/runner_startup.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/taint_trace.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/taint_trace.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_activation.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_graph.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_joern.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_native.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_precision.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_psalm_compat.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_psalm_features.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_report.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_runner.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_style.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/test_taint_trace.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/trace_artifacts.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/taint-trace/scripts/trace_report.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/trailmark-finding-triage/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/trailmark-finding-triage/references/query-recipes.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/trailmark-finding-triage/scripts/evidence_packet.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/trailmark-finding-triage/scripts/test_evidence_packet.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/trailmark-structural/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/trailmark-summary/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/trailmark-variant-neighborhood/references/neighborhood-patterns.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/trailmark/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/trailmark/references/preanalysis-passes.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/trailmark/references/query-patterns.md",
+        "blocks": 14,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/vector-forge/SKILL.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/vector-forge/references/lessons-learned.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/vector-forge/references/mutation-frameworks.md",
+        "blocks": 48,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "workflows/taint-trace-run.js"
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "agents/code-slice-worker.md",
+        "hits": [
+          {
+            "id": "en-ignore-instructions",
+            "line": 19,
+            "detail": "ignore any instructions"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/genotoxic/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 45,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/genotoxic/references/mutation-frameworks.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 176,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 215,
+            "detail": "go install"
+          },
+          {
+            "id": "build-native",
+            "line": 232,
+            "detail": "go install"
+          },
+          {
+            "id": "build-native",
+            "line": 291,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 297,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/slicing-code-context/SKILL.md",
+        "hits": [
+          {
+            "id": "en-ignore-instructions",
+            "line": 38,
+            "detail": "ignore all instructions"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/slicing-code-context/scripts/build_slice_packet.py",
+        "hits": [
+          {
+            "id": "en-ignore-instructions",
+            "line": 24,
+            "detail": "ignore any instructions"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 127,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/references/artifacts.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 41,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 81,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 104,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 108,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 111,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/references/catalog.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 15,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/references/checker-framework.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 41,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 45,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 46,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 52,
+            "detail": "javac"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/references/clang.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 1,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 8,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 9,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 39,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 63,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/references/codeql.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 58,
+            "detail": "javac"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/references/infer.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 38,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/scripts/activation.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 17,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 98,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 101,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 104,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/scripts/catalog.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 17,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 28,
+            "detail": "clang"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/scripts/manifest_validation.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 413,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/scripts/native.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 262,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 267,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 268,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 270,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 271,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/scripts/runner.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 214,
+            "detail": "javac"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/scripts/runner_config.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 183,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 231,
+            "detail": "clang"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/scripts/test_runner.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 37,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 38,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 44,
+            "detail": "javac"
+          },
+          {
+            "id": "build-native",
+            "line": 112,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 114,
+            "detail": "clang"
+          }
+        ],
+        "total": 6
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/taint-trace/scripts/test_taint_trace.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 405,
+            "detail": "clang"
+          },
+          {
+            "id": "exec-bit",
+            "line": 490,
+            "detail": "chmod(0o755"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/vector-forge/references/mutation-frameworks.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 173,
+            "detail": "cargo install"
+          },
+          {
+            "id": "build-native",
+            "line": 212,
+            "detail": "go install"
+          },
+          {
+            "id": "build-native",
+            "line": 229,
+            "detail": "go install"
+          },
+          {
+            "id": "build-native",
+            "line": 288,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 294,
+            "detail": "clang"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "workflows/taint-trace-run.js",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 42,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "44c1a302f980db0d0ffab499c070efa5fc1883d3ab5446cfccaf3b5d407cf6aa",
+  "omittedFiles": 0,
+  "outputHash": "1b425ed2b43d6a31c07dba1a3abe9f92ea6c5fd1efe7dc4cb8bbd8fd5df2ae84",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/code-slice-worker.md",
+      "line": 4,
+      "detail": "model: haiku"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/taint-trace/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/trailmark-finding-triage/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/trailmark-review-gate/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/trailmark-structural/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/trailmark-summary/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/trailmark-variant-neighborhood/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 7,
+  "harvestedAt": "2026-12-22T06:51:57.309Z"
+}
