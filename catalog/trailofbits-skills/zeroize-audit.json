@@ -1,0 +1,610 @@
+{
+  "id": "trailofbits-skills/zeroize-audit",
+  "sourceId": "trailofbits-skills",
+  "name": "zeroize-audit",
+  "version": "0.4.2",
+  "upstreamVersion": "0.4.2",
+  "category": "developer-tools",
+  "description": "Detects missing or compiler-optimized zeroization of sensitive data with assembly and control-flow analysis",
+  "source": {
+    "repo": "trailofbits/skills",
+    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+    "path": "plugins/zeroize-audit",
+    "license": "CC-BY-SA-4.0"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/trailofbits/skills/tree/c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5/plugins/zeroize-audit",
+  "author": {
+    "name": "trailofbits",
+    "url": "https://github.com/trailofbits"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 11,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/0-preflight.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/1-mcp-resolver.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/2b-rust-source-analyzer.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/3-tu-compiler-analyzer.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/3b-rust-compiler-analyzer.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/4-report-assembler.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/5-poc-generator.md",
+        "blocks": 5,
+        "langs": [
+          "rust",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "agents/5b-poc-validator.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/prompts/system.md",
+        "blocks": 3,
+        "langs": [
+          "bash",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/references/compile-commands.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/references/detection-strategy.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/references/ir-analysis.md",
+        "blocks": 4,
+        "langs": [
+          "bash",
+          "c"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/references/mcp-analysis.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/references/poc-generation.md",
+        "blocks": 5,
+        "langs": [
+          "c",
+          "rust"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/references/rust-zeroization-patterns.md",
+        "blocks": 36,
+        "langs": [
+          "rust",
+          "c"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/analyze_asm.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/analyze_cfg.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/analyze_heap.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/analyze_ir_semantic.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/diff_ir.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/diff_rust_mir.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/emit_asm.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/emit_ir.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/emit_rust_asm.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/emit_rust_ir.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/emit_rust_mir.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/extract_compile_flags.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/generate_poc.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/mcp/apply_confidence_gates.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/mcp/check_mcp.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/mcp/normalize_mcp_evidence.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/scripts/check_llvm_patterns.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/scripts/check_mir_patterns.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/scripts/check_rust_asm.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/scripts/check_rust_asm_aarch64.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/scripts/check_rust_asm_x86.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/scripts/find_dangerous_apis.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/scripts/semantic_audit.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/track_dataflow.sh"
+      },
+      {
+        "kind": "script",
+        "path": "skills/zeroize-audit/tools/validate_rust_toolchain.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/workflows/phase-0-preflight.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/workflows/phase-1-source-analysis.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/workflows/phase-2-compiler-analysis.md",
+        "blocks": 4,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/zeroize-audit/workflows/phase-5-poc-validation.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 24,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 27,
+            "detail": "clang"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 98,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 248,
+            "detail": "clang"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/prompts/system.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 111,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 120,
+            "detail": "clang"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/references/compile-commands.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 16,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 23,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 72,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 77,
+            "detail": "cargo build"
+          },
+          {
+            "id": "build-native",
+            "line": 80,
+            "detail": "rustc"
+          }
+        ],
+        "total": 5
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/references/detection-strategy.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 78,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/references/ir-analysis.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 52,
+            "detail": "cargo rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 107,
+            "detail": "clang"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/references/mcp-analysis.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 18,
+            "detail": "cargo build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/references/poc-generation.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 268,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/references/rust-zeroization-patterns.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 777,
+            "detail": "rustc"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/tools/emit_asm.sh",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 7,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 13,
+            "detail": "clang"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/tools/emit_ir.sh",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 7,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 15,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 18,
+            "detail": "clang"
+          },
+          {
+            "id": "build-native",
+            "line": 58,
+            "detail": "clang"
+          }
+        ],
+        "total": 4
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/tools/emit_rust_asm.sh",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "cargo rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 136,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 160,
+            "detail": "cargo rustc"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/tools/emit_rust_ir.sh",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "cargo rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 117,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 135,
+            "detail": "cargo rustc"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/tools/emit_rust_mir.sh",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 14,
+            "detail": "cargo rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 122,
+            "detail": "rustc"
+          },
+          {
+            "id": "build-native",
+            "line": 140,
+            "detail": "cargo rustc"
+          }
+        ],
+        "total": 3
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/tools/extract_compile_flags.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 10,
+            "detail": "clang"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/zeroize-audit/tools/scripts/check_rust_asm_x86.py",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 12,
+            "detail": "rustc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "serena",
+        "command": "uvx"
+      }
+    ]
+  },
+  "rawHash": "c3568e2cd82d1916d71aff2caff47e988c36a38a89cf31b9bfef73094ba49251",
+  "omittedFiles": 0,
+  "outputHash": "031ed3e4699f04f46ebe592846259da5d366694de2f60df2360e13c8ee8ac096",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/zeroize-audit/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-22T06:51:59.499Z"
+}
