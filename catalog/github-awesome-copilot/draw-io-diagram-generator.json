@@ -1,0 +1,66 @@
+{
+  "id": "github-awesome-copilot/draw-io-diagram-generator",
+  "sourceId": "github-awesome-copilot",
+  "name": "draw-io-diagram-generator",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Use when creating, editing, or generating draw.io diagram files (.drawio, .drawio.svg, .drawio.png). Covers mxGraph XML authoring, shape libraries, style strings, flowcharts, system architecture, sequ",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/draw-io-diagram-generator",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/draw-io-diagram-generator",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/draw-io-diagram-generator/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/draw-io-diagram-generator/scripts/README.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/draw-io-diagram-generator/scripts/add-shape.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/draw-io-diagram-generator/scripts/validate-drawio.py"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ad446c36f6868c306e6fc750300eaff555c7b63fc4bbb1cfbea7c277d809703f",
+  "omittedFiles": 0,
+  "outputHash": "407b0f1762c5c0179423cde0114135f1d138251d0956213d973ed8f8221a3195",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:05.502Z"
+}
