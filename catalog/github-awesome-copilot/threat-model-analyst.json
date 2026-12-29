@@ -1,0 +1,42 @@
+{
+  "id": "github-awesome-copilot/threat-model-analyst",
+  "sourceId": "github-awesome-copilot",
+  "name": "threat-model-analyst",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Full STRIDE-A threat model analysis and incremental update skill for repositories and systems. Supports two modes: (1) Single analysis — full STRIDE-A threat model of a repository, producing architect",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/threat-model-analyst",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/threat-model-analyst",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "12c87d1e77304b0205d7f6aa3da8a412b36ad5aae2afa0de901ae1175e9c2065",
+  "omittedFiles": 0,
+  "outputHash": "cce3f76edc781ec32f1a7f8661ad219579efe60d22765c5b479eae5e8886df03",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:08.631Z"
+}
