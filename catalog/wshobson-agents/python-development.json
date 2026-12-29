@@ -1,0 +1,346 @@
+{
+  "id": "wshobson-agents/python-development",
+  "sourceId": "wshobson-agents",
+  "name": "python-development",
+  "version": "1.2.6",
+  "upstreamVersion": "1.2.6",
+  "category": "developer-tools",
+  "description": "Modern Python development with Python 3.12+, Django, FastAPI, async patterns, and production best practices",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "path": "plugins/python-development",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/python-development",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 16,
+    "commands": 1,
+    "agents": 3,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/python-development/python-scaffold.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "python",
+          "makefile"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/async-python-patterns/SKILL.md",
+        "blocks": 12,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/async-python-patterns/references/details.md",
+        "blocks": 13,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-anti-patterns/SKILL.md",
+        "blocks": 26,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-background-jobs/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-background-jobs/references/details.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-code-style/SKILL.md",
+        "blocks": 11,
+        "langs": [
+          "bash",
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-configuration/SKILL.md",
+        "blocks": 8,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-configuration/references/details.md",
+        "blocks": 7,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-design-patterns/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-design-patterns/references/details.md",
+        "blocks": 9,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-error-handling/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-error-handling/references/details.md",
+        "blocks": 4,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-observability/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-observability/references/details.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-packaging/references/advanced-patterns.md",
+        "blocks": 8,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-packaging/references/details.md",
+        "blocks": 7,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-performance-optimization/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-performance-optimization/references/advanced-patterns.md",
+        "blocks": 12,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-performance-optimization/references/details.md",
+        "blocks": 12,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-project-structure/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-resilience/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-resilience/references/details.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-resource-management/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-resource-management/references/details.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-testing-patterns/SKILL.md",
+        "blocks": 7,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-testing-patterns/references/advanced-patterns.md",
+        "blocks": 6,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-testing-patterns/references/details.md",
+        "blocks": 7,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-type-safety/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/python-type-safety/references/details.md",
+        "blocks": 8,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/uv-package-manager/SKILL.md",
+        "blocks": 15,
+        "langs": [
+          "bash",
+          "powershell"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/uv-package-manager/references/advanced-patterns.md",
+        "blocks": 18,
+        "langs": [
+          "bash",
+          "dockerfile"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/uv-package-manager/SKILL.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 61,
+            "detail": "cargo install"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2676fe400a95dd9af80b4dbc89476d459011f41cfb95f7910d8fe0614c1cbfd1",
+  "omittedFiles": 0,
+  "outputHash": "409e1a3826843cd163ceb3075816b51132b17df24f9fd81353654e0a56bc2c72",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/django-pro.md",
+      "line": 4,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/fastapi-pro.md",
+      "line": 4,
+      "detail": "model: opus"
+    },
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/python-pro.md",
+      "line": 4,
+      "detail": "model: opus"
+    }
+  ],
+  "compatWarningsTotal": 3,
+  "harvestedAt": "2026-12-29T01:45:38.196Z"
+}
