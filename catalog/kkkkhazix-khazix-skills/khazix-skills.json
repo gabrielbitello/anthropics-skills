@@ -1,0 +1,50 @@
+{
+  "id": "kkkkhazix-khazix-skills/khazix-skills",
+  "sourceId": "kkkkhazix-khazix-skills",
+  "name": "khazix-skills",
+  "version": "1.4.4",
+  "upstreamVersion": "1.4.4",
+  "category": "productivity",
+  "description": "Seven practical skills for multi-agent collaboration, goal setting, research, writing, project closeout and storage analysis.",
+  "source": {
+    "repo": "KKKKhazix/khazix-skills",
+    "commit": "ccc441b85914c02d72455ab00bbe0e79b755dcb3",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/KKKKhazix/khazix-skills/tree/ccc441b85914c02d72455ab00bbe0e79b755dcb3",
+  "author": {
+    "name": "KKKKhazix",
+    "url": "https://github.com/KKKKhazix"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "5e334c7a0184ad1c2f1f17bb008777bb41208473e70374235a2dcadb20eeaa67",
+  "omittedFiles": 0,
+  "outputHash": "e7da185db302ca60b86ace7f2db0e463b74b250d745702602a8d5a6def0a7a39",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T01:49:57.237Z"
+}
