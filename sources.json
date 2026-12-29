@@ -979,6 +979,46 @@
       "kind": "marketplace",
       "why": "Chinese community collection: multi-model collaboration and agent casting; 7 skills.",
       "discovered": true
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "kind": "marketplace",
+      "why": "Meta-marketplace of 33 themed bundles (game dev, systems, web, design, security, data, QA) pooling 3995 community skills; capped pending a look at what fits.",
+      "discovered": true
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "kind": "skills",
+      "paths": [
+        "skills"
+      ],
+      "why": "GitHub's curated community collection; 506 skills exist. The include list spans one skill per domain family (fabrication, frontend quality, security, SRE, CAD, compliance, git hygiene) and avoids single-contributor families (arize-*, gtm-*, react18/19-*, qdrant-*).",
+      "discovered": true,
+      "include": [
+        "skills/3d-printing",
+        "skills/anti-ui-slop",
+        "skills/architecture-blueprint-generator",
+        "skills/arch-linux-triage",
+        "skills/bug-reproduction-brief",
+        "skills/codeql",
+        "skills/conventional-commit",
+        "skills/draw-io-diagram-generator",
+        "skills/eval-driven-dev",
+        "skills/freecad-scripts",
+        "skills/gdpr-compliant",
+        "skills/incident-postmortem",
+        "skills/minecraft-plugin-development",
+        "skills/poka-yoke",
+        "skills/prompt-optimizer",
+        "skills/threat-model-analyst",
+        "skills/web-performance-investigation"
+      ]
+    },
+    {
+      "repo": "morluto/rea",
+      "kind": "marketplace",
+      "why": "The most-starred skills marketplace on GitHub: reverse engineering of apps, behavior and video; probing what fits the cap.",
+      "discovered": true
     }
   ],
   "blocked": {
