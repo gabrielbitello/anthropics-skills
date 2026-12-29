@@ -1,0 +1,11 @@
+{
+  "name": "postgres-mcp",
+  "version": "0.1.0",
+  "description": "Explains Postgres queries and tries hypothetical indexes; read-only unless the configuration is changed.",
+  "author": {
+    "name": "crystaldba",
+    "url": "https://github.com/crystaldba"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/crystaldba/postgres-mcp/tree/d5cce9ac5a61f39988cb2d231b09dd03ebfd1d65"
+}
