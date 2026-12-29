@@ -1,0 +1,11 @@
+{
+  "name": "bug-reproduction-brief",
+  "version": "0.1.0",
+  "description": "Turn a vague, intermittent, or environment-specific bug report into a minimal evidence-backed reproduction before proposing a fix.",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/bug-reproduction-brief"
+}
