@@ -1,0 +1,218 @@
+{
+  "id": "muratcankoylan-agent-skills-for-context-engineering/context-engineering",
+  "sourceId": "muratcankoylan-agent-skills-for-context-engineering",
+  "name": "context-engineering",
+  "version": "0.1.1",
+  "upstreamVersion": "3.0.0-rc.4",
+  "category": "developer-tools",
+  "description": "Trace missing evidence, steer running agents, recover interrupted work and evaluate outcomes.",
+  "source": {
+    "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "commit": "0129d834c3f03effb7567ab54560ab67c5aa4048",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/0129d834c3f03effb7567ab54560ab67c5aa4048",
+  "author": {
+    "name": "muratcankoylan",
+    "url": "https://github.com/muratcankoylan"
+  },
+  "components": {
+    "skills": 25,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/advanced-evaluation/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/advanced-evaluation/scripts/evaluation_example.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/bdi-mental-states/references/sparql-competency.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/context-compression/references/evaluation-framework.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-compression/scripts/compression_evaluator.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-compression/tests/test_compression_evaluator.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-degradation/scripts/degradation_detector.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/context-fundamentals/references/context-components.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-fundamentals/scripts/context_manager.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/context-optimization/scripts/compaction.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/evaluation/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/evaluation/scripts/evaluator.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/filesystem-context/references/implementation-patterns.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/filesystem-context/scripts/filesystem_context.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/hosted-agents/references/infrastructure-patterns.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/hosted-agents/scripts/sandbox_manager.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/memory-systems/references/implementation.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/memory-systems/scripts/memory_store.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/mid-run-steering/references/steering.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/mid-run-steering/scripts/replan.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/multi-agent-patterns/references/frameworks.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/multi-agent-patterns/scripts/coordination.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/multi-agent-patterns/tests/test_coordination.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/project-development/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/project-development/references/pipeline-patterns.md",
+        "blocks": 1,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/project-development/scripts/pipeline_template.py"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/retrieval-diagnostics/SKILL.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/retrieval-diagnostics/scripts/audit_retrieval.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/tool-design/scripts/description_generator.py"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "971690f4ef5ed0b87f2f94b95f76e25f12a26f4a82a3404c34044b0e5e91c689",
+  "omittedFiles": 0,
+  "outputHash": "9a42a661b9e8e0e4ce7808d9ed247c295bcef9ff186aac4d2978af29843f1523",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T01:49:02.815Z"
+}
