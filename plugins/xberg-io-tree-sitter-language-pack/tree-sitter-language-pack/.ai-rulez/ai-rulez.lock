@@ -1,0 +1,50 @@
+# ai-rulez.lock: pins remote includes, installed skills and authored content. Commit this file.
+# Refresh it with `ai-rulez lock`; `ai-rulez generate --locked` fails when it is stale.
+
+version = 1
+ai_rulez_version = '5.20.0'
+scope = 'all'
+outputs_pinned = true
+tree = 'sha256:2eb9f9bc4f315d6095e5b78164c66f0cfa7d727d149410e27e01740058c131a2'
+
+[[item]]
+kind = 'skill'
+id = 'tree-sitter-language-pack'
+path = 'skills/tree-sitter-language-pack'
+digest = 'sha256:736deca9bc4be8047a554896f2485e8f4428d1279e477b998bc6fea5a240be9f'
+
+[[item]]
+kind = 'skill'
+id = 'tree-sitter-language-pack-chunking-for-llms'
+path = 'skills/tree-sitter-language-pack-chunking-for-llms'
+digest = 'sha256:7e05bd46112694de61eba4d85404e371eb7af8ea0c79d105e5151e7d8debd0ec'
+
+[[item]]
+kind = 'skill'
+id = 'tree-sitter-language-pack-detecting-languages'
+path = 'skills/tree-sitter-language-pack-detecting-languages'
+digest = 'sha256:bf49879f26372ebf916476ddf316b6e20131297efe575294cf672e17a569261b'
+
+[[item]]
+kind = 'skill'
+id = 'tree-sitter-language-pack-extracting-code-structure'
+path = 'skills/tree-sitter-language-pack-extracting-code-structure'
+digest = 'sha256:0ed0248853ac9c71eacde30a8988d9163d7ef838cdd59f1aa9945a8dddef1078'
+
+[[item]]
+kind = 'skill'
+id = 'tree-sitter-language-pack-managing-parsers'
+path = 'skills/tree-sitter-language-pack-managing-parsers'
+digest = 'sha256:76182dbc9d785ace37ab3d73d5c7466a1ac3d043ea9af982cb932d5cea9d04ff'
+
+[[item]]
+kind = 'skill'
+id = 'tree-sitter-language-pack-parsing-source'
+path = 'skills/tree-sitter-language-pack-parsing-source'
+digest = 'sha256:8b8f40a9b811b39008bf12575c4d5194e9ab4b53935357920f6cc41ac622aad1'
+
+[[item]]
+kind = 'skill'
+id = 'tree-sitter-language-pack-using-the-mcp-server'
+path = 'skills/tree-sitter-language-pack-using-the-mcp-server'
+digest = 'sha256:e2fa1c01b165c9073b609518319cf6bcafac73ea5e970ecdef319b592f97a8ec'
