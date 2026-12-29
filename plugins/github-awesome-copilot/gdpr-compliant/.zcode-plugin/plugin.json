@@ -1,0 +1,11 @@
+{
+  "name": "gdpr-compliant",
+  "version": "0.1.0",
+  "description": "Apply GDPR-compliant engineering practices across your codebase. Use this skill whenever you are designing APIs, writing data models, building authentication flows, implementing logging, handling user",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/gdpr-compliant"
+}

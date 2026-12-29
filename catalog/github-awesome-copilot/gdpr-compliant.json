@@ -1,0 +1,50 @@
+{
+  "id": "github-awesome-copilot/gdpr-compliant",
+  "sourceId": "github-awesome-copilot",
+  "name": "gdpr-compliant",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "legal",
+  "description": "Apply GDPR-compliant engineering practices across your codebase. Use this skill whenever you are designing APIs, writing data models, building authentication flows, implementing logging, handling user",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/gdpr-compliant",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/gdpr-compliant",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/gdpr-compliant/references/data-rights.md",
+        "blocks": 1,
+        "langs": [
+          "sql"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "8e023fb1380989b55c5646b70759dcc0a4fda7bf07d72f6d8377ca48ef41e01d",
+  "omittedFiles": 0,
+  "outputHash": "28f60812e99a3c585967987c1b105003b7181aec42888c40d1abaa2860325b55",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:06.673Z"
+}
