@@ -1,0 +1,42 @@
+{
+  "id": "github-awesome-copilot/web-performance-investigation",
+  "sourceId": "github-awesome-copilot",
+  "name": "web-performance-investigation",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Audit web performance experiments and choose a first optimization from traces. Use for matched control and treatment runs, startup and readiness critical paths, Web Vitals tradeoffs, or lazy-loading d",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/web-performance-investigation",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/web-performance-investigation",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "b6f95584487e0ca5a83e5fd5cc526cab1630f25ad9719414d9451b2e52f4d9c1",
+  "omittedFiles": 0,
+  "outputHash": "84114804cb14d78cfed8b43aeb3f6f67595d37de7382e8a3a12cc62bda719704",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:08.940Z"
+}
