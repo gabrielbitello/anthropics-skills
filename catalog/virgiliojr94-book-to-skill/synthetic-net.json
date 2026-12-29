@@ -1,0 +1,42 @@
+{
+  "id": "virgiliojr94-book-to-skill/synthetic-net",
+  "sourceId": "virgiliojr94-book-to-skill",
+  "name": "synthetic-net",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Synthetic fixture.",
+  "source": {
+    "repo": "virgiliojr94/book-to-skill",
+    "commit": "263b0dfa0409ebd077659d126eb2e7769aa338c5",
+    "path": "docs/articles/fixtures/fidelity-gate/skill/SKILL.md",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/virgiliojr94/book-to-skill/tree/263b0dfa0409ebd077659d126eb2e7769aa338c5/docs/articles/fixtures/fidelity-gate/skill/SKILL.md",
+  "author": {
+    "name": "virgiliojr94",
+    "url": "https://github.com/virgiliojr94"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c934ccfebc502cb6d1cd170bc345919c13c750146612ceb1cab6f5416fdf0932",
+  "omittedFiles": 0,
+  "outputHash": "2aae52e6b924c43aaa0bef7c55d0bc122be5d3c1c4597d91317e40729358b172",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T01:49:50.087Z"
+}
