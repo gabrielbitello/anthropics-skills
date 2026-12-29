@@ -1,0 +1,307 @@
+{
+  "id": "phuryn-product-engineering/agent-teams",
+  "sourceId": "phuryn-product-engineering",
+  "name": "agent-teams",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Work with other coding agents as partners: brief any delegate with the why, and drive the Codex CLI, the Grok CLI or Claude Code headless from another agent as a peer, builder or fresh reviewer, Googl",
+  "source": {
+    "repo": "phuryn/product-engineering",
+    "commit": "4ab262f89183eb571e04ed7e46df9a743639fe8c",
+    "path": "agent-teams",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/phuryn/product-engineering/tree/4ab262f89183eb571e04ed7e46df9a743639fe8c/agent-teams",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/delegation/references/claude-code.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/delegation/references/claude-troubleshooting.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/delegation/references/codex-manual-review.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/delegation/references/codex.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/delegation/references/deepseek.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/delegation/references/gemini.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/delegation/references/grok.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/delegation/references/muse.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/delegation/references/vibe.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/delegation/scripts/agy.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/delegation/scripts/claude_agent.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/delegation/scripts/codex.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/delegation/scripts/deck_check.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/delegation/scripts/slow_start.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/delegation/scripts/test_agy.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/delegation/scripts/test_claude_agent.py"
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "skills/delegation/references/codex.md",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 34,
+            "detail": "lift the restriction"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/delegation/scripts/agy.py",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 795,
+            "detail": "os.chmod("
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/delegation/scripts/test_agy.py",
+        "hits": [
+          {
+            "id": "exec-bit",
+            "line": 325,
+            "detail": "chmod(0o755"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "964ebc01d06588e6b4f757846d68c2ce0cd8e0a72899fefd95ae81588b2ace67",
+  "omittedFiles": 0,
+  "outputHash": "06207a696a642ae7daf2a8e5798c218a269b013a9b3726d32e12e42b156a7963",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/references/claude-code.md",
+      "line": 102,
+      "detail": "CLAUDE_CODE_DISABLE_AUTO_MEMORY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/references/claude-code.md",
+      "line": 102,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/references/claude-troubleshooting.md",
+      "line": 63,
+      "detail": "CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/references/claude-troubleshooting.md",
+      "line": 72,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/references/claude-troubleshooting.md",
+      "line": 75,
+      "detail": "CLAUDECODE"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/references/claude-troubleshooting.md",
+      "line": 75,
+      "detail": "CLAUDE_CODE_CHILD_SESSION"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 136,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 422,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 505,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 506,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 506,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 570,
+      "detail": "CLAUDE_CODE_DISABLE_AUTO_MEMORY"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 572,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 574,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 575,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 576,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/claude_agent.py",
+      "line": 577,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/test_claude_agent.py",
+      "line": 61,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/test_claude_agent.py",
+      "line": 124,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "claude-code-env",
+      "file": "skills/delegation/scripts/test_claude_agent.py",
+      "line": 128,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    }
+  ],
+  "compatWarningsTotal": 20,
+  "harvestedAt": "2026-12-29T01:46:07.068Z"
+}
