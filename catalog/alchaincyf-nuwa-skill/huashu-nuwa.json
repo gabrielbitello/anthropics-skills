@@ -1,0 +1,54 @@
+{
+  "id": "alchaincyf-nuwa-skill/huashu-nuwa",
+  "sourceId": "alchaincyf-nuwa-skill",
+  "name": "huashu-nuwa",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "| 女娲造人：输入人名/主题/甚至只是模糊需求，自动深度调研→思维框架提炼→生成可运行的人物Skill。 两种入口：(1)明确人名→直接蒸馏 (2)模糊需求→诊断推荐→再蒸馏。 触发词：「造skill」「蒸馏XX」「女娲」「造人」「XX的思维方式」「做个XX视角」「更新XX的skill」「升级XX的skill」。 模糊需求也触发：「我想提升决策质量」「有没有一种思维方式能帮我...」「我需要一个思",
+  "source": {
+    "repo": "alchaincyf/nuwa-skill",
+    "commit": "9ea3fb2512db53860639acce36ac04873073a720",
+    "path": "SKILL.md",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/alchaincyf/nuwa-skill/tree/9ea3fb2512db53860639acce36ac04873073a720/SKILL.md",
+  "author": {
+    "name": "alchaincyf",
+    "url": "https://github.com/alchaincyf"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "2fe215cdecf9fa37f8cadd8b9f086fd7916477b8159f64c9822bf5a7ea08a918",
+  "omittedFiles": 0,
+  "outputHash": "ec0c526c52b373dc3bbeb7a3cea9ef7b29aebc9dd8a514a054c3b16056334d0c",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "project-component-dirs",
+      "file": "agents/huashu-nuwa.md",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "agents/huashu-nuwa.md",
+      "detail": "metadata"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-29T01:49:55.356Z"
+}
