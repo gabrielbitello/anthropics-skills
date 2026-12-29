@@ -1,0 +1,128 @@
+{
+  "id": "wshobson-agents/javascript-typescript",
+  "sourceId": "wshobson-agents",
+  "name": "javascript-typescript",
+  "version": "1.2.7",
+  "upstreamVersion": "1.2.7",
+  "category": "developer-tools",
+  "description": "JavaScript and TypeScript development with ES6+, Node.js, React, and modern web frameworks",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "path": "plugins/javascript-typescript",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/javascript-typescript",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 1,
+    "agents": 2,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "commands/javascript-typescript/typescript-scaffold.md",
+        "blocks": 6,
+        "langs": [
+          "bash",
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/javascript-testing-patterns/SKILL.md",
+        "blocks": 9,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/javascript-testing-patterns/references/advanced-testing-patterns.md",
+        "blocks": 10,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-javascript-patterns/references/advanced-patterns.md",
+        "blocks": 11,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/modern-javascript-patterns/references/details.md",
+        "blocks": 14,
+        "langs": [
+          "javascript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/nodejs-backend-patterns/references/advanced-patterns.md",
+        "blocks": 7,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/nodejs-backend-patterns/references/details.md",
+        "blocks": 11,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/typescript-advanced-types/SKILL.md",
+        "blocks": 13,
+        "langs": [
+          "typescript"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/typescript-advanced-types/references/details.md",
+        "blocks": 12,
+        "langs": [
+          "typescript"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "f2a2ae8653ac44bd023814520ee08c584199d2166b7886adbe3ab1e7153ae785",
+  "omittedFiles": 0,
+  "outputHash": "88e730e3691e56163dc9502e15059e820bd8d16d0a05009224841b716baad386",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [
+    {
+      "rule": "commands-namespace",
+      "file": "commands/",
+      "count": 1
+    }
+  ],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/typescript-pro.md",
+      "line": 4,
+      "detail": "model: opus"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-29T01:45:38.800Z"
+}
