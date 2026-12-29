@@ -1,0 +1,42 @@
+{
+  "id": "github-awesome-copilot/bug-reproduction-brief",
+  "sourceId": "github-awesome-copilot",
+  "name": "bug-reproduction-brief",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Turn a vague, intermittent, or environment-specific bug report into a minimal evidence-backed reproduction before proposing a fix.",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/bug-reproduction-brief",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/bug-reproduction-brief",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "debcd987c353154b1a137dd2942b3bd83d7c2f7753ba03c596c32161a4ee9a0a",
+  "omittedFiles": 0,
+  "outputHash": "627d546a9978c08f2d49282175c9c0e1aaa2427a039e22f6c67d779e1f79e860",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:04.743Z"
+}
