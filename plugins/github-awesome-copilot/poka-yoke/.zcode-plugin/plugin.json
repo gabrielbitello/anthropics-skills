@@ -1,0 +1,11 @@
+{
+  "name": "poka-yoke",
+  "version": "0.1.0",
+  "description": "Mistake-proof code so misuse cannot be expressed, rather than warning against it. Use when designing an interface, schema, or state machine and the user wants it hard to get wrong (\"make invalid state",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/poka-yoke"
+}

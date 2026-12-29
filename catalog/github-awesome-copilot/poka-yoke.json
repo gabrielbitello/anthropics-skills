@@ -1,0 +1,86 @@
+{
+  "id": "github-awesome-copilot/poka-yoke",
+  "sourceId": "github-awesome-copilot",
+  "name": "poka-yoke",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Mistake-proof code so misuse cannot be expressed, rather than warning against it. Use when designing an interface, schema, or state machine and the user wants it hard to get wrong (\"make invalid state",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/poka-yoke",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/poka-yoke",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/poka-yoke/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "python",
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/poka-yoke/references/lang-python.md",
+        "blocks": 7,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/poka-yoke/references/lang-rust-go.md",
+        "blocks": 6,
+        "langs": [
+          "rust",
+          "go"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/poka-yoke/references/lang-typescript.md",
+        "blocks": 6,
+        "langs": [
+          "ts"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/poka-yoke/scripts/detect_hazards.py"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "d0f2b785e21047d18e293a7867607368cee8c6795fabc655e443df267450cbf8",
+  "omittedFiles": 0,
+  "outputHash": "c0133c2431c7fb51268c98424493095b9df4804134b7782025009a4c128c4f0a",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/poka-yoke/SKILL.md",
+      "detail": "compatibility"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-29T02:09:07.570Z"
+}
