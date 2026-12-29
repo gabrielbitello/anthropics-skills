@@ -1,0 +1,328 @@
+{
+  "id": "localixai-plugins/rethink-anything",
+  "sourceId": "localixai-plugins",
+  "name": "rethink-anything",
+  "version": "0.3.1",
+  "upstreamVersion": "0.3.1",
+  "category": "developer-tools",
+  "description": "Algorithmic analysis for any system: your agent finds what limits it and what others have tried, redesigns it on every level from the algorithm to the hardware, and keeps only what a judge with no mod",
+  "source": {
+    "repo": "localixai/plugins",
+    "commit": "6c248fd8c36569e0f10a1693f37eadd7280ee62f",
+    "path": "experimental/rethink-anything",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/localixai/plugins/tree/6c248fd8c36569e0f10a1693f37eadd7280ee62f/experimental/rethink-anything",
+  "author": {
+    "name": "localixai",
+    "url": "https://github.com/localixai"
+  },
+  "icon": ".claude-plugin/icon.png",
+  "components": {
+    "skills": 6,
+    "commands": 0,
+    "agents": 3,
+    "hooks": 1,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "bench/replay.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "bin/scout"
+      },
+      {
+        "kind": "inline-code",
+        "path": "docs/getting-started.md",
+        "blocks": 2,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "docs/how-it-judges.md",
+        "blocks": 1,
+        "langs": [
+          "sh"
+        ]
+      },
+      {
+        "kind": "hook",
+        "path": "hooks/hooks.json"
+      },
+      {
+        "kind": "script",
+        "path": "lib/answers.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/budget.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/config.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/figures.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/finish.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/git.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/hook.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/inputs.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/judge.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/known/elsewhere.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/known/find.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/known/github.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/known/quota.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/known/store.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/known/text.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/known/tried.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/lanes.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/levels.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/limits.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/lines.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/lock.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/page.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/plain.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/race.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/report.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/rivals.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/rules.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/run.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/start.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/stats.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/store.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/text.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/traps.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "lib/words.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/check"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/rethink.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/scout.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/session.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "scripts/stop.mjs"
+      },
+      {
+        "kind": "script",
+        "path": "templates/page/page.js"
+      },
+      {
+        "kind": "prompt-injection",
+        "path": "lib/git.mjs",
+        "hits": [
+          {
+            "id": "en-ignore-rules",
+            "line": 123,
+            "detail": "ignore rules"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "1836f4e0e54ddb78e22fefd9d911bcb5fced6a0741c76e032f5db937dd7b3c88",
+  "omittedFiles": 0,
+  "outputHash": "ae536c608e3c819691ccf13e5bdb3b52127dd82f23f39f3d9785bff5a4ca3616",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-path-unmapped",
+      "file": "skills/start/SKILL.md",
+      "line": 154,
+      "detail": ".claude/worktrees"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "agents/builder.md",
+      "detail": "isolation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/look/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/look/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/show/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/show/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/start/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/start/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/start/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/status/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/status/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/stop/SKILL.md",
+      "detail": "disable-model-invocation"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/stop/SKILL.md",
+      "detail": "allowed-tools"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/study/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/study/SKILL.md",
+      "detail": "allowed-tools"
+    }
+  ],
+  "compatWarningsTotal": 15,
+  "harvestedAt": "2026-12-29T01:47:04.107Z"
+}
