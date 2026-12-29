@@ -1,0 +1,75 @@
+{
+  "id": "phuryn-product-engineering/product",
+  "sourceId": "phuryn-product-engineering",
+  "name": "product",
+  "version": "0.1.2",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Decide what to build before building it: find where the work stands, research an idea and propose hypotheses with their sources in one artifact with key screens, then competitors and segments, the val",
+  "source": {
+    "repo": "phuryn/product-engineering",
+    "commit": "4ab262f89183eb571e04ed7e46df9a743639fe8c",
+    "path": "product",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/phuryn/product-engineering/tree/4ab262f89183eb571e04ed7e46df9a743639fe8c/product",
+  "author": {
+    "name": "phuryn",
+    "url": "https://github.com/phuryn"
+  },
+  "components": {
+    "skills": 9,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/newcomer-check/scripts/newcomer_check.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/newcomer-check/scripts/test_newcomer_check.py"
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fdbb5141ce6a82e539f92410b7f61c176299279867b2dd009b8768231b0483ca",
+  "omittedFiles": 0,
+  "outputHash": "c4a7699e6aedfd44027323e27d6d0b88f95698723a022af04f86c5758af3b554",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "skills/newcomer-check/scripts/newcomer_check.py",
+      "line": 295,
+      "detail": "CLAUDE_CODE_EFFORT_LEVEL"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/start-here/SKILL.md",
+      "detail": "argument-hint"
+    },
+    {
+      "detector": "frontmatter-key-ignored",
+      "file": "skills/start-here/SKILL.md",
+      "detail": "disable-model-invocation"
+    }
+  ],
+  "compatWarningsTotal": 3,
+  "harvestedAt": "2026-12-29T01:46:04.582Z"
+}
