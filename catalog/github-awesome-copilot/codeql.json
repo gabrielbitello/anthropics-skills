@@ -1,0 +1,107 @@
+{
+  "id": "github-awesome-copilot/codeql",
+  "sourceId": "github-awesome-copilot",
+  "name": "codeql",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Comprehensive guide for setting up and configuring CodeQL code scanning via GitHub Actions workflows and the CodeQL CLI. This skill should be used when users need help with code scanning configuration",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/codeql",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/codeql",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/codeql/SKILL.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/codeql/references/cli-commands.md",
+        "blocks": 10,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/codeql/references/troubleshooting.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/codeql/references/cli-commands.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 65,
+            "detail": "gradlew build"
+          }
+        ],
+        "total": 1
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/codeql/references/compiled-languages.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 51,
+            "detail": "gcc"
+          },
+          {
+            "id": "build-native",
+            "line": 118,
+            "detail": "go build"
+          }
+        ],
+        "total": 2
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/codeql/references/troubleshooting.md",
+        "hits": [
+          {
+            "id": "build-native",
+            "line": 25,
+            "detail": "gcc"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "c414cfcc972c479b6be5c6f928ba997c7bd92d2877d6ab25264633d1aeee36a5",
+  "omittedFiles": 0,
+  "outputHash": "19cd12255df37fd4bb653d41edefa85ceffc7f1a4d53e66abbcae194c42ef461",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:05.006Z"
+}
