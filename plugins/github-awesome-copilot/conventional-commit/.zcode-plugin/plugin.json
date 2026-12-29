@@ -1,0 +1,11 @@
+{
+  "name": "conventional-commit",
+  "version": "0.1.0",
+  "description": "Prompt and workflow for generating conventional commit messages using a structured XML format. Guides users to create standardized, descriptive commit messages in line with the Conventional Commits sp",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/conventional-commit"
+}
