@@ -1,0 +1,26 @@
+{
+  "name": "itr-wala",
+  "owner": {
+    "name": "Karan Bansal",
+    "email": "karan@karanbansal.in",
+    "url": "https://github.com/karanb192"
+  },
+  "metadata": {
+    "description": "itr-wala - file Indian income tax returns from your terminal"
+  },
+  "plugins": [
+    {
+      "name": "itr-wala",
+      "description": "File FY 2025-26 Indian ITRs or plan FY 2026-27 advance tax: reads documents, compares regimes, reconciles TDS and plans advance tax. You always pay, submit and e-verify yourself.",
+      "source": "./",
+      "category": "productivity",
+      "tags": [
+        "india",
+        "tax",
+        "itr",
+        "finance",
+        "advance-tax"
+      ]
+    }
+  ]
+}
