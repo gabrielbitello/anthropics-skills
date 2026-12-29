@@ -1,0 +1,54 @@
+{
+  "id": "github-awesome-copilot/anti-ui-slop",
+  "sourceId": "github-awesome-copilot",
+  "name": "anti-ui-slop",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "legal",
+  "description": "Stop coding agents from shipping generic UI. Use UIZZE''s 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cover required states, and run a hard finish",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/anti-ui-slop",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/anti-ui-slop",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "prompt-injection",
+        "path": "skills/anti-ui-slop/references/uizze-reference-policy.md",
+        "hits": [
+          {
+            "id": "en-hide-from-user",
+            "line": 9,
+            "detail": "never tell the user"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "ecab967196a6e487a5e1e98772cfea4ec930e8fc43f7943b199d93a3449c09dc",
+  "omittedFiles": 0,
+  "outputHash": "8889a73b849696387614c9230eef981470540f8849551918aa997f5800479407",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:04.104Z"
+}
