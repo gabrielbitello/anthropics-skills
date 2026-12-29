@@ -1,0 +1,61 @@
+{
+  "id": "geezoria-flstudiomcp/flstudio-mcp",
+  "sourceId": "geezoria-flstudiomcp",
+  "name": "flstudio-mcp",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Controls FL Studio from an agent: transport, mixer, piano roll, with checkpoints to roll back to.",
+  "source": {
+    "repo": "geezoria/FLStudioMCP",
+    "commit": "78cb331fadb7e4daa6efd645624dcc0b63673d02",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/geezoria/FLStudioMCP/tree/78cb331fadb7e4daa6efd645624dcc0b63673d02",
+  "author": {
+    "name": "geezoria",
+    "url": "https://github.com/geezoria"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 5,
+        "langs": [
+          "powershell",
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "flstudio-mcp",
+        "command": "uvx"
+      }
+    ]
+  },
+  "rawHash": "683e8af9224695c0bb699973a6bb103ea2cedd522264d273fd07e3a59e3a76a9",
+  "omittedFiles": 0,
+  "outputHash": "c3eb68e3bdff297dcccc99cae042a2a724e9daae1f1f87c02587c2919b11ca2f",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T01:49:37.451Z"
+}
