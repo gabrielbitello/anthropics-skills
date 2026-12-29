@@ -1,0 +1,73 @@
+{
+  "id": "crystaldba-postgres-mcp/postgres-mcp",
+  "sourceId": "crystaldba-postgres-mcp",
+  "name": "postgres-mcp",
+  "version": "0.1.1",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Explains Postgres queries and tries hypothetical indexes; read-only unless the configuration is changed.",
+  "source": {
+    "repo": "crystaldba/postgres-mcp",
+    "commit": "d5cce9ac5a61f39988cb2d231b09dd03ebfd1d65",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/crystaldba/postgres-mcp/tree/d5cce9ac5a61f39988cb2d231b09dd03ebfd1d65",
+  "author": {
+    "name": "crystaldba",
+    "url": "https://github.com/crystaldba"
+  },
+  "components": {
+    "skills": 0,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 1
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "mcp",
+        "path": ".mcp.json"
+      },
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 10,
+        "langs": [
+          "bash",
+          "sql"
+        ]
+      },
+      {
+        "kind": "remote-code",
+        "path": "README.md",
+        "hits": [
+          {
+            "id": "pipe-to-shell",
+            "line": 719,
+            "detail": "curl -ssl https://astral.sh/uv/install.sh | sh"
+          }
+        ],
+        "total": 1
+      }
+    ],
+    "runtimeFetchers": [
+      {
+        "file": ".mcp.json",
+        "server": "postgres-mcp",
+        "command": "uvx"
+      }
+    ]
+  },
+  "rawHash": "73daebf08012f1cba4dcd248224d28c032252b91988b64c0d26dbaa44291293f",
+  "omittedFiles": 0,
+  "outputHash": "a394f756af862d67a875eb706b44ee5c2ed834a3cd5912f14347dae29c9071e5",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T01:49:30.936Z"
+}
