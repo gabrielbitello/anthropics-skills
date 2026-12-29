@@ -1,0 +1,11 @@
+{
+  "name": "synthetic-net",
+  "version": "0.1.0",
+  "description": "Synthetic fixture.",
+  "author": {
+    "name": "virgiliojr94",
+    "url": "https://github.com/virgiliojr94"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/virgiliojr94/book-to-skill/tree/263b0dfa0409ebd077659d126eb2e7769aa338c5/docs/articles/fixtures/fidelity-gate/skill/SKILL.md"
+}
