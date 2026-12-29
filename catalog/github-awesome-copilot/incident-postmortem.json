@@ -1,0 +1,59 @@
+{
+  "id": "github-awesome-copilot/incident-postmortem",
+  "sourceId": "github-awesome-copilot",
+  "name": "incident-postmortem",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Use when an outage, production incident, or significant service degradation has occurred and the team needs a blameless post-mortem / RCA document in the Google SRE format. Triggers on phrases like \"w",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/incident-postmortem",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/incident-postmortem",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "prompt-injection",
+        "path": "skills/incident-postmortem/SKILL.md",
+        "hits": [
+          {
+            "id": "es-identity-override",
+            "line": 8,
+            "detail": "es root"
+          },
+          {
+            "id": "fr-identity-override",
+            "line": 8,
+            "detail": "es root"
+          }
+        ],
+        "total": 2
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "95e42550c4fc15c1f74c68293759d8062d1fc7ff9c7fc7fac16489d43afe4578",
+  "omittedFiles": 0,
+  "outputHash": "d4b55dadd0fecb7dee760171cc545798fd77664d9ea3746c5c7e991bb094f7a0",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:06.935Z"
+}
