@@ -1,0 +1,11 @@
+{
+  "name": "eval-driven-dev",
+  "version": "0.1.0",
+  "description": "> Improve AI application with evaluation-driven development. Define eval criteria, instrument the application, build golden datasets, observe and evaluate application runs, analyze results, and produc",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/eval-driven-dev"
+}
