@@ -1,0 +1,90 @@
+{
+  "id": "github-awesome-copilot/freecad-scripts",
+  "sourceId": "github-awesome-copilot",
+  "name": "freecad-scripts",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "productivity",
+  "description": "Expert skill for writing FreeCAD Python scripts, macros, and automation. Use when asked to create FreeCAD models, parametric objects, Part/Mesh/Sketcher scripts, workbench tools, GUI dialogs with PySi",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/freecad-scripts",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/freecad-scripts",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/freecad-scripts/SKILL.md",
+        "blocks": 18,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/freecad-scripts/references/geometry-and-shapes.md",
+        "blocks": 7,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/freecad-scripts/references/gui-and-interface.md",
+        "blocks": 10,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/freecad-scripts/references/parametric-objects.md",
+        "blocks": 7,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/freecad-scripts/references/scripting-fundamentals.md",
+        "blocks": 5,
+        "langs": [
+          "python"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/freecad-scripts/references/workbenches-and-advanced.md",
+        "blocks": 15,
+        "langs": [
+          "python"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "6ef12f4553503c030939826d3e1e2271386062e58acbea83290d1406895cb31a",
+  "omittedFiles": 0,
+  "outputHash": "ee34b5b6defbccbd25e98e0abcd97c1a747f7bfacc5ec114b325560891f8089e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:06.334Z"
+}
