@@ -942,6 +942,43 @@
       },
       "why": "Wrapped on the user's decision (2026-12-22). Needs a sourced ROS 2 environment.",
       "discovered": true
+    },
+    {
+      "repo": "garrytan/gstack",
+      "kind": "marketplace",
+      "why": "Review, QA, destructive-command guard and PR discipline for agent-written code; one plugin carrying 73 skills.",
+      "discovered": true
+    },
+    {
+      "repo": "blader/humanizer",
+      "kind": "marketplace",
+      "why": "Single skill that strips AI-typical phrasing from prose; author Siqi Chen.",
+      "discovered": true
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "kind": "marketplace",
+      "why": "Design and animation craft from Emil Kowalski; 17 skills in one plugin.",
+      "discovered": true
+    },
+    {
+      "repo": "virgiliojr94/book-to-skill",
+      "kind": "agents",
+      "why": "Turns books and long documents into structured, on-demand skills; single agent.",
+      "discovered": true
+    },
+    {
+      "repo": "alchaincyf/nuwa-skill",
+      "kind": "agents",
+      "maxPlugins": 15,
+      "why": "Distills a person's mental models, decision heuristics and expression DNA into reusable skills; 15 agents.",
+      "discovered": true
+    },
+    {
+      "repo": "KKKKhazix/khazix-skills",
+      "kind": "marketplace",
+      "why": "Chinese community collection: multi-model collaboration and agent casting; 7 skills.",
+      "discovered": true
     }
   ],
   "blocked": {

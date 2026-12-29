@@ -153,19 +153,6 @@
       "category": "productivity"
     },
     {
-      "name": "agent-skills",
-      "source": "./plugins/addyosmani-agent-skills/agent-skills",
-      "version": "0.6.20",
-      "description": "Production-grade engineering skills covering every phase of software development: spec, plan, build, verify, review, and ship.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/addyosmani/agent-skills/tree/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "author": {
-        "name": "addyosmani",
-        "url": "https://github.com/addyosmani"
-      },
-      "icon": "https://github.com/addyosmani.png"
-    },
-    {
       "name": "adobe-for-creativity",
       "source": "./plugins/adobe-skills/adobe-for-creativity",
       "version": "3.2.0",
@@ -527,19 +514,6 @@
       "icon": "https://github.com/crazyguitar.png"
     },
     {
-      "name": "postgres-mcp",
-      "source": "./plugins/crystaldba-postgres-mcp/postgres-mcp",
-      "version": "0.1.0",
-      "description": "Explains Postgres queries and tries hypothetical indexes; read-only unless the configuration is changed.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/crystaldba/postgres-mcp/tree/03c9b31684c178dff0a4139811626411083cebf6",
-      "author": {
-        "name": "crystaldba",
-        "url": "https://github.com/crystaldba"
-      },
-      "icon": "https://github.com/crystaldba.png"
-    },
-    {
       "name": "reva",
       "source": "./plugins/cyberkaida-reverse-engineering-assistant/reva",
       "version": "0.1.0",
@@ -774,19 +748,6 @@
       "icon": "https://github.com/expo.png"
     },
     {
-      "name": "flstudio-mcp",
-      "source": "./plugins/geezoria-flstudiomcp/flstudio-mcp",
-      "version": "0.1.0",
-      "description": "Controls FL Studio from an agent: transport, mixer, piano roll, with checkpoints to roll back to.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/geezoria/FLStudioMCP/tree/fba36640415466368a8ae928b4eb1995ea950a5e",
-      "author": {
-        "name": "geezoria",
-        "url": "https://github.com/geezoria"
-      },
-      "icon": "https://github.com/geezoria.png"
-    },
-    {
       "name": "modern-web-guidance",
       "source": "./plugins/googlechrome-modern-web-guidance/modern-web-guidance",
       "version": "1.0.3",
@@ -798,71 +759,6 @@
         "url": "https://github.com/GoogleChrome"
       },
       "icon": "https://github.com/GoogleChrome.png"
-    },
-    {
-      "name": "game-architecture",
-      "source": "./plugins/hermeticormus-claude-code-game-development/game-architecture",
-      "version": "2.0.0",
-      "description": "Game code architecture: game loops, ECS, event buses, data resources, service locators, scene management, and state stacks.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/game-architecture",
-      "author": {
-        "name": "HermeticOrmus",
-        "url": "https://github.com/HermeticOrmus"
-      },
-      "icon": "https://github.com/HermeticOrmus.png"
-    },
-    {
-      "name": "godot-development",
-      "source": "./plugins/hermeticormus-claude-code-game-development/godot-development",
-      "version": "2.0.0",
-      "description": "Godot 4 development: Node tree and scene design, signals, resources, physics, animation, typed GDScript or C#, GDExtension, and GUT tests.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/godot-development",
-      "author": {
-        "name": "HermeticOrmus",
-        "url": "https://github.com/HermeticOrmus"
-      },
-      "icon": "https://github.com/HermeticOrmus.png"
-    },
-    {
-      "name": "input-systems",
-      "source": "./plugins/hermeticormus-claude-code-game-development/input-systems",
-      "version": "2.0.0",
-      "description": "Game input systems: action maps, gamepad deadzones, input buffering, rebinding, touch controls, and rumble across Godot, Unity, and Unreal.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/input-systems",
-      "author": {
-        "name": "HermeticOrmus",
-        "url": "https://github.com/HermeticOrmus"
-      },
-      "icon": "https://github.com/HermeticOrmus.png"
-    },
-    {
-      "name": "unity-development",
-      "source": "./plugins/hermeticormus-claude-code-game-development/unity-development",
-      "version": "2.0.0",
-      "description": "Unity 6 development: MonoBehaviour or DOTS architecture, URP and HDRP, Addressables, the Input System, ScriptableObjects, and idiomatic C#.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/unity-development",
-      "author": {
-        "name": "HermeticOrmus",
-        "url": "https://github.com/HermeticOrmus"
-      },
-      "icon": "https://github.com/HermeticOrmus.png"
-    },
-    {
-      "name": "unreal-engine",
-      "source": "./plugins/hermeticormus-claude-code-game-development/unreal-engine",
-      "version": "2.0.0",
-      "description": "Unreal Engine 5 development: Gameplay Framework, Blueprint or C++, the Gameplay Ability System, Enhanced Input, replication, and Lumen and Nanite.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/HermeticOrmus/claude-code-game-development/tree/b0d3bbf9c4982ab4a86edc46ecc85a5284b97c3c/plugins/unreal-engine",
-      "author": {
-        "name": "HermeticOrmus",
-        "url": "https://github.com/HermeticOrmus"
-      },
-      "icon": "https://github.com/HermeticOrmus.png"
     },
     {
       "name": "hf-cli",
@@ -956,19 +852,6 @@
       "icon": "https://github.com/jdforsythe.png"
     },
     {
-      "name": "itr-wala",
-      "source": "./plugins/karanb192-itr-wala/itr-wala",
-      "version": "1.3.6",
-      "description": "File FY 2025-26 Indian ITRs or plan FY 2026-27 advance tax: reads documents, compares regimes, reconciles TDS and plans advance tax. You always pay, submit and e-verify yourself.",
-      "category": "productivity",
-      "homepage": "https://github.com/karanb192/itr-wala/tree/653bd2b1999ffbcfb84b923fe356c0bdacaef84f",
-      "author": {
-        "name": "karanb192",
-        "url": "https://github.com/karanb192"
-      },
-      "icon": "https://github.com/karanb192.png"
-    },
-    {
       "name": "langfuse",
       "source": "./plugins/langfuse-skills/langfuse",
       "version": "1.10.0",
@@ -1019,32 +902,6 @@
         "url": "https://github.com/localixai"
       },
       "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/awake/.claude-plugin/icon.png"
-    },
-    {
-      "name": "dispatch",
-      "source": "./plugins/localixai-plugins/dispatch",
-      "version": "0.2.0",
-      "description": "Sends each task to the agent that already did the work: finds the subagent or past session that knows it, wakes it with its memory, and queues the rest by priority.",
-      "category": "productivity",
-      "homepage": "https://github.com/localixai/plugins/tree/fe734ed2ae4762b7bded3f4d93dd15408ad115cd/plugins/dispatch",
-      "author": {
-        "name": "localixai",
-        "url": "https://github.com/localixai"
-      },
-      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/dispatch/.claude-plugin/icon.png"
-    },
-    {
-      "name": "localix-loop",
-      "source": "./plugins/localixai-plugins/localix-loop",
-      "version": "0.2.0",
-      "description": "An agent loop for Claude Code where \"done\" means proven: a hook runs your checks after every change, keeps only what improves the score, and rolls back the rest.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/localixai/plugins/tree/fe734ed2ae4762b7bded3f4d93dd15408ad115cd/plugins/localix-loop",
-      "author": {
-        "name": "localixai",
-        "url": "https://github.com/localixai"
-      },
-      "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/localixai-plugins/localix-loop/.claude-plugin/icon.png"
     },
     {
       "name": "mattpocock-skills",
@@ -3075,19 +2932,6 @@
       "icon": "https://raw.githubusercontent.com/gabrielbitello/anthropics-skills/main/plugins/mondaycom-mcp/monday-crm/assets/icon.png"
     },
     {
-      "name": "context-engineering",
-      "source": "./plugins/muratcankoylan-agent-skills-for-context-engineering/context-engineering",
-      "version": "0.1.0",
-      "description": "Comprehensive context engineering and harness engineering skills for production-grade AI agent systems: fundamentals, degradation patterns, compression, optimization, self-managed context (model-contr",
-      "category": "developer-tools",
-      "homepage": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/9f062cad10b9d2d46c0aa4206b025be6bb5a85b1",
-      "author": {
-        "name": "muratcankoylan",
-        "url": "https://github.com/muratcankoylan"
-      },
-      "icon": "https://github.com/muratcankoylan.png"
-    },
-    {
       "name": "dotnet-csharpier",
       "source": "./plugins/nikiforovall-claude-code-rules/dotnet-csharpier",
       "version": "1.0.0",
@@ -3320,84 +3164,6 @@
         "url": "https://github.com/phuryn"
       },
       "icon": "https://github.com/phuryn.png"
-    },
-    {
-      "name": "agent-harness",
-      "source": "./plugins/phuryn-product-engineering/agent-harness",
-      "version": "0.1.1",
-      "description": "Make your own agent setup reliable: instruction files that are met at the moment they apply, rules held by hooks instead of prose, status that survives context compaction, the handover the next sessio",
-      "category": "developer-tools",
-      "homepage": "https://github.com/phuryn/product-engineering/tree/118c17bea2bc49e8ada8c09ce96f672cac5d31f1/agent-harness",
-      "author": {
-        "name": "phuryn",
-        "url": "https://github.com/phuryn"
-      },
-      "icon": "https://github.com/phuryn.png"
-    },
-    {
-      "name": "agent-teams",
-      "source": "./plugins/phuryn-product-engineering/agent-teams",
-      "version": "0.1.0",
-      "description": "Work with other coding agents as partners: brief any delegate with the why, and drive the Codex CLI, the Grok CLI or Claude Code headless from another agent as a peer, builder or fresh reviewer, and G",
-      "category": "developer-tools",
-      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/agent-teams",
-      "author": {
-        "name": "phuryn",
-        "url": "https://github.com/phuryn"
-      },
-      "icon": "https://github.com/phuryn.png"
-    },
-    {
-      "name": "ai-shipping",
-      "source": "./plugins/phuryn-product-engineering/ai-shipping",
-      "version": "0.1.0",
-      "description": "Ship AI-built apps: document the app, review it for correctness, security and performance, have a fresh reviewer clear every push that deploys and every release, round after round, prove it with a tes",
-      "category": "developer-tools",
-      "homepage": "https://github.com/phuryn/product-engineering/tree/1484dda9c0316d109096477793c0d376b2baa6e4/ai-shipping",
-      "author": {
-        "name": "phuryn",
-        "url": "https://github.com/phuryn"
-      },
-      "icon": "https://github.com/phuryn.png"
-    },
-    {
-      "name": "app-stack",
-      "source": "./plugins/phuryn-product-engineering/app-stack",
-      "version": "0.1.1",
-      "description": "Build a SaaS app with coding agents on Next.js, Supabase, Clerk and Netlify: the path from idea to production, multi-tenant authorization, the production choices for Supabase and Clerk, environments a",
-      "category": "developer-tools",
-      "homepage": "https://github.com/phuryn/product-engineering/tree/118c17bea2bc49e8ada8c09ce96f672cac5d31f1/app-stack",
-      "author": {
-        "name": "phuryn",
-        "url": "https://github.com/phuryn"
-      },
-      "icon": "https://github.com/phuryn.png"
-    },
-    {
-      "name": "product",
-      "source": "./plugins/phuryn-product-engineering/product",
-      "version": "0.1.1",
-      "description": "Decide what to build before building it: find where the work stands, research an idea and propose hypotheses with their sources in one artifact with key screens, then competitors and segments, the val",
-      "category": "productivity",
-      "homepage": "https://github.com/phuryn/product-engineering/tree/118c17bea2bc49e8ada8c09ce96f672cac5d31f1/product",
-      "author": {
-        "name": "phuryn",
-        "url": "https://github.com/phuryn"
-      },
-      "icon": "https://github.com/phuryn.png"
-    },
-    {
-      "name": "charcoal",
-      "source": "./plugins/pixiv-charcoal/charcoal",
-      "version": "0.1.0",
-      "description": "Set up @charcoal-ui in an app, choose the right token for a color, text style, spacing, radius or border, and turn a Figma link into files a teammate can build from without any Figma access of their o",
-      "category": "other",
-      "homepage": "https://github.com/pixiv/charcoal/tree/f36e45f45aa49e2bf86f9677f66ed7477d97bd86",
-      "author": {
-        "name": "pixiv",
-        "url": "https://github.com/pixiv"
-      },
-      "icon": "https://github.com/pixiv.png"
     },
     {
       "name": "polygraph",
@@ -4752,45 +4518,6 @@
       "icon": "https://github.com/wshobson.png"
     },
     {
-      "name": "backend-development",
-      "source": "./plugins/wshobson-agents/backend-development",
-      "version": "1.3.7",
-      "description": "Backend API design, GraphQL architecture, workflow orchestration with Temporal, and test-driven backend development",
-      "category": "developer-tools",
-      "homepage": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/backend-development",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
-      "name": "cicd-automation",
-      "source": "./plugins/wshobson-agents/cicd-automation",
-      "version": "1.2.5",
-      "description": "CI/CD pipeline configuration, GitHub Actions/GitLab CI workflow setup, and automated deployment pipeline orchestration",
-      "category": "developer-tools",
-      "homepage": "https://github.com/wshobson/agents/tree/9b7e23a38c2224c4e5d04bcda73b690a529f9e97/plugins/cicd-automation",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
-      "name": "code-refactoring",
-      "source": "./plugins/wshobson-agents/code-refactoring",
-      "version": "1.2.2",
-      "description": "Code cleanup, refactoring automation, and technical debt management with context restoration",
-      "category": "utilities",
-      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/code-refactoring",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
       "name": "comprehensive-review",
       "source": "./plugins/wshobson-agents/comprehensive-review",
       "version": "1.3.2",
@@ -4908,71 +4635,6 @@
       "icon": "https://github.com/wshobson.png"
     },
     {
-      "name": "javascript-typescript",
-      "source": "./plugins/wshobson-agents/javascript-typescript",
-      "version": "1.2.5",
-      "description": "JavaScript and TypeScript development with ES6+, Node.js, React, and modern web frameworks",
-      "category": "developer-tools",
-      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/javascript-typescript",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
-      "name": "kubernetes-operations",
-      "source": "./plugins/wshobson-agents/kubernetes-operations",
-      "version": "1.2.4",
-      "description": "Kubernetes manifest generation, networking configuration, security policies, observability setup, GitOps workflows, and auto-scaling",
-      "category": "developer-tools",
-      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/kubernetes-operations",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
-      "name": "observability-monitoring",
-      "source": "./plugins/wshobson-agents/observability-monitoring",
-      "version": "1.2.6",
-      "description": "Metrics collection, logging infrastructure, distributed tracing, SLO implementation, and monitoring dashboards",
-      "category": "developer-tools",
-      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/observability-monitoring",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
-      "name": "python-development",
-      "source": "./plugins/wshobson-agents/python-development",
-      "version": "1.2.4",
-      "description": "Modern Python development with Python 3.12+, Django, FastAPI, async patterns, and production best practices",
-      "category": "developer-tools",
-      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/python-development",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
-      "name": "security-scanning",
-      "source": "./plugins/wshobson-agents/security-scanning",
-      "version": "1.3.3",
-      "description": "SAST analysis, dependency vulnerability scanning, OWASP Top 10 compliance, container security scanning, and automated security hardening",
-      "category": "developer-tools",
-      "homepage": "https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/security-scanning",
-      "author": {
-        "name": "wshobson",
-        "url": "https://github.com/wshobson"
-      },
-      "icon": "https://github.com/wshobson.png"
-    },
-    {
       "name": "tdd-workflows",
       "source": "./plugins/wshobson-agents/tdd-workflows",
       "version": "1.3.2",
@@ -4997,19 +4659,6 @@
         "url": "https://github.com/wshobson"
       },
       "icon": "https://github.com/wshobson.png"
-    },
-    {
-      "name": "tree-sitter-language-pack",
-      "source": "./plugins/xberg-io-tree-sitter-language-pack/tree-sitter-language-pack",
-      "version": "2.2.0",
-      "description": "Parse and extract code intelligence from 426 programming languages with tree-sitter — structure, imports, symbols, and syntax-aware chunking.",
-      "category": "developer-tools",
-      "homepage": "https://github.com/xberg-io/tree-sitter-language-pack/tree/9079160c36844ec918065d80be7563709f369e3d/plugin",
-      "author": {
-        "name": "xberg-io",
-        "url": "https://github.com/xberg-io"
-      },
-      "icon": "https://github.com/xberg-io.png"
     },
     {
       "name": "zapier",
