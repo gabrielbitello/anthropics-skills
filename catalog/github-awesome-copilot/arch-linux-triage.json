@@ -1,0 +1,42 @@
+{
+  "id": "github-awesome-copilot/arch-linux-triage",
+  "sourceId": "github-awesome-copilot",
+  "name": "arch-linux-triage",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Triage and resolve Arch Linux issues with pacman, systemd, and rolling-release best practices.",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/arch-linux-triage",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/arch-linux-triage",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "direct",
+    "forced": "discovered",
+    "reasons": [],
+    "runtimeFetchers": []
+  },
+  "rawHash": "10393c1344262a97f0ad441f18c8276e291f8ed5b6671013c9245aa8f08dedbe",
+  "omittedFiles": 0,
+  "outputHash": "622c92e532a1e536147a2556c55147cc4f93511577b0ace1628382325c3ed016",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:04.535Z"
+}
