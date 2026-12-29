@@ -1,0 +1,95 @@
+{
+  "id": "github-awesome-copilot/3d-printing",
+  "sourceId": "github-awesome-copilot",
+  "name": "3d-printing",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "other",
+  "description": "Design 3D-printable parts and assemblies, and model them in FreeCAD, Blender, SketchUp, SOLIDWORKS, Autodesk Inventor, Rhino, OpenSCAD, or other CAD software. Use when asked to model a part for printi",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/3d-printing",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/3d-printing",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/3d-printing/references/cad-software.md",
+        "blocks": 7,
+        "langs": [
+          "python",
+          "ruby"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/3d-printing/references/print-hosts.md",
+        "blocks": 8,
+        "langs": [
+          "bash",
+          "powershell"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/3d-printing/scripts/check-gcode.py"
+      },
+      {
+        "kind": "script",
+        "path": "skills/3d-printing/scripts/check-stl.py"
+      },
+      {
+        "kind": "binary-build",
+        "path": "skills/3d-printing/references/print-hosts.md",
+        "hits": [
+          {
+            "id": "fetch-binary",
+            "line": 198,
+            "detail": "curl.exe"
+          },
+          {
+            "id": "fetch-binary",
+            "line": 201,
+            "detail": "curl.exe"
+          },
+          {
+            "id": "fetch-binary",
+            "line": 206,
+            "detail": "curl.exe"
+          },
+          {
+            "id": "fetch-binary",
+            "line": 220,
+            "detail": "curl.exe"
+          }
+        ],
+        "total": 4
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "a66b651d9ac1ed3c34287ea06a25a4baafc83b7df2ec0c4e5c271d1c169e2f59",
+  "omittedFiles": 0,
+  "outputHash": "268dd77fda8f5b60da4e996068611a49750e6b17600222e33580e333f0fd6a16",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:03.670Z"
+}
