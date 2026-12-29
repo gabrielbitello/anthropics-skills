@@ -1,0 +1,133 @@
+{
+  "id": "wshobson-agents/kubernetes-operations",
+  "sourceId": "wshobson-agents",
+  "name": "kubernetes-operations",
+  "version": "1.2.6",
+  "upstreamVersion": "1.2.6",
+  "category": "developer-tools",
+  "description": "Kubernetes manifest generation, networking configuration, security policies, observability setup, GitOps workflows, and auto-scaling",
+  "source": {
+    "repo": "wshobson/agents",
+    "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+    "path": "plugins/kubernetes-operations",
+    "license": "MIT"
+  },
+  "discovered": false,
+  "homepage": "https://github.com/wshobson/agents/tree/6bd882757248cbe78282d8625b61fec169bf3045/plugins/kubernetes-operations",
+  "author": {
+    "name": "wshobson",
+    "url": "https://github.com/wshobson"
+  },
+  "components": {
+    "skills": 4,
+    "commands": 0,
+    "agents": 1,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/gitops-workflow/SKILL.md",
+        "blocks": 5,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/gitops-workflow/references/argocd-setup.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/helm-chart-scaffolding/SKILL.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/helm-chart-scaffolding/references/chart-structure.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/helm-chart-scaffolding/references/details.md",
+        "blocks": 9,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "script",
+        "path": "skills/helm-chart-scaffolding/scripts/validate-chart.sh"
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/k8s-manifest-generator/references/deployment-spec.md",
+        "blocks": 1,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/k8s-manifest-generator/references/details.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/k8s-manifest-generator/references/service-spec.md",
+        "blocks": 6,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/k8s-security-policies/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "bash"
+        ]
+      },
+      {
+        "kind": "inline-code",
+        "path": "skills/k8s-security-policies/references/rbac-patterns.md",
+        "blocks": 3,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "eee316d87c1d222ca385e07839fd481e6d59e90018b29b4fa90c1cd529c4e368",
+  "omittedFiles": 0,
+  "outputHash": "78b78569313bd629e3c83e5dbcaf261429f8fecb3e03ead431d1ddfeebe282f4",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [
+    {
+      "detector": "agent-model-alias",
+      "file": "agents/kubernetes-architect.md",
+      "line": 4,
+      "detail": "model: opus"
+    }
+  ],
+  "compatWarningsTotal": 1,
+  "harvestedAt": "2026-12-29T01:45:35.168Z"
+}
