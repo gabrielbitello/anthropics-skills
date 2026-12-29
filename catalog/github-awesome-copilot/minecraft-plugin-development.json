@@ -1,0 +1,50 @@
+{
+  "id": "github-awesome-copilot/minecraft-plugin-development",
+  "sourceId": "github-awesome-copilot",
+  "name": "minecraft-plugin-development",
+  "version": "0.1.0",
+  "upstreamVersion": null,
+  "category": "developer-tools",
+  "description": "Use this skill when building or modifying Minecraft server plugins for Paper, Spigot, or Bukkit, including plugin.yml setup, commands, listeners, schedulers, player state, team or arena systems, persi",
+  "source": {
+    "repo": "github/awesome-copilot",
+    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+    "path": "skills/minecraft-plugin-development",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/github/awesome-copilot/tree/72b50b3a8e3730d0d4f715cb8202740894414f74/skills/minecraft-plugin-development",
+  "author": {
+    "name": "github",
+    "url": "https://github.com/github"
+  },
+  "components": {
+    "skills": 1,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "skills/minecraft-plugin-development/SKILL.md",
+        "blocks": 2,
+        "langs": [
+          "java"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "fd71a3e2e4750d85a4bcad439898338994bfcd6f9a4d4bf8322990536621f0b7",
+  "omittedFiles": 0,
+  "outputHash": "eb2d07e3f9259fc9171f5ee4b913b409ceb621d6c397560bd597b0da119aa01e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T02:09:07.260Z"
+}
