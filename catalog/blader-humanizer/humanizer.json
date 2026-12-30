@@ -1,0 +1,50 @@
+{
+  "id": "blader-humanizer/humanizer",
+  "sourceId": "blader-humanizer",
+  "name": "humanizer",
+  "version": "5.0.2",
+  "upstreamVersion": "5.0.2",
+  "category": "other",
+  "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
+  "source": {
+    "repo": "blader/humanizer",
+    "commit": "897c4c2d4ba6af94e842382c0a1df9fea419e121",
+    "path": "",
+    "license": "MIT"
+  },
+  "discovered": true,
+  "homepage": "https://github.com/blader/humanizer/tree/897c4c2d4ba6af94e842382c0a1df9fea419e121",
+  "author": {
+    "name": "blader",
+    "url": "https://github.com/blader"
+  },
+  "components": {
+    "skills": 2,
+    "commands": 0,
+    "agents": 0,
+    "hooks": 0,
+    "mcp": 0
+  },
+  "gate": {
+    "decision": "review",
+    "reasons": [
+      {
+        "kind": "inline-code",
+        "path": "README.md",
+        "blocks": 7,
+        "langs": [
+          "bash"
+        ]
+      }
+    ],
+    "runtimeFetchers": []
+  },
+  "rawHash": "574ddae01edefd7bc064a63be8bcfed7330a097f8026faddc98fdc6ca0beba2f",
+  "omittedFiles": 0,
+  "outputHash": "e697ff41010b4dc742321956788a8b20bb91f6a47fa014dc013142507ddda67e",
+  "generator": "0d64a0f065a6:3",
+  "adaptations": [],
+  "compatWarnings": [],
+  "compatWarningsTotal": 0,
+  "harvestedAt": "2026-12-29T01:49:42.622Z"
+}
