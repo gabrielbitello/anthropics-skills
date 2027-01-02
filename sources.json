@@ -204,7 +204,7 @@
       "repo": "mattpocock/skills",
       "kind": "marketplace",
       "name": "mattpocock-skills",
-      "ref": "49dd158d1076134a641b33efb035946536778336",
+      "ref": "558baad362af1352fb24c7998d758ba15ed8d581",
       "via": "anthropics/claude-plugins-official",
       "maxPlugins": 5,
       "discovered": true,
