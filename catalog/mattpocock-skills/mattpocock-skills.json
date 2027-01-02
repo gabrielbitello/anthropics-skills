@@ -2,24 +2,24 @@
   "id": "mattpocock-skills/mattpocock-skills",
   "sourceId": "mattpocock-skills",
   "name": "mattpocock-skills",
-  "version": "1.3.1",
-  "upstreamVersion": "1.3.1",
+  "version": "1.3.2",
+  "upstreamVersion": "1.3.2",
   "category": "developer-tools",
   "description": "Matt Pocock's agent skills for real engineering (grilling, spec/ticket flows, TDD, code review, domain modelling and more).",
   "source": {
     "repo": "mattpocock/skills",
-    "commit": "49dd158d1076134a641b33efb035946536778336",
+    "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
     "path": "",
     "license": "MIT"
   },
   "discovered": true,
-  "homepage": "https://github.com/mattpocock/skills/tree/49dd158d1076134a641b33efb035946536778336",
+  "homepage": "https://github.com/mattpocock/skills/tree/558baad362af1352fb24c7998d758ba15ed8d581",
   "author": {
     "name": "mattpocock",
     "url": "https://github.com/mattpocock"
   },
   "components": {
-    "skills": 38,
+    "skills": 39,
     "commands": 0,
     "agents": 0,
     "hooks": 0,
@@ -31,7 +31,7 @@
       {
         "kind": "inline-code",
         "path": "README.md",
-        "blocks": 5,
+        "blocks": 6,
         "langs": [
           "bash"
         ]
@@ -126,14 +126,6 @@
         ]
       },
       {
-        "kind": "inline-code",
-        "path": "skills/misc/setup-pre-commit/SKILL.md",
-        "blocks": 1,
-        "langs": [
-          "bash"
-        ]
-      },
-      {
         "kind": "binary-build",
         "path": "skills/engineering/wizard/SKILL.md",
         "hits": [
@@ -204,10 +196,10 @@
     ],
     "runtimeFetchers": []
   },
-  "rawHash": "29e303fe304683bb37f8cc0f434a730a084c35559becdc2b26d6ea7c77496f61",
+  "rawHash": "0914ecbabb90488d7b51b796644a4abac5dd4f986dbea36a0c2d20ab38b491e3",
   "omittedFiles": 0,
-  "outputHash": "f19b431877efbb37f176af55a9a2290d02822503b84739edb3e0e8a0f5bdd890",
-  "generator": "0d64a0f065a6:3",
+  "outputHash": "b10facb38996af3a21a9e719a5a663e9be8eab467f9698ebe366768da81e2bf4",
+  "generator": "242586f7f299:3",
   "adaptations": [
     {
       "rule": "instruction-file",
@@ -217,7 +209,7 @@
     {
       "rule": "instruction-file",
       "file": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
-      "count": 4
+      "count": 5
     },
     {
       "rule": "instruction-file",
@@ -231,6 +223,12 @@
     }
   ],
   "compatWarnings": [
+    {
+      "detector": "claude-code-env",
+      "file": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "line": 11,
+      "detail": "CLAUDE_CODE_ENABLE_TELEMETRY"
+    },
     {
       "detector": "claude-path-unmapped",
       "file": "skills/misc/git-guardrails-claude-code/SKILL.md",
@@ -333,13 +331,8 @@
       "detector": "frontmatter-key-ignored",
       "file": "skills/engineering/wayfinder/SKILL.md",
       "detail": "disable-model-invocation"
-    },
-    {
-      "detector": "frontmatter-key-ignored",
-      "file": "skills/in-progress/chief-of-staff/SKILL.md",
-      "detail": "disable-model-invocation"
     }
   ],
-  "compatWarningsTotal": 35,
-  "harvestedAt": "2026-12-20T04:45:40.388Z"
+  "compatWarningsTotal": 37,
+  "harvestedAt": "2027-01-02T01:06:32.342Z"
 }
